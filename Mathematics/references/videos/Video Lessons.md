@@ -133,6 +133,11 @@ The reference shelf for the moment a derivation stalls on a word a video could t
 - [[#The repo rate and the prime rate]]
 - [[#The South African credit score]]
 - [[#Home-loan affordability]]
+- [[#Lump sums, fortnightly payments and the initiation fee]]
+- [[#The largest bond a salary carries]]
+- [[#Choosing an access bond for a rental]]
+- [[#The bank's fees and one month of owning]]
+- [[#Screening a rental deal]]
 - [[#Renting against buying]]
 - [[#The primary residence exclusion]]
 - [[#Net worth and the balance sheet]]
@@ -1970,6 +1975,73 @@ Sebolelo, an estate agent, on what a bank's affordability test leaves out, in th
 | 3 | Costs that keep rising after approval | Intuition, open web | [Sebolelo The Estate Agent, Why Banks Approve People for Houses They Can't Afford, 3:08 to 4:49](https://www.youtube.com/watch?v=3lbK8VDQd2Q&t=188s) |
 
 No timed video states a bank's installment-to-income limit or works the largest bond for a given net income; the South African videos that do have no chapters and their captions were refused, and Louis Reynhardt's are held until his claims can be read. Sebolelo is paid on sales completing. Times are chapter boundaries read from the video's chapter list, not from captions, so each is good to the chapter and the sentence inside it is not checked.
+<!-- /video-table -->
+
+## Lump sums, fortnightly payments and the initiation fee
+
+<!-- video-table: prepaying-a-bond rev=1 -->
+Louis Reynhardt on three further ways to cut a bond's interest, on R500,000 over 30 years at 11.75%, in the order to watch:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | A once-off R50,000 on top of an extra R500 a month: the term falls from 360 months to about 163, and about R866,000 of interest is saved | Worked example | [Louis Reynhardt, Quickly Pay off My Properties, 3:12 to 4:37](https://www.youtube.com/watch?v=ntlYZ01OgiM&t=192s) |
+| 2 | Paying half the instalment every two weeks: 26 halves make 13 months' money a year, and the term falls to about 19 years | Worked example | [Louis Reynhardt, Quickly Pay off My Properties, 7:44 to 9:38](https://www.youtube.com/watch?v=ntlYZ01OgiM&t=464s) |
+| 3 | Paying the bank's initiation fee in cash, so it is not added to the loan and charged interest | Intuition | [Louis Reynhardt, Quickly Pay off My Properties, 9:59 to 10:20](https://www.youtube.com/watch?v=ntlYZ01OgiM&t=599s) |
+
+The month's split into interest and capital, and a plain extra payment each month, are left to the tables in the debt and amortisation plan. The fortnightly gain comes mostly from the thirteenth month's money, and he does not show that a bank will take a fortnightly debit order. Prime was 11.75% when he recorded; it was 10.75% on 3 December 2026. He sells a property course, one-on-one sessions and memberships. Times are read from automatic captions and good to about 30 seconds.
+<!-- /video-table -->
+
+## The largest bond a salary carries
+
+<!-- video-table: bond-size-from-salary rev=1 -->
+Louis Reynhardt on the bond a salary can carry, in the order to watch:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | The rule of thumb of 30% of gross salary for the instalment, and what moves it: credit score, other debt, deposit, rate and term | Intuition | [Louis Reynhardt, Afford by Salary, 0:22 to 2:08](https://www.youtube.com/watch?v=YFQqNo1yjwA&t=22s) |
+| 2 | R24,000 gross gives a R7,200 instalment, which at 11.75% carries about R713,000 over 30 years or R664,000 over 20 | Worked example | [Louis Reynhardt, Afford by Salary, 2:50 to 5:21](https://www.youtube.com/watch?v=YFQqNo1yjwA&t=170s) |
+
+The 30% figure is his rule of thumb, and each bank applies its own test. The captions garble the 30-year figure, so R713,000 is recomputed from his inputs. At 10.75% the same R7,200 over 20 years carries about R709,000. He does not say how a bank counts rent from let rooms. He sells a property course, one-on-one sessions and memberships. Times are read from automatic captions and good to about 30 seconds.
+<!-- /video-table -->
+
+## Choosing an access bond for a rental
+
+<!-- video-table: access-bond-on-a-rental rev=1 -->
+Louis Reynhardt on which kind of access bond he uses for property he lets:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | He takes the kind that lowers the instalment, for the monthly cash it frees, and shows his own bond: money available to draw, and an instalment charged only on what is owed | Worked example | [Louis Reynhardt, Access bond for my properties, 6:01 to 8:23](https://www.youtube.com/watch?v=qObwI_V1HEk&t=361s) |
+
+He says most of the money stays available under this kind. Rowan Alexander, in the access bond table, says access usually goes when the instalment is recalculated, so the facility terms from your own bank decide it. His bond figures are his own and were not checked. He does not cover what drawing money back out does to the tax deduction on interest. He sells a property course, one-on-one sessions and memberships. Times are read from automatic captions and good to about 30 seconds.
+<!-- /video-table -->
+
+## The bank's fees and one month of owning
+
+<!-- video-table: bank-fees-and-a-month-of-owning rev=1 -->
+Louis Reynhardt on the bank's own fees and on what sits on top of the instalment, in the order to watch:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | The initiation fee of about R6,000 and a monthly service fee of R69, which adds up over a 30-year term | Worked example | [Louis Reynhardt, True cost of buying Property, 3:41 to 4:46](https://www.youtube.com/watch?v=JsWpAdyIX6k&t=221s) |
+| 2 | One listing worked: an instalment of R6,561 plus R2,654 of levy and rates makes R9,215 a month | Worked example | [Louis Reynhardt, Afford by Salary, 6:30 to 8:01](https://www.youtube.com/watch?v=YFQqNo1yjwA&t=390s) |
+
+R69 over 360 months is R24,840, a little more than the R20,000 he says. His transfer duty passage in the 2022 video is out of date and is left out, so take the duty brackets from SARS. A house on its own stand pays rates and no levy. Insurance and maintenance are not priced. He sells a property course, one-on-one sessions and memberships. Times are read from automatic captions and good to about 30 seconds.
+<!-- /video-table -->
+
+## Screening a rental deal
+
+<!-- video-table: screening-a-rental-deal rev=1 -->
+Louis Reynhardt on testing whether a property pays for itself, in the order to watch:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | Two quick screens: a month's rent as at least 1% of the price, and a year's rent as a share of the price (gross yield) | Worked example | [Louis Reynhardt, Analyze rental properties quickly, 2:28 to 3:52](https://www.youtube.com/watch?v=yE43aNLajns&t=148s) |
+| 2 | Finding the rent a property can fetch from comparable listings, then the price to offer | Worked example | [Louis Reynhardt, How I quickly analyse properties, 0:43 to 2:29](https://www.youtube.com/watch?v=nXZ8TQ8ESlc&t=43s) |
+| 3 | A month worked: R5,800 rent against R9,763 of bond, levy, rates and agent, so R3,963 comes from your pocket | Worked example | [Louis Reynhardt, How I quickly analyse properties, 2:29 to 5:06](https://www.youtube.com/watch?v=nXZ8TQ8ESlc&t=149s) |
+| 4 | Estimating a rental's operating expenses (judged from the chapter title) | Worked example | [Louis Reynhardt, Rental Property analysis, 8:45 to 12:52](https://www.youtube.com/watch?v=d0vLVjqL8Xs&t=525s) |
+
+All the cases are single flats, and none is a building let by the room. The month in row 3 leaves out vacancy and maintenance. His 1% a month is 12% a year, yet he asks for a gross yield of 15%, so a property can pass the first screen and fail the second. He sells a property course, one-on-one sessions and memberships. Rows 1 to 3 are read from automatic captions and good to about 30 seconds; row 4 is a chapter boundary from the video's chapter list, and its content was not read.
 <!-- /video-table -->
 
 ## Renting against buying
