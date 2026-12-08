@@ -18,6 +18,11 @@ Software, Python. Its counterpart for data arriving from outside is [[Pydantic]]
 
 **Dataclass**, a class built from typed fields by `@dataclass`, with no validation. Also: dataclasses, frozen dataclass.
 
+**Textbooks**
+
+- Fluent Python, chapter 5, Overview of Data Class Builders: [page 278](../../Mathematics/references/textbooks/software-engineering/fluent-python.pdf#page=278). Writes one coordinate class by hand and then with each of the three class builders, `@dataclass` among them.
+- Fluent Python, chapter 5, More About @dataclass: [page 302](../../Mathematics/references/textbooks/software-engineering/fluent-python.pdf#page=302). The decorator's keyword arguments, such as `frozen` and `order`, and what each one adds to the class.
+
 **Videos**
 
 - ArjanCodes, This Is Why Python Data Classes Are Awesome, Dataclasses basics, 4:00 to 5:45: [watch](https://www.youtube.com/watch?v=CvQ7e6yUtnw&t=240s). The decorator turning a class with typed fields into a dataclass. Chapter-timed.
@@ -32,4 +37,4 @@ Software, Python. Its counterpart for data arriving from outside is [[Pydantic]]
 - [Dataclasses and a str Enum](/home/molef/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/plans/archived/01-enum-and-dataclass.md), ai-engineering/prototype-product-data-validation-end-to-end, plan 1. The sitting that writes chapter 1.1's enum and result dataclass by hand.
 
 > [!note]- How this was checked
-> Every line under Where to learn this was opened before it was written, on 2026-10-24. No book on the shelf covers Python's dataclasses (a page-text search of the five software and system design books found none), so the card has no textbook line. Each video's chapter list was read with `cache-video-chapters.py`, and each line is described from its chapter title and the video title only; the Attrs row is the video lessons index's section "A dataclass or a pydantic model". ByteByteGo, Hello Interview and KodeKloud have no video on it. Each plan and chapter was read at its title and description. "Dataclass" is not an ordinary English word, so it links everywhere; its 28 files in the learning tree all mean Python's dataclass.
+> Every line under Where to learn this was opened before it was written, on 2026-10-24. The textbook lines point at Fluent Python. Each video's chapter list was read with `cache-video-chapters.py`, and each line is described from its chapter title and the video title only; the Attrs row is the video lessons index's section "A dataclass or a pydantic model". ByteByteGo, Hello Interview and KodeKloud have no video on it. Each plan and chapter was read at its title and description. "Dataclass" is not an ordinary English word, so it links everywhere; its 28 files in the learning tree all mean Python's dataclass.

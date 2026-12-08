@@ -24,6 +24,7 @@ Information Technology, DevOps. [[Latency]] percentiles are among the metrics it
 - AI engineering, chapter 10, Logs and traces: [pages 885 to 887](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=885). Works a debugging session: metrics say something broke five minutes ago, the logs from that moment say what happened, and a trace links one request's steps, with the time and cost of each.
 - AI engineering, chapter 10, Monitoring and Observability: [pages 877 to 880](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=877). What monitoring is for, the three numbers that grade it (mean time to detection, mean time to response, change failure rate), and monitoring set against observability.
 - System design interview, chapter 1, Logging, metrics, automation: [page 26](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=26). Error logs aggregated in one place, and host, tier-level and business metrics, as the tools a site needs once it grows.
+- Designing machine learning systems, chapter 8, Observability: [page 302](../../Mathematics/references/textbooks/ai-engineering/designing-machine-learning-systems.pdf#page=302). Observability as instrumenting a system so its internal state can be worked out from what it emits, set against monitoring, on a model in production.
 
 **Videos**
 

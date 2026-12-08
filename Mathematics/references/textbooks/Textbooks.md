@@ -384,6 +384,22 @@ table on this page gives PDF pages.
 | the reparameterization trick for a Gaussian: ε ∼ N(0, I), z = µ + σ ⊙ ε (section 2.5, equations 2.38 to 2.40) | [an introduction to variational autoencoders](machine-learning/introduction-to-variational-autoencoders.pdf#page=28) | 28 |
 | the reparameterization trick in general: z = g(ε, φ, x) with ε independent of φ, so the gradient moves inside the expectation (section 2.4) | [an introduction to variational autoencoders](machine-learning/introduction-to-variational-autoencoders.pdf#page=23) | 23 |
 | PCA defined: pick orthonormal directions of greatest variance one at a time, so the covariance matrix becomes diagonal; the ordered directions are the principal components (section IV.D) | [a tutorial on principal component analysis](linear-algebra/principal-component-analysis-tutorial.pdf#page=5) | 5 |
+| data leakage | [designing ML systems](ai-engineering/designing-machine-learning-systems.pdf#page=183) | 183 |
+| simple random and stratified sampling | [designing ML systems](ai-engineering/designing-machine-learning-systems.pdf#page=118) | 118 |
+| baselines to compare a model against | [designing ML systems](ai-engineering/designing-machine-learning-systems.pdf#page=213) | 213 |
+| model calibration and calibration curves | [designing ML systems](ai-engineering/designing-machine-learning-systems.pdf#page=219) | 219 |
+| Parquet, row-major against column-major | [designing ML systems](ai-engineering/designing-machine-learning-systems.pdf#page=87) | 87 |
+| quantization of model weights | [designing ML systems](ai-engineering/designing-machine-learning-systems.pdf#page=256) | 256 |
+| model store (registry) | [designing ML systems](ai-engineering/designing-machine-learning-systems.pdf#page=380) | 380 |
+| batch against online prediction | [designing ML systems](ai-engineering/designing-machine-learning-systems.pdf#page=238) | 238 |
+| decorators | [fluent Python](software-engineering/fluent-python.pdf#page=471) | 471 |
+| type hints | [fluent Python](software-engineering/fluent-python.pdf#page=400) | 400 |
+| running mypy, gradual typing | [fluent Python](software-engineering/fluent-python.pdf#page=403) | 403 |
+| @contextmanager with yield | [fluent Python](software-engineering/fluent-python.pdf#page=961) | 961 |
+| list comprehensions | [fluent Python](software-engineering/fluent-python.pdf#page=60) | 60 |
+| CPU-bound work blocking the event loop | [fluent Python](software-engineering/fluent-python.pdf#page=1173) | 1173 |
+| native coroutines, definitions | [fluent Python](software-engineering/fluent-python.pdf#page=1107) | 1107 |
+| iterables against iterators | [fluent Python](software-engineering/fluent-python.pdf#page=863) | 863 |
 
 ## general/
 
@@ -4122,6 +4138,97 @@ Lakeflow Declarative Pipelines) and Databricks Asset Bundles (now Declarative Au
 | RAG with a fine-tuned OSS model | [75](ai-engineering/big-book-of-mlops.pdf#page=75) |
 | 7 Conclusion | [78](ai-engineering/big-book-of-mlops.pdf#page=78) |
 
+### Designing machine learning systems
+
+`ai-engineering/designing-machine-learning-systems.pdf`, 477 pages. Chip Huyen, *Designing Machine
+Learning Systems*, O'Reilly Media. A published book on building machine learning systems that run in
+production: framing the problem, data engineering, training data (sampling, labelling, class
+imbalance, augmentation), feature engineering and data leakage, model development and offline
+evaluation, deployment (batch against online prediction, model compression), distribution shifts and
+monitoring, continual learning and testing in production, MLOps infrastructure, and the people side.
+Was `Designing Machine Learning Systems.pdf`.
+
+**Page numbers.** Every number here is a PDF page. The table is the PDF's own outline, chapters and
+their sections. **Its index** is on PDF pages 428 to 475.
+
+| Chapter or section | PDF page |
+| --- | --- |
+| Preface | [7](ai-engineering/designing-machine-learning-systems.pdf#page=7) |
+| Who This Book Is For | [8](ai-engineering/designing-machine-learning-systems.pdf#page=8) |
+| What This Book Is Not | [10](ai-engineering/designing-machine-learning-systems.pdf#page=10) |
+| Navigating This Book | [12](ai-engineering/designing-machine-learning-systems.pdf#page=12) |
+| GitHub Repository and Community | [13](ai-engineering/designing-machine-learning-systems.pdf#page=13) |
+| Conventions Used in This Book | [13](ai-engineering/designing-machine-learning-systems.pdf#page=13) |
+| Using Code Examples | [14](ai-engineering/designing-machine-learning-systems.pdf#page=14) |
+| O’Reilly Online Learning | [15](ai-engineering/designing-machine-learning-systems.pdf#page=15) |
+| How to Contact Us | [15](ai-engineering/designing-machine-learning-systems.pdf#page=15) |
+| Acknowledgments | [16](ai-engineering/designing-machine-learning-systems.pdf#page=16) |
+| 1 Overview of Machine Learning Systems | [18](ai-engineering/designing-machine-learning-systems.pdf#page=18) |
+| When to Use Machine Learning | [20](ai-engineering/designing-machine-learning-systems.pdf#page=20) |
+| Understanding Machine Learning Systems | [32](ai-engineering/designing-machine-learning-systems.pdf#page=32) |
+| Summary | [47](ai-engineering/designing-machine-learning-systems.pdf#page=47) |
+| 2 Introduction to Machine Learning Systems Design | [51](ai-engineering/designing-machine-learning-systems.pdf#page=51) |
+| Business and ML Objectives | [52](ai-engineering/designing-machine-learning-systems.pdf#page=52) |
+| Requirements for ML Systems | [55](ai-engineering/designing-machine-learning-systems.pdf#page=55) |
+| Iterative Process | [59](ai-engineering/designing-machine-learning-systems.pdf#page=59) |
+| Framing ML Problems | [63](ai-engineering/designing-machine-learning-systems.pdf#page=63) |
+| Mind Versus Data | [72](ai-engineering/designing-machine-learning-systems.pdf#page=72) |
+| Summary | [76](ai-engineering/designing-machine-learning-systems.pdf#page=76) |
+| 3 Data Engineering Fundamentals | [80](ai-engineering/designing-machine-learning-systems.pdf#page=80) |
+| Data Sources | [81](ai-engineering/designing-machine-learning-systems.pdf#page=81) |
+| Data Formats | [83](ai-engineering/designing-machine-learning-systems.pdf#page=83) |
+| Data Models | [90](ai-engineering/designing-machine-learning-systems.pdf#page=90) |
+| Data Storage Engines and Processing | [103](ai-engineering/designing-machine-learning-systems.pdf#page=103) |
+| Modes of Dataflow | [107](ai-engineering/designing-machine-learning-systems.pdf#page=107) |
+| Batch Processing Versus Stream Processing | [111](ai-engineering/designing-machine-learning-systems.pdf#page=111) |
+| Summary | [113](ai-engineering/designing-machine-learning-systems.pdf#page=113) |
+| 4 Training Data | [116](ai-engineering/designing-machine-learning-systems.pdf#page=116) |
+| Sampling | [116](ai-engineering/designing-machine-learning-systems.pdf#page=116) |
+| Labeling | [120](ai-engineering/designing-machine-learning-systems.pdf#page=120) |
+| Class Imbalance | [137](ai-engineering/designing-machine-learning-systems.pdf#page=137) |
+| Data Augmentation | [157](ai-engineering/designing-machine-learning-systems.pdf#page=157) |
+| Summary | [163](ai-engineering/designing-machine-learning-systems.pdf#page=163) |
+| 5 Feature Engineering | [166](ai-engineering/designing-machine-learning-systems.pdf#page=166) |
+| Learned Features Versus Engineered Features | [166](ai-engineering/designing-machine-learning-systems.pdf#page=166) |
+| Common Feature Engineering Operations | [169](ai-engineering/designing-machine-learning-systems.pdf#page=169) |
+| Data Leakage | [183](ai-engineering/designing-machine-learning-systems.pdf#page=183) |
+| Engineering Good Features | [186](ai-engineering/designing-machine-learning-systems.pdf#page=186) |
+| Summary | [189](ai-engineering/designing-machine-learning-systems.pdf#page=189) |
+| 6 Model Development and Offline Evaluation | [191](ai-engineering/designing-machine-learning-systems.pdf#page=191) |
+| Model Development and Training | [191](ai-engineering/designing-machine-learning-systems.pdf#page=191) |
+| Model Offline Evaluation | [213](ai-engineering/designing-machine-learning-systems.pdf#page=213) |
+| Summary | [228](ai-engineering/designing-machine-learning-systems.pdf#page=228) |
+| 7 Model Deployment and Prediction Service | [231](ai-engineering/designing-machine-learning-systems.pdf#page=231) |
+| Machine Learning Deployment Myths | [235](ai-engineering/designing-machine-learning-systems.pdf#page=235) |
+| Batch Prediction Versus Online Prediction | [238](ai-engineering/designing-machine-learning-systems.pdf#page=238) |
+| Model Compression | [252](ai-engineering/designing-machine-learning-systems.pdf#page=252) |
+| ML on the Cloud and on the Edge | [260](ai-engineering/designing-machine-learning-systems.pdf#page=260) |
+| Summary | [272](ai-engineering/designing-machine-learning-systems.pdf#page=272) |
+| 8 Data Distribution Shifts and Monitoring | [279](ai-engineering/designing-machine-learning-systems.pdf#page=279) |
+| Causes of ML System Failures | [279](ai-engineering/designing-machine-learning-systems.pdf#page=279) |
+| Data Distribution Shifts | [288](ai-engineering/designing-machine-learning-systems.pdf#page=288) |
+| Monitoring and Observability | [296](ai-engineering/designing-machine-learning-systems.pdf#page=296) |
+| Summary | [303](ai-engineering/designing-machine-learning-systems.pdf#page=303) |
+| 9 Continual Learning and Test in Production | [306](ai-engineering/designing-machine-learning-systems.pdf#page=306) |
+| Continual Learning | [307](ai-engineering/designing-machine-learning-systems.pdf#page=307) |
+| Test in Production | [329](ai-engineering/designing-machine-learning-systems.pdf#page=329) |
+| Summary | [341](ai-engineering/designing-machine-learning-systems.pdf#page=341) |
+| 10 Infrastructure and Tooling for MLOps | [345](ai-engineering/designing-machine-learning-systems.pdf#page=345) |
+| Storage and Compute | [349](ai-engineering/designing-machine-learning-systems.pdf#page=349) |
+| Development Environment | [356](ai-engineering/designing-machine-learning-systems.pdf#page=356) |
+| Resource Management | [367](ai-engineering/designing-machine-learning-systems.pdf#page=367) |
+| ML Platform | [377](ai-engineering/designing-machine-learning-systems.pdf#page=377) |
+| Build Versus Buy | [388](ai-engineering/designing-machine-learning-systems.pdf#page=388) |
+| Summary | [390](ai-engineering/designing-machine-learning-systems.pdf#page=390) |
+| 11 The Human Side of Machine Learning | [395](ai-engineering/designing-machine-learning-systems.pdf#page=395) |
+| User Experience | [395](ai-engineering/designing-machine-learning-systems.pdf#page=395) |
+| Team Structure | [399](ai-engineering/designing-machine-learning-systems.pdf#page=399) |
+| Responsible AI | [406](ai-engineering/designing-machine-learning-systems.pdf#page=406) |
+| Summary | [423](ai-engineering/designing-machine-learning-systems.pdf#page=423) |
+| Epilogue | [427](ai-engineering/designing-machine-learning-systems.pdf#page=427) |
+| Index | [428](ai-engineering/designing-machine-learning-systems.pdf#page=428) |
+| About the Author | [476](ai-engineering/designing-machine-learning-systems.pdf#page=476) |
+
 ## software-engineering/
 
 ### Code simplicity
@@ -4183,6 +4290,241 @@ PDF's own outline, chapters and their sections.
 | Chapter 9. Testing | [81](software-engineering/code-simplicity.pdf#page=81) |
 | Appendix A. The Laws of Software Design | [83](software-engineering/code-simplicity.pdf#page=83) |
 | Appendix B. Facts, Laws, Rules, and Definitions | [85](software-engineering/code-simplicity.pdf#page=85) |
+
+### Fluent Python
+
+`software-engineering/fluent-python.pdf`, 1428 pages. Luciano Ramalho, *Fluent Python*, second
+edition, O'Reilly Media. A published book on writing idiomatic Python: the data model and special
+methods, sequences, dictionaries and sets, Unicode, data classes, references and mutability,
+functions, type hints, decorators and closures, protocols and ABCs, inheritance, operator
+overloading, iterators and generators, context managers, concurrency and asyncio, properties,
+descriptors and metaclasses. Was `Fluent Python.pdf`.
+
+**Page numbers.** Every number here is a PDF page. The table is the PDF's own outline, chapters and
+their sections, leaving out each chapter's "What's New", "Chapter Summary" and "Further Reading".
+**Its index** is on PDF pages 1346 to 1426.
+
+| Chapter or section | PDF page |
+| --- | --- |
+| Preface | [6](software-engineering/fluent-python.pdf#page=6) |
+| Who This Book Is For | [7](software-engineering/fluent-python.pdf#page=7) |
+| Who This Book Is Not For | [8](software-engineering/fluent-python.pdf#page=8) |
+| Five Books in One | [9](software-engineering/fluent-python.pdf#page=9) |
+| Hands-On Approach | [13](software-engineering/fluent-python.pdf#page=13) |
+| Soapbox: My Personal Perspective | [13](software-engineering/fluent-python.pdf#page=13) |
+| Companion Website: fluentpython.com | [14](software-engineering/fluent-python.pdf#page=14) |
+| Conventions Used in This Book | [14](software-engineering/fluent-python.pdf#page=14) |
+| Using Code Examples | [15](software-engineering/fluent-python.pdf#page=15) |
+| O’Reilly Online Learning | [16](software-engineering/fluent-python.pdf#page=16) |
+| How to Contact Us | [16](software-engineering/fluent-python.pdf#page=16) |
+| Acknowledgments | [17](software-engineering/fluent-python.pdf#page=17) |
+| I. Data Structures | [22](software-engineering/fluent-python.pdf#page=22) |
+| 1 The Python Data Model | [23](software-engineering/fluent-python.pdf#page=23) |
+| A Pythonic Card Deck | [25](software-engineering/fluent-python.pdf#page=25) |
+| How Special Methods Are Used | [29](software-engineering/fluent-python.pdf#page=29) |
+| Overview of Special Methods | [39](software-engineering/fluent-python.pdf#page=39) |
+| Why len Is Not a Method | [48](software-engineering/fluent-python.pdf#page=48) |
+| 2 An Array of Sequences | [54](software-engineering/fluent-python.pdf#page=54) |
+| Overview of Built-In Sequences | [56](software-engineering/fluent-python.pdf#page=56) |
+| List Comprehensions and Generator Expressions | [60](software-engineering/fluent-python.pdf#page=60) |
+| Tuples Are Not Just Immutable Lists | [67](software-engineering/fluent-python.pdf#page=67) |
+| Unpacking Sequences and Iterables | [80](software-engineering/fluent-python.pdf#page=80) |
+| Pattern Matching with Sequences | [84](software-engineering/fluent-python.pdf#page=84) |
+| Slicing | [98](software-engineering/fluent-python.pdf#page=98) |
+| Using + and * with Sequences | [103](software-engineering/fluent-python.pdf#page=103) |
+| list.sort Versus the sorted Built-In | [110](software-engineering/fluent-python.pdf#page=110) |
+| When a List Is Not the Answer | [113](software-engineering/fluent-python.pdf#page=113) |
+| 3 Dictionaries and Sets | [148](software-engineering/fluent-python.pdf#page=148) |
+| Modern dict Syntax | [150](software-engineering/fluent-python.pdf#page=150) |
+| Pattern Matching with Mappings | [152](software-engineering/fluent-python.pdf#page=152) |
+| Standard API of Mapping Types | [155](software-engineering/fluent-python.pdf#page=155) |
+| Automatic Handling of Missing Keys | [170](software-engineering/fluent-python.pdf#page=170) |
+| Variations of dict | [176](software-engineering/fluent-python.pdf#page=176) |
+| Immutable Mappings | [182](software-engineering/fluent-python.pdf#page=182) |
+| Dictionary Views | [183](software-engineering/fluent-python.pdf#page=183) |
+| Practical Consequences of How dict Works | [184](software-engineering/fluent-python.pdf#page=184) |
+| Set Theory | [186](software-engineering/fluent-python.pdf#page=186) |
+| Practical Consequences of How Sets Work | [189](software-engineering/fluent-python.pdf#page=189) |
+| Set Operations on dict Views | [204](software-engineering/fluent-python.pdf#page=204) |
+| 4 Unicode Text Versus Bytes | [217](software-engineering/fluent-python.pdf#page=217) |
+| Character Issues | [218](software-engineering/fluent-python.pdf#page=218) |
+| Byte Essentials | [220](software-engineering/fluent-python.pdf#page=220) |
+| Basic Encoders/Decoders | [223](software-engineering/fluent-python.pdf#page=223) |
+| Understanding Encode/Decode Problems | [226](software-engineering/fluent-python.pdf#page=226) |
+| Handling Text Files | [234](software-engineering/fluent-python.pdf#page=234) |
+| Normalizing Unicode for Reliable Comparisons | [246](software-engineering/fluent-python.pdf#page=246) |
+| Sorting Unicode Text | [255](software-engineering/fluent-python.pdf#page=255) |
+| The Unicode Database | [259](software-engineering/fluent-python.pdf#page=259) |
+| Dual-Mode str and bytes APIs | [265](software-engineering/fluent-python.pdf#page=265) |
+| 5 Data Class Builders | [277](software-engineering/fluent-python.pdf#page=277) |
+| Overview of Data Class Builders | [278](software-engineering/fluent-python.pdf#page=278) |
+| Classic Named Tuples | [289](software-engineering/fluent-python.pdf#page=289) |
+| Typed Named Tuples | [294](software-engineering/fluent-python.pdf#page=294) |
+| Type Hints 101 | [295](software-engineering/fluent-python.pdf#page=295) |
+| More About @dataclass | [302](software-engineering/fluent-python.pdf#page=302) |
+| Data Class as a Code Smell | [322](software-engineering/fluent-python.pdf#page=322) |
+| Pattern Matching Class Instances | [325](software-engineering/fluent-python.pdf#page=325) |
+| 6 Object References, Mutability, and Recycling | [337](software-engineering/fluent-python.pdf#page=337) |
+| Variables Are Not Boxes | [338](software-engineering/fluent-python.pdf#page=338) |
+| Identity, Equality, and Aliases | [342](software-engineering/fluent-python.pdf#page=342) |
+| Copies Are Shallow by Default | [347](software-engineering/fluent-python.pdf#page=347) |
+| Function Parameters as References | [352](software-engineering/fluent-python.pdf#page=352) |
+| del and Garbage Collection | [359](software-engineering/fluent-python.pdf#page=359) |
+| Tricks Python Plays with Immutables | [362](software-engineering/fluent-python.pdf#page=362) |
+| II. Functions as Objects | [371](software-engineering/fluent-python.pdf#page=371) |
+| 7 Functions as First-Class Objects | [372](software-engineering/fluent-python.pdf#page=372) |
+| Treating a Function Like an Object | [374](software-engineering/fluent-python.pdf#page=374) |
+| Higher-Order Functions | [375](software-engineering/fluent-python.pdf#page=375) |
+| Anonymous Functions | [378](software-engineering/fluent-python.pdf#page=378) |
+| The Nine Flavors of Callable Objects | [380](software-engineering/fluent-python.pdf#page=380) |
+| User-Defined Callable Types | [382](software-engineering/fluent-python.pdf#page=382) |
+| From Positional to Keyword-Only Parameters | [384](software-engineering/fluent-python.pdf#page=384) |
+| Packages for Functional Programming | [387](software-engineering/fluent-python.pdf#page=387) |
+| 8 Type Hints in Functions | [400](software-engineering/fluent-python.pdf#page=400) |
+| About Gradual Typing | [401](software-engineering/fluent-python.pdf#page=401) |
+| Gradual Typing in Practice | [403](software-engineering/fluent-python.pdf#page=403) |
+| Types Are Defined by Supported Operations | [410](software-engineering/fluent-python.pdf#page=410) |
+| Types Usable in Annotations | [416](software-engineering/fluent-python.pdf#page=416) |
+| Annotating Positional Only and Variadic Parameters | [455](software-engineering/fluent-python.pdf#page=455) |
+| Imperfect Typing and Strong Testing | [456](software-engineering/fluent-python.pdf#page=456) |
+| 9 Decorators and Closures | [469](software-engineering/fluent-python.pdf#page=469) |
+| Decorators 101 | [471](software-engineering/fluent-python.pdf#page=471) |
+| When Python Executes Decorators | [472](software-engineering/fluent-python.pdf#page=472) |
+| Registration Decorators | [474](software-engineering/fluent-python.pdf#page=474) |
+| Variable Scope Rules | [475](software-engineering/fluent-python.pdf#page=475) |
+| Closures | [479](software-engineering/fluent-python.pdf#page=479) |
+| The nonlocal Declaration | [483](software-engineering/fluent-python.pdf#page=483) |
+| Implementing a Simple Decorator | [486](software-engineering/fluent-python.pdf#page=486) |
+| Decorators in the Standard Library | [489](software-engineering/fluent-python.pdf#page=489) |
+| Parameterized Decorators | [500](software-engineering/fluent-python.pdf#page=500) |
+| 10 Design Patterns with First-Class Functions | [516](software-engineering/fluent-python.pdf#page=516) |
+| Case Study: Refactoring Strategy | [517](software-engineering/fluent-python.pdf#page=517) |
+| Decorator-Enhanced Strategy Pattern | [531](software-engineering/fluent-python.pdf#page=531) |
+| The Command Pattern | [533](software-engineering/fluent-python.pdf#page=533) |
+| III. Classes and Protocols | [543](software-engineering/fluent-python.pdf#page=543) |
+| 11 A Pythonic Object | [544](software-engineering/fluent-python.pdf#page=544) |
+| Object Representations | [546](software-engineering/fluent-python.pdf#page=546) |
+| Vector Class Redux | [547](software-engineering/fluent-python.pdf#page=547) |
+| An Alternative Constructor | [550](software-engineering/fluent-python.pdf#page=550) |
+| classmethod Versus staticmethod | [551](software-engineering/fluent-python.pdf#page=551) |
+| Formatted Displays | [552](software-engineering/fluent-python.pdf#page=552) |
+| A Hashable Vector2d | [557](software-engineering/fluent-python.pdf#page=557) |
+| Supporting Positional Pattern Matching | [560](software-engineering/fluent-python.pdf#page=560) |
+| Complete Listing of Vector2d, Version 3 | [562](software-engineering/fluent-python.pdf#page=562) |
+| Private and “Protected” Attributes in Python | [566](software-engineering/fluent-python.pdf#page=566) |
+| Saving Memory with __slots__ | [569](software-engineering/fluent-python.pdf#page=569) |
+| Overriding Class Attributes | [574](software-engineering/fluent-python.pdf#page=574) |
+| 12 Special Methods for Sequences | [586](software-engineering/fluent-python.pdf#page=586) |
+| Vector: A User-Defined Sequence Type | [587](software-engineering/fluent-python.pdf#page=587) |
+| Vector Take #1: Vector2d Compatible | [588](software-engineering/fluent-python.pdf#page=588) |
+| Protocols and Duck Typing | [592](software-engineering/fluent-python.pdf#page=592) |
+| Vector Take #2: A Sliceable Sequence | [593](software-engineering/fluent-python.pdf#page=593) |
+| Vector Take #3: Dynamic Attribute Access | [598](software-engineering/fluent-python.pdf#page=598) |
+| Vector Take #4: Hashing and a Faster == | [603](software-engineering/fluent-python.pdf#page=603) |
+| Vector Take #5: Formatting | [611](software-engineering/fluent-python.pdf#page=611) |
+| 13 Interfaces, Protocols, and ABCs | [629](software-engineering/fluent-python.pdf#page=629) |
+| The Typing Map | [630](software-engineering/fluent-python.pdf#page=630) |
+| Two Kinds of Protocols | [633](software-engineering/fluent-python.pdf#page=633) |
+| Programming Ducks | [636](software-engineering/fluent-python.pdf#page=636) |
+| Goose Typing | [644](software-engineering/fluent-python.pdf#page=644) |
+| Static Protocols | [673](software-engineering/fluent-python.pdf#page=673) |
+| 14 Inheritance: For Better or for Worse | [703](software-engineering/fluent-python.pdf#page=703) |
+| The super() Function | [705](software-engineering/fluent-python.pdf#page=705) |
+| Subclassing Built-In Types Is Tricky | [707](software-engineering/fluent-python.pdf#page=707) |
+| Multiple Inheritance and Method Resolution Order | [711](software-engineering/fluent-python.pdf#page=711) |
+| Mixin Classes | [719](software-engineering/fluent-python.pdf#page=719) |
+| Multiple Inheritance in the Real World | [722](software-engineering/fluent-python.pdf#page=722) |
+| Coping with Inheritance | [734](software-engineering/fluent-python.pdf#page=734) |
+| 15 More About Type Hints | [748](software-engineering/fluent-python.pdf#page=748) |
+| Overloaded Signatures | [749](software-engineering/fluent-python.pdf#page=749) |
+| TypedDict | [757](software-engineering/fluent-python.pdf#page=757) |
+| Type Casting | [766](software-engineering/fluent-python.pdf#page=766) |
+| Reading Type Hints at Runtime | [769](software-engineering/fluent-python.pdf#page=769) |
+| Implementing a Generic Class | [775](software-engineering/fluent-python.pdf#page=775) |
+| Variance | [778](software-engineering/fluent-python.pdf#page=778) |
+| Implementing a Generic Static Protocol | [787](software-engineering/fluent-python.pdf#page=787) |
+| 16 Operator Overloading | [809](software-engineering/fluent-python.pdf#page=809) |
+| Operator Overloading 101 | [811](software-engineering/fluent-python.pdf#page=811) |
+| Unary Operators | [811](software-engineering/fluent-python.pdf#page=811) |
+| Overloading + for Vector Addition | [815](software-engineering/fluent-python.pdf#page=815) |
+| Overloading * for Scalar Multiplication | [823](software-engineering/fluent-python.pdf#page=823) |
+| Using @ as an Infix Operator | [825](software-engineering/fluent-python.pdf#page=825) |
+| Wrapping-Up Arithmetic Operators | [827](software-engineering/fluent-python.pdf#page=827) |
+| Rich Comparison Operators | [833](software-engineering/fluent-python.pdf#page=833) |
+| Augmented Assignment Operators | [842](software-engineering/fluent-python.pdf#page=842) |
+| IV. Control Flow | [855](software-engineering/fluent-python.pdf#page=855) |
+| 17 Iterators, Generators, and Classic Coroutines | [856](software-engineering/fluent-python.pdf#page=856) |
+| A Sequence of Words | [858](software-engineering/fluent-python.pdf#page=858) |
+| Why Sequences Are Iterable: The iter Function | [860](software-engineering/fluent-python.pdf#page=860) |
+| Iterables Versus Iterators | [863](software-engineering/fluent-python.pdf#page=863) |
+| Sentence Classes with __iter__ | [868](software-engineering/fluent-python.pdf#page=868) |
+| Lazy Sentences | [877](software-engineering/fluent-python.pdf#page=877) |
+| When to Use Generator Expressions | [880](software-engineering/fluent-python.pdf#page=880) |
+| An Arithmetic Progression Generator | [883](software-engineering/fluent-python.pdf#page=883) |
+| Generator Functions in the Standard Library | [887](software-engineering/fluent-python.pdf#page=887) |
+| Iterable Reducing Functions | [913](software-engineering/fluent-python.pdf#page=913) |
+| Subgenerators with yield from | [920](software-engineering/fluent-python.pdf#page=920) |
+| Generic Iterable Types | [929](software-engineering/fluent-python.pdf#page=929) |
+| Classic Coroutines | [931](software-engineering/fluent-python.pdf#page=931) |
+| 18 with, match, and else Blocks | [952](software-engineering/fluent-python.pdf#page=952) |
+| Context Managers and with Blocks | [953](software-engineering/fluent-python.pdf#page=953) |
+| Pattern Matching in lis.py: A Case Study | [966](software-engineering/fluent-python.pdf#page=966) |
+| Do This, Then That: else Blocks Beyond if | [989](software-engineering/fluent-python.pdf#page=989) |
+| 19 Concurrency Models in Python | [1002](software-engineering/fluent-python.pdf#page=1002) |
+| The Big Picture | [1003](software-engineering/fluent-python.pdf#page=1003) |
+| A Bit of Jargon | [1004](software-engineering/fluent-python.pdf#page=1004) |
+| A Concurrent Hello World | [1010](software-engineering/fluent-python.pdf#page=1010) |
+| The Real Impact of the GIL | [1024](software-engineering/fluent-python.pdf#page=1024) |
+| A Homegrown Process Pool | [1028](software-engineering/fluent-python.pdf#page=1028) |
+| Python in the Multicore World | [1039](software-engineering/fluent-python.pdf#page=1039) |
+| 20 Concurrent Executors | [1065](software-engineering/fluent-python.pdf#page=1065) |
+| Concurrent Web Downloads | [1066](software-engineering/fluent-python.pdf#page=1066) |
+| Launching Processes with concurrent.futures | [1078](software-engineering/fluent-python.pdf#page=1078) |
+| Experimenting with Executor.map | [1083](software-engineering/fluent-python.pdf#page=1083) |
+| Downloads with Progress Display and Error Handling | [1086](software-engineering/fluent-python.pdf#page=1086) |
+| 21 Asynchronous Programming | [1105](software-engineering/fluent-python.pdf#page=1105) |
+| A Few Definitions | [1107](software-engineering/fluent-python.pdf#page=1107) |
+| An asyncio Example: Probing Domains | [1108](software-engineering/fluent-python.pdf#page=1108) |
+| New Concept: Awaitable | [1112](software-engineering/fluent-python.pdf#page=1112) |
+| Downloading with asyncio and HTTPX | [1113](software-engineering/fluent-python.pdf#page=1113) |
+| Asynchronous Context Managers | [1119](software-engineering/fluent-python.pdf#page=1119) |
+| Enhancing the asyncio Downloader | [1121](software-engineering/fluent-python.pdf#page=1121) |
+| Delegating Tasks to Executors | [1132](software-engineering/fluent-python.pdf#page=1132) |
+| Writing asyncio Servers | [1134](software-engineering/fluent-python.pdf#page=1134) |
+| Asynchronous Iteration and Asynchronous Iterables | [1150](software-engineering/fluent-python.pdf#page=1150) |
+| async Beyond asyncio: Curio | [1162](software-engineering/fluent-python.pdf#page=1162) |
+| Type Hinting Asynchronous Objects | [1165](software-engineering/fluent-python.pdf#page=1165) |
+| How Async Works and How It Doesn’t | [1167](software-engineering/fluent-python.pdf#page=1167) |
+| V. Metaprogramming | [1183](software-engineering/fluent-python.pdf#page=1183) |
+| 22 Dynamic Attributes and Properties | [1184](software-engineering/fluent-python.pdf#page=1184) |
+| Data Wrangling with Dynamic Attributes | [1185](software-engineering/fluent-python.pdf#page=1185) |
+| Computed Properties | [1195](software-engineering/fluent-python.pdf#page=1195) |
+| Using a Property for Attribute Validation | [1209](software-engineering/fluent-python.pdf#page=1209) |
+| A Proper Look at Properties | [1212](software-engineering/fluent-python.pdf#page=1212) |
+| Coding a Property Factory | [1219](software-engineering/fluent-python.pdf#page=1219) |
+| Handling Attribute Deletion | [1222](software-engineering/fluent-python.pdf#page=1222) |
+| Essential Attributes and Functions for Attribute Handling | [1224](software-engineering/fluent-python.pdf#page=1224) |
+| 23 Attribute Descriptors | [1238](software-engineering/fluent-python.pdf#page=1238) |
+| Descriptor Example: Attribute Validation | [1239](software-engineering/fluent-python.pdf#page=1239) |
+| Overriding Versus Nonoverriding Descriptors | [1255](software-engineering/fluent-python.pdf#page=1255) |
+| Methods Are Descriptors | [1262](software-engineering/fluent-python.pdf#page=1262) |
+| Descriptor Usage Tips | [1265](software-engineering/fluent-python.pdf#page=1265) |
+| Descriptor Docstring and Overriding Deletion | [1267](software-engineering/fluent-python.pdf#page=1267) |
+| 24 Class Metaprogramming | [1277](software-engineering/fluent-python.pdf#page=1277) |
+| Classes as Objects | [1279](software-engineering/fluent-python.pdf#page=1279) |
+| type: The Built-In Class Factory | [1280](software-engineering/fluent-python.pdf#page=1280) |
+| A Class Factory Function | [1282](software-engineering/fluent-python.pdf#page=1282) |
+| Introducing __init_subclass__ | [1285](software-engineering/fluent-python.pdf#page=1285) |
+| Enhancing Classes with a Class Decorator | [1294](software-engineering/fluent-python.pdf#page=1294) |
+| What Happens When: Import Time Versus Runtime | [1298](software-engineering/fluent-python.pdf#page=1298) |
+| Metaclasses 101 | [1304](software-engineering/fluent-python.pdf#page=1304) |
+| A Metaclass Solution for Checked | [1319](software-engineering/fluent-python.pdf#page=1319) |
+| Metaclasses in the Real World | [1326](software-engineering/fluent-python.pdf#page=1326) |
+| A Metaclass Hack with __prepare__ | [1329](software-engineering/fluent-python.pdf#page=1329) |
+| Wrapping Up | [1332](software-engineering/fluent-python.pdf#page=1332) |
+| Afterword | [1342](software-engineering/fluent-python.pdf#page=1342) |
+| Index | [1346](software-engineering/fluent-python.pdf#page=1346) |
+| About the Author | [1427](software-engineering/fluent-python.pdf#page=1427) |
 
 ## database-systems/
 

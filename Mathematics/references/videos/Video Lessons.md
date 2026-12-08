@@ -268,6 +268,14 @@ The reference shelf for the moment a derivation stalls on a word a video could t
 - [[#Guidance as a difference of noise predictions, in code]]
 - [[#Products of experts against mixtures]]
 - [[#Composing diffusion models by prompt]]
+- [[#BM25]]
+- [[#TF-IDF]]
+- [[#Information retrieval]]
+- [[#Semantic search]]
+- [[#Hybrid search]]
+- [[#LLM-as-a-judge]]
+- [[#The ReAct agent loop]]
+- [[#Perplexity]]
 
 ## Substituting a new variable into an integral (u-substitution)
 
@@ -3990,4 +3998,117 @@ Yilun Du, from the open web, and 3Blue1Brown on composing models by prompt, in t
 | 3 | Composition as a sum of energies on a problem no model saw whole: one energy per edge colours a graph, and a one-queen energy summed over every row, column and diagonal solves eight queens 97% of the time | Worked example, open web | [Yilun Du, Simons Institute, 35:06 to 37:41](https://www.youtube.com/watch?v=6t8tLVSIxyQ&t=2106s) |
 
 No talk by the authors of Composable Diffusion or of Reduce, Reuse, Recycle was found, no listed creator teaches conjunction or negation of prompts, and none of these derives an operator or runs the Metropolis-corrected sampler. Times are caption-read from each video's captions, so each start and end is good to about 30 seconds.
+<!-- /video-table -->
+
+## BM25
+
+<!-- video-table: bm25 rev=1 -->
+BM25 ("best match", version 25) scores how well a document's words match a query's words. Abhishek Thakur, then Dave Ebbelaar, in the order to watch:
+
+| Order | What it covers | Kind | Code it writes | Watch |
+|---|---|---|---|---|
+| 1 | The three things the score looks at: how often the query word appears, how rare the word is across all documents, and how long the document is | Intuition | none | [Abhishek Thakur, intro to BM25, 1:00 to 3:15](https://www.youtube.com/watch?v=TW9vHU1GpU4&t=60s) |
+| 2 | The formula's three parts, then its two settings: k1, how much a repeated word keeps adding, and b, how hard a long document is marked down | Intuition | none | [Abhishek Thakur, intro to BM25, 3:15 to 7:00](https://www.youtube.com/watch?v=TW9vHU1GpU4&t=195s) |
+| 3 | BM25 switched on in the Vespa search engine, then four scoring setups compared on about 4 million documents | Code walk | Vespa rank profiles with k1 and b | [Abhishek Thakur, intro to BM25, 7:00 to 14:30](https://www.youtube.com/watch?v=TW9vHU1GpU4&t=420s) |
+| 4 | One question tokenised and searched against a finance collection with a Python library, returning scores and documents | Code walk | `retrieve` with the `bm25s` library | [Dave Ebbelaar, hybrid search guide, 19:25 to 22:10](https://www.youtube.com/watch?v=XvKiTfd6Xvo&t=1165s) |
+
+Neither works a BM25 score by hand with numbers, and the formula is read out without a derivation. Times are caption-read from the automatic captions on 2026-12-08, good to about 30 seconds.
+<!-- /video-table -->
+
+## TF-IDF
+
+<!-- video-table: tf-idf rev=1 -->
+TF-IDF is term frequency (how often a word is in one document) times inverse document frequency (a bigger number the fewer documents hold the word). Stanford CS124 (Dan Jurafsky and Christopher Manning's course), in the order to watch:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | Term frequency: why ten mentions should not count ten times as much, and the logarithm that damps the count | Worked example | [CS124, 8.3, 0:00 to 5:59](https://www.youtube.com/watch?v=9UXM2NXVYY0&t=0s) |
+| 2 | Inverse document frequency on a collection of a million documents: a word in one document weighs 6, a word in every document weighs 0 | Worked example | [CS124, 8.4, 0:00 to 10:16](https://www.youtube.com/watch?v=7nWlI_TVid0&t=0s) |
+| 3 | The two multiplied, and summed over the words a query and a document share | Intuition | [CS124, 8.5, 0:00 to 3:42](https://www.youtube.com/watch?v=4-P3ckZprBk&t=0s) |
+| 4 | Each document as a list of weights, compared by the angle between lists so that length does not decide | Intuition | [CS124, 8.6, 0:00 to 16:22](https://www.youtube.com/watch?v=o5nflzfX5tw&t=0s) |
+| 5 | The weighting variants and a query scored against a document with numbers | Worked example | [CS124, 8.7, 0:00 to 12:47](https://www.youtube.com/watch?v=k1tD7pYKWuM&t=0s) |
+
+These lectures do not cover BM25. Times are caption-read from the automatic captions on 2026-12-08, good to about 30 seconds.
+<!-- /video-table -->
+
+## Information retrieval
+
+<!-- video-table: information-retrieval rev=1 -->
+Information retrieval is getting back (retrieval) the documents that hold what a person needs to know (information). Stanford CS124, in the order to watch:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | The task: a person's need becomes a query, the query runs over a collection, and results are judged by precision (the share returned that is relevant) and recall (the share of relevant ones returned) | Intuition | [CS124, 7.1, 0:00 to 9:16](https://www.youtube.com/watch?v=kNkCfaH2rxc&t=0s) |
+| 2 | Why returning every exact match gives too many or too few results, and ordering documents by a score instead | Intuition | [CS124, 8.1, 0:00 to 4:27](https://www.youtube.com/watch?v=ZrNmCtSrL48&t=0s) |
+
+The inverted index (lecture 7.3 in the same playlist) was not read, so it has no row. Times are caption-read from the automatic captions on 2026-12-08, good to about 30 seconds.
+<!-- /video-table -->
+
+## Semantic search
+
+<!-- video-table: semantic-search rev=1 -->
+Semantic search matches on meaning (semantic) rather than on shared words: each text becomes a list of numbers, and the closest lists win. Dave Ebbelaar, in the order to watch:
+
+| Order | What it covers | Kind | Code it writes | Watch |
+|---|---|---|---|---|
+| 1 | Where word matching fails, on a paraphrased question, and what a dense list of numbers (an embedding) adds | Intuition | none | [Dave Ebbelaar, hybrid search guide, 23:56 to 25:13](https://www.youtube.com/watch?v=XvKiTfd6Xvo&t=1436s) |
+| 2 | Every document in the collection embedded in batches and saved to disk | Code walk | `embeddings.py` | [Dave Ebbelaar, hybrid search guide, 25:13 to 32:11](https://www.youtube.com/watch?v=XvKiTfd6Xvo&t=1513s) |
+| 3 | The question embedded and compared with every document by cosine similarity, in NumPy with no vector database | Code walk | the dense search function | [Dave Ebbelaar, hybrid search guide, 32:11 to 36:45](https://www.youtube.com/watch?v=XvKiTfd6Xvo&t=1931s) |
+
+No row covers how an embedding model is trained or approximate nearest-neighbour search; [CME295 lecture 7 from 27:29](https://www.youtube.com/watch?v=h-7S6HNq0Vg&t=1649s) names both. Times are caption-read from the automatic captions on 2026-12-08, good to about 30 seconds.
+<!-- /video-table -->
+
+## Hybrid search
+
+<!-- video-table: hybrid-search rev=1 -->
+Hybrid search is two searches mixed (hybrid): one by shared words and one by meaning, joined into one ranked list. Dave Ebbelaar, in the order to watch:
+
+| Order | What it covers | Kind | Code it writes | Watch |
+|---|---|---|---|---|
+| 1 | Reciprocal rank fusion: each list gives a document 1 / (60 + its position), and the two are added, so raw scores on different scales never meet | Worked example | none | [Dave Ebbelaar, hybrid search guide, 37:12 to 40:30](https://www.youtube.com/watch?v=XvKiTfd6Xvo&t=2232s) |
+| 2 | The two searches run on one question and fused | Code walk | reciprocal rank fusion and the hybrid search function | [Dave Ebbelaar, hybrid search guide, 40:30 to 43:56](https://www.youtube.com/watch?v=XvKiTfd6Xvo&t=2430s) |
+| 3 | A reranker, a model that reads the question and a document together, reorders the fused list | Code walk | the rerank step with Cohere's model | [Dave Ebbelaar, hybrid search guide, 43:56 to 49:36](https://www.youtube.com/watch?v=XvKiTfd6Xvo&t=2636s) |
+| 4 | The four setups scored on 50 questions: reranked hybrid does best, and plain fusion lands between word search and meaning search | Worked example | the NDCG evaluation | [Dave Ebbelaar, hybrid search guide, 49:36 to 54:27](https://www.youtube.com/watch?v=XvKiTfd6Xvo&t=2976s) |
+
+He does not try other ways of joining the lists, such as a weighted sum of scores, and his result is one finance data set. Times are caption-read from the automatic captions on 2026-12-08, good to about 30 seconds.
+<!-- /video-table -->
+
+## LLM-as-a-judge
+
+<!-- video-table: llm-as-a-judge rev=1 -->
+LLM-as-a-judge means a large language model is given the grader's seat: it reads an answer and a rule, and rules on it. Stanford CME295, in the order to watch:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | What the judge reads (the prompt, the response, the criteria) and why it writes its reason before its score | Intuition | [CME295 lecture 8, 27:47 to 32:23](https://www.youtube.com/watch?v=8fNP4N46RRo&t=1667s) |
+| 2 | Two ways a judge leans: towards whichever answer it saw first, and towards the longer answer, with a fix for each | Intuition | [CME295 lecture 8, 38:35 to 42:17](https://www.youtube.com/watch?v=8fNP4N46RRo&t=2315s) |
+| 3 | Practice: clear criteria, pass or fail, checking against human ratings, low temperature | Intuition | [CME295 lecture 8, 47:03 to 52:37](https://www.youtube.com/watch?v=8fNP4N46RRo&t=2823s) |
+
+No row writes a judge in code or counts its agreement with people. Times are caption-read from the lecture's automatic captions on 2026-10-22, good to about 30 seconds.
+<!-- /video-table -->
+
+## The ReAct agent loop
+
+<!-- video-table: react-agent-loop rev=1 -->
+ReAct is "reason" and "act" run together: the model thinks about what it sees, does one thing with a tool, looks again, and repeats until the goal is met. Stanford CME295:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | An agent defined, then one loop of observe, plan and act: a cold teddy bear, the room read at 65 °F, the thermostat raised by 5 °F, stop | Worked example | [CME295 lecture 7, 1:31:35 to 1:38:44](https://www.youtube.com/watch?v=h-7S6HNq0Vg&t=5495s) |
+
+No code walk was found among the listed creators. Times are caption-read from the lecture's automatic captions on 2026-10-22, good to about 30 seconds.
+<!-- /video-table -->
+
+## Perplexity
+
+<!-- video-table: perplexity rev=1 -->
+Perplexity is how puzzled (perplexed) a language model is by text it has not seen, read as how many equally likely next words it is choosing between. Lower is better. Stanford CS124, in the order to watch:
+
+| Order | What it covers | Kind | Watch |
+|---|---|---|---|
+| 1 | Why a model is scored on unseen text, and a game of guessing the next word | Intuition | [CS124, 3.3, 2:00 to 5:00](https://www.youtube.com/watch?v=B_2bntDYano&t=120s) |
+| 2 | The definition: the probability of the test text, inverted, with the root taken over the number of words | Intuition | [CS124, 3.3, 5:00 to 7:00](https://www.youtube.com/watch?v=B_2bntDYano&t=300s) |
+| 3 | Ten equally likely digits give a perplexity of 10, a phone-switchboard mix gives about 53, and unigram against bigram models on newspaper text | Worked example | [CS124, 3.3, 7:00 to 12:37](https://www.youtube.com/watch?v=B_2bntDYano&t=420s) |
+
+The link to cross-entropy is not covered. Times are caption-read from the automatic captions on 2026-12-08, good to about 30 seconds.
 <!-- /video-table -->
