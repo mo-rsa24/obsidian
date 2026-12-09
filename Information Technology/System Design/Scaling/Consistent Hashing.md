@@ -20,9 +20,9 @@ Information Technology, System Design. Consistent hashing is how [[Sharding]] an
 
 **Textbooks**
 
-- System design interview, chapter 5, Design consistent hashing: [pages 71 to 85](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=71). Works the rehashing problem with numbers (8 keys on 4 servers by `hash(key) % 4`, then most keys moving when one server goes offline), then the hash ring, adding and removing a server, and virtual nodes that even out the load.
-- Grokking the system design interview, section 18, Consistent hashing: [pages 22 to 24](../../../Mathematics/references/textbooks/system-design/grokking-the-system-design-interview.pdf#page=22). Why `key % n` breaks a distributed cache when a host is added, then the ring algorithm where only k/n keys are remapped.
-- System design interview, chapter 6, Data partition: [pages 93 to 94](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=93). Consistent hashing reused to partition a key-value store across eight servers, with virtual nodes sized to each server's capacity.
+- System design interview, chapter 5, Design consistent hashing: [pages 71 to 85](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=71). Works the rehashing problem with numbers (8 keys on 4 servers by `hash(key) % 4`, then most keys moving when one server goes offline), then the hash ring, adding and removing a server, and virtual nodes that even out the load.
+- Grokking the system design interview, section 18, Consistent hashing: [pages 22 to 24](http://127.0.0.1:8765/system-design/grokking-the-system-design-interview.pdf#page=22). Why `key % n` breaks a distributed cache when a host is added, then the ring algorithm where only k/n keys are remapped.
+- System design interview, chapter 6, Data partition: [pages 93 to 94](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=93). Consistent hashing reused to partition a key-value store across eight servers, with virtual nodes sized to each server's capacity.
 
 **Videos**
 

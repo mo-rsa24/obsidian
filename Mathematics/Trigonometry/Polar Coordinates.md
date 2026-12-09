@@ -39,7 +39,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for polar coordinates]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, polar coordinates, PDF p. 68](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=68)
+Textbook: [Whitney, Trigonometry handbook, polar coordinates, PDF p. 68](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=68)
 
 ### The base word: coordinates
 
@@ -57,7 +57,7 @@ $$
 
 ### The qualifier: polar
 
-**What the word means.** Polar names the point from the pole, the origin: how far out it is, and how far it is turned from the [polar axis](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=8), the positive x-axis.
+**What the word means.** Polar names the point from the pole, the origin: how far out it is, and how far it is turned from the [polar axis](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=8), the positive x-axis.
 
 $$
 (r,\ \theta) = (1,\ 46.25^\circ)
@@ -71,7 +71,7 @@ $$
 
 ### The point: from length and angle to x and y
 
-**All the words together.** The same point can be named two ways: by its length and angle, its [polar coordinates](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=68) $(r, \theta)$, or by its $(x, y)$. The scene Dissolving the Dog draws [the two legs and their share bar](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-polar), with $\cos^2\theta + \sin^2\theta = 1$ as one bar.
+**All the words together.** The same point can be named two ways: by its length and angle, its [polar coordinates](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=68) $(r, \theta)$, or by its $(x, y)$. The scene Dissolving the Dog draws [the two legs and their share bar](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-polar), with $\cos^2\theta + \sin^2\theta = 1$ as one bar.
 
 $$
 x = r\cos\theta, \qquad y = r\sin\theta
@@ -119,7 +119,7 @@ save(fig, "t5-polar-to-cartesian.svg")
 
 ### The consequence: x and y give back the length and the angle
 
-**What changes.** Both names carry the same point, so $(x, y)$ converts back: the length is the [distance from the origin](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=68), and the angle is the one whose tangent is $y/x$, adjusted to the right quadrant.
+**What changes.** Both names carry the same point, so $(x, y)$ converts back: the length is the [distance from the origin](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=68), and the angle is the one whose tangent is $y/x$, adjusted to the right quadrant.
 
 $$
 r = \sqrt{x^2 + y^2}, \qquad \theta = \tan^{-1}\frac{y}{x}
@@ -155,7 +155,7 @@ Navigation: ⬅️ [[#When to reach for polar coordinates]] | 📋 [[#Table of c
 
 Navigation: ⬅️ [[#Try polar coordinates yourself]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to convert]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, cos θ = x / r and tan θ = y / x, PDF p. 9](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=9)
+Textbook: [Whitney, Trigonometry handbook, cos θ = x / r and tan θ = y / x, PDF p. 9](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=9)
 
 **The derivation, one step per line.** The line from the origin to $(x, y)$ is the hypotenuse $r$ of a right triangle whose legs are $x$ and $y$.
 

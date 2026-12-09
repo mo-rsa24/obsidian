@@ -21,9 +21,9 @@ Information Technology, System Design. A [[Content Delivery Network]] usually se
 
 **Textbooks**
 
-- System design interview, chapter 15, Design Google Drive: [pages 250 to 251](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=250). Works the move from one server's disk to Amazon S3: files stored in S3, replicated within a region and across regions so a lost region loses nothing, and a bucket described as a folder.
+- System design interview, chapter 15, Design Google Drive: [pages 250 to 251](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=250). Works the move from one server's disk to Amazon S3: files stored in S3, replicated within a region and across regions so a lost region loses nothing, and a bucket described as a folder.
 - System design big archive, How Amazon S3 Works?: [pages 106 to 107](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=106). Inside S3: over 350 trillion objects at eleven nines of durability, each object given a unique identifier and metadata, front-end, indexing, placement and durability services, and erasure coding with replication across availability zones.
-- System design interview, chapter 14, Design YouTube: [pages 223 to 224](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=223). Blob storage holding the original uploaded videos, a cloud service the design uses instead of building, with the definition of a binary large object.
+- System design interview, chapter 14, Design YouTube: [pages 223 to 224](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=223). Blob storage holding the original uploaded videos, a cloud service the design uses instead of building, with the definition of a binary large object.
 - System design big archive, How to Design a System like Instagram: [pages 89 to 90](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=89). Images and videos go to object storage while their metadata goes to the database.
 
 **Videos**

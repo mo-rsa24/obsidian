@@ -11,7 +11,7 @@ sources:
 
 Up: [[Statistics]] · ⬅️ [[Running The Scaling Rule For Variance]] · [[The Average Of A Product Of Independent Variables]] ➡️
 
-Mathematics, Statistics. Needs: the mean of a random variable, its [expectation](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=141), read as a weighted average, and [[Variance#What variance measures|variance]], the average squared distance from the mean.
+Mathematics, Statistics. Needs: the mean of a random variable, its [expectation](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=141), read as a weighted average, and [[Variance#What variance measures|variance]], the average squared distance from the mean.
 
 > [!question] Test yourself
 > No quiz page covers this note yet.
@@ -45,7 +45,7 @@ Any terminal with Python 3.6 or later (the script uses f-strings) and a new empt
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for it]] ➡️
 
-Textbook: [Introduction to probability for data science, Theorem 3.5 (ii) scale and (iii) DC shift, PDF p. 151](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=151) · [its proof, PDF p. 152](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=152) · [the same two properties for the mean, Theorem 3.4 (iii) and (iv), PDF p. 147](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=147). The book prints page numbers 16 lower (PDF page 151 prints 135).
+Textbook: [Introduction to probability for data science, Theorem 3.5 (ii) scale and (iii) DC shift, PDF p. 151](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=151) · [its proof, PDF p. 152](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=152) · [the same two properties for the mean, Theorem 3.4 (iii) and (iv), PDF p. 147](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=147). The book prints page numbers 16 lower (PDF page 151 prints 135).
 
 Picture a die's six faces as dots on a number line, with the mean as a balance point between them. Doubling every face pushes each dot twice as far from the balance point, and the balance point doubles with them. Adding 1 to every face slides all six dots and the balance point one step right together, so every dot keeps its distance. Variance only ever looks at those distances, squared and averaged, so the doubling reaches it as a factor of 4 and the slide never reaches it.
 
@@ -177,7 +177,7 @@ Navigation: ⬅️ [[#Try scaling and shifting yourself]] | 📋 [[#Table of con
 
 Navigation: ⬅️ [[#Reading the die output]] | 📋 [[#Table of contents|TOC]] | [[#Where the rule goes wrong]] ➡️
 
-Write $\mu = \mathbb{E}[X]$, let $X$ take the values $x$ with probabilities $p(x)$, and set $Y = aX + b$. The mean first, from the [definition of expectation](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=141), then the variance, one step per line:
+Write $\mu = \mathbb{E}[X]$, let $X$ take the values $x$ with probabilities $p(x)$, and set $Y = aX + b$. The mean first, from the [definition of expectation](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=141), then the variance, one step per line:
 
 $$
 \begin{aligned}
@@ -264,7 +264,7 @@ Read in full (by the bank search for quiz 0): Introduction to Statistics PDF pp.
 Navigation: ⬅️ [[#Where the rule goes wrong]] | 📋 [[#Table of contents|TOC]] | [[#Why the rule matters]] ➡️
 
 - **List every value** and average directly, as step 7 of the sandbox does. Always right, and only possible when the values can be listed.
-- **The moment form**, $\operatorname{Var}(Y) = \mathbb{E}[Y^2] - \mathbb{E}[Y]^2$ (Theorem 3.5 (i), [PDF p. 151](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=151)). On the die: $\mathbb{E}[Y^2] = (9 + 25 + 49 + 81 + 121 + 169)/6 = 454/6 = 227/3$, and $227/3 - 8^2 = 227/3 - 192/3 = 35/3$. *Derived* here.
+- **The moment form**, $\operatorname{Var}(Y) = \mathbb{E}[Y^2] - \mathbb{E}[Y]^2$ (Theorem 3.5 (i), [PDF p. 151](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=151)). On the die: $\mathbb{E}[Y^2] = (9 + 25 + 49 + 81 + 121 + 169)/6 = 454/6 = 227/3$, and $227/3 - 8^2 = 227/3 - 192/3 = 35/3$. *Derived* here.
 - **Two random quantities at once**, $aX + bY$: the means combine the same way, and the variances add as $a^2 \operatorname{Var}(X) + b^2 \operatorname{Var}(Y)$ when $X$ and $Y$ are independent. That rule has its own note, [[Sums Of Independent Gaussians#How the rule works]].
 - **A matrix in place of $a$**, $AX + b$ for a vector $X$: the covariance becomes $A \Sigma A^\top$ and $b$ still drops out, as [[The Scaling Rule For Variance#Other ways to change a spread]] states with its source.
 

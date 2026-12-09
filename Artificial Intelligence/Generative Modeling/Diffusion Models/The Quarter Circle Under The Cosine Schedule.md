@@ -43,7 +43,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#Step 1: the position ruler]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, polar coordinates, PDF p. 68](../../../Mathematics/references/textbooks/trigonometry/trigonometry-handbook.pdf#page=68)
+Textbook: [Whitney, Trigonometry handbook, polar coordinates, PDF p. 68](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=68)
 
 **The quarter circle under $C_k$**, also the cosine schedule on the circle or its polar reading, is the quarter of the unit circle that the schedule's 101 posts sit on.
 

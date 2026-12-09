@@ -38,7 +38,7 @@ Row a of the score table belongs to position a and column b to the position it r
 
 **Textbooks**
 
-- Understanding deep learning, section 12.7.2: [pages 237 to 238](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=237). Masked self-attention sets the dot products with later positions to negative infinity before the softmax, so a decoder that predicts every next token at once cannot cheat by looking at the tokens it has to predict.
+- Understanding deep learning, section 12.7.2: [pages 237 to 238](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=237). Masked self-attention sets the dot products with later positions to negative infinity before the softmax, so a decoder that predicts every next token at once cannot cheat by looking at the tokens it has to predict.
 
 **Videos**
 
@@ -49,7 +49,7 @@ Row a of the score table belongs to position a and column b to the position it r
 
 **Papers**
 
-- [CLIP paper, page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=5): "Masked self-attention was used in the text encoder" to keep the option of starting it from a pre-trained language model.
+- [CLIP paper, page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=5): "Masked self-attention was used in the text encoder" to keep the option of starting it from a pre-trained language model.
 
 **Our plans and chapters**
 

@@ -32,8 +32,8 @@ Artificial Intelligence, Machine Learning. Used by [[T2I-CompBench]] and [[GenEv
 
 **Papers**
 
-- [T2I-CompBench++ paper, page 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=3): the eight sub-categories and the prompt split.
-- [GenEval paper, page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=5): Table 1, the six tasks and 553 prompts.
+- [T2I-CompBench++ paper, page 3](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=3): the eight sub-categories and the prompt split.
+- [GenEval paper, page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=5): Table 1, the six tasks and 553 prompts.
 
 **Our plans and chapters**
 

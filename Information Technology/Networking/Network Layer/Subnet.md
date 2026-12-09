@@ -20,8 +20,8 @@ Information Technology, Networking, Network Layer. A [[Routing Table]] is writte
 
 **Textbooks**
 
-- Computer networking: a top-down approach, section 4.3.3, IPv4 addressing: [pages 365 to 368](../../../Mathematics/references/textbooks/system-design/computer-networking-a-top-down-approach.pdf#page=365). Works one router joining three subnets: 223.1.1.0/24 holds three hosts and the router's interface 223.1.1.4, the /24 subnet mask says the leftmost 24 bits name the subnet, and detaching every interface into islands finds six subnets among three routers.
-- Computer networking: a top-down approach, section 4.3.3, IPv4 addressing, CIDR and obtaining a block of addresses: [pages 367 to 371](../../../Mathematics/references/textbooks/system-design/computer-networking-a-top-down-approach.pdf#page=367). CIDR's a.b.c.d/x form and its prefix, why the old class A, B and C networks of exactly 8, 16 or 24 bits wasted addresses, and an ISP's 200.23.16.0/20 split into eight /23 blocks for eight organisations.
+- Computer networking: a top-down approach, section 4.3.3, IPv4 addressing: [pages 365 to 368](http://127.0.0.1:8765/system-design/computer-networking-a-top-down-approach.pdf#page=365). Works one router joining three subnets: 223.1.1.0/24 holds three hosts and the router's interface 223.1.1.4, the /24 subnet mask says the leftmost 24 bits name the subnet, and detaching every interface into islands finds six subnets among three routers.
+- Computer networking: a top-down approach, section 4.3.3, IPv4 addressing, CIDR and obtaining a block of addresses: [pages 367 to 371](http://127.0.0.1:8765/system-design/computer-networking-a-top-down-approach.pdf#page=367). CIDR's a.b.c.d/x form and its prefix, why the old class A, B and C networks of exactly 8, 16 or 24 bits wasted addresses, and an ISP's 200.23.16.0/20 split into eight /23 blocks for eight organisations.
 
 **Videos**
 

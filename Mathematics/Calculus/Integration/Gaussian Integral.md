@@ -11,7 +11,7 @@ sources:
 
 Up: [[Integration]] · [[The Front Factor Of A Gaussian Density]] ➡️
 
-Mathematics, Calculus, Integration. Needs: what $e^{x}$ is, from the calculus textbook's [exponential functions](../../references/textbooks/calculus/calculus-textbook.pdf#page=76), and the idea of an integral as an area.
+Mathematics, Calculus, Integration. Needs: what $e^{x}$ is, from the calculus textbook's [exponential functions](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=76), and the idea of an integral as an area.
 
 > [!question] Test yourself
 > [The Gaussian integral quiz](https://claude.ai/artifact/X9aXtHxYmNEtTQ6dsCskpr) covers [[#The area under the bell]] in 16 questions. Your attempts are saved on the page.
@@ -57,13 +57,13 @@ uv pip install --python ~/.vault-sandbox/bin/python pandas numpy scipy matplotli
 
 Navigation: 📋 [[#Table of contents|TOC]]
 
-Textbook: [Calculus textbook, section 5.5 The Definite Integral, p. 377](../../references/textbooks/calculus/calculus-textbook.pdf#page=377)
+Textbook: [Calculus textbook, section 5.5 The Definite Integral, p. 377](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=377)
 
 **The area under $e^{-x^2}$ is finite and can be found to any accuracy with rectangles, but no antiderivative written with powers, exponentials, logs or trig functions gives it.** So the usual route through the fundamental theorem of calculus stops here, and the exact value needs a different idea.
 
 ### What the integral adds up
 
-$e^{-x^2}$ is the height of the bell at position $x$. The integral adds height times a thin width $dx$, so $I$ is the area under the bell. The limits $-\infty$ and $\infty$ mean the whole line, which makes it an [improper integral](../../references/textbooks/calculus/calculus-textbook.pdf#page=574). The textbook defines it by splitting the line at a point, here 0, and letting each end run out on its own. When both ends settle on a finite area, as they do for this bell, that is the same as the area from $-b$ to $b$ as $b$ grows without end.
+$e^{-x^2}$ is the height of the bell at position $x$. The integral adds height times a thin width $dx$, so $I$ is the area under the bell. The limits $-\infty$ and $\infty$ mean the whole line, which makes it an [improper integral](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=574). The textbook defines it by splitting the line at a point, here 0, and letting each end run out on its own. When both ends settle on a finite area, as they do for this bell, that is the same as the area from $-b$ to $b$ as $b$ grows without end.
 
 $$
 \begin{aligned}
@@ -152,7 +152,7 @@ print("sqrt(2 pi / A), A = 2:", round(float(np.sqrt(2 * np.pi / 2)), 6))
 print("sqrt(2 pi / A), A = 1.25:", round(float(np.sqrt(2 * np.pi / 1.25)), 6))
 ```
 
-**2. The failure without the technique.** The [fundamental theorem of calculus](../../references/textbooks/calculus/calculus-textbook.pdf#page=387) says: find $F$ with $F'(x) = e^{-x^2}$, then the area is $F(\infty) - F(-\infty)$. Differentiating $e^{-x^2}$ by the [chain rule](../../references/textbooks/calculus/calculus-textbook.pdf#page=198) brings down a factor $-2x$, so dividing by $-2x$ looks like it undoes that. Predict what area the guess gives before you run it.
+**2. The failure without the technique.** The [fundamental theorem of calculus](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=387) says: find $F$ with $F'(x) = e^{-x^2}$, then the area is $F(\infty) - F(-\infty)$. Differentiating $e^{-x^2}$ by the [chain rule](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=198) brings down a factor $-2x$, so dividing by $-2x$ looks like it undoes that. Predict what area the guess gives before you run it.
 
 ```bash
 ~/.vault-sandbox/bin/python guess.py
@@ -289,7 +289,7 @@ $$
 
 At $b = 3$ that is $e^{-9}/3 = 0.000041$ for each tail, and at $b = 6$ it is $e^{-36}/6 = 3.9 \times 10^{-17}$, so the sum over $-6$ to $6$ misses nothing a printed digit can show. *Derived.*
 
-**Why the guess fails.** Differentiate the guess with the [quotient rule](../../references/textbooks/calculus/calculus-textbook.pdf#page=189):
+**Why the guess fails.** Differentiate the guess with the [quotient rule](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=189):
 
 $$
 \begin{aligned}
@@ -305,9 +305,9 @@ $$
 
 The extra $1/(2x^2)$ comes from the $x$ in the denominator: the chain rule's factor $-2x$ is not a constant, so dividing by it does not undo it. $F$ also has no value at $x = 0$, where it divides by zero, so it cannot stand in for an antiderivative across the middle of the bell. *Derived.*
 
-**Why no guess can work.** No function built from powers, roots, exponentials, logs and trig functions has derivative $e^{-x^2}$. The textbook calls those [elementary functions](../../references/textbooks/calculus/calculus-textbook.pdf#page=427) and states that the integral of $e^{-t^2}$ has no elementary form, on its [page on functions defined by integrals](../../references/textbooks/calculus/calculus-textbook.pdf#page=428). *Cited.* Liouville's theorem of 1835 is the proof that no such elementary antiderivative exists. *Cited:* the Nonelementary integral page in the sources. So the rectangles give 1.7724, and no formula yet says why it is that number.
+**Why no guess can work.** No function built from powers, roots, exponentials, logs and trig functions has derivative $e^{-x^2}$. The textbook calls those [elementary functions](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=427) and states that the integral of $e^{-t^2}$ has no elementary form, on its [page on functions defined by integrals](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=428). *Cited.* Liouville's theorem of 1835 is the proof that no such elementary antiderivative exists. *Cited:* the Nonelementary integral page in the sources. So the rectangles give 1.7724, and no formula yet says why it is that number.
 
-**Why sliding does not change the area.** Expert a's bell is $e^{-(x+1)^2}$. Put $u = x + 1$, by [substitution](../../references/textbooks/calculus/calculus-textbook.pdf#page=414): $du = dx$, and as $x$ runs over the whole line so does $u$.
+**Why sliding does not change the area.** Expert a's bell is $e^{-(x+1)^2}$. Put $u = x + 1$, by [substitution](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=414): $du = dx$, and as $x$ runs over the whole line so does $u$.
 
 $$
 \begin{aligned}

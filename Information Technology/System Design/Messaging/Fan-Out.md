@@ -21,8 +21,8 @@ Information Technology, System Design. [[Publish-Subscribe]] is the messaging pa
 
 **Textbooks**
 
-- System design interview, chapter 11, Design a news feed system, Fanout service: [pages 172 to 173](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=172). Works the news feed both ways: fanout on write pre-computes every friend's feed and suffers the hotkey problem, fanout on read pulls on demand, and the hybrid pushes for most users and lets a celebrity's followers pull; then the five steps of the fanout service through a message queue into the feed cache.
-- Grokking the system design interview, section 9.2, Feed publishing: [page 10](../../../Mathematics/references/textbooks/system-design/grokking-the-system-design-interview.pdf#page=10). The pull model (fan-out-on-load) and the push model (fan-out-on-write), what each costs, and the hybrid that stops pushing for users with millions of followers.
+- System design interview, chapter 11, Design a news feed system, Fanout service: [pages 172 to 173](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=172). Works the news feed both ways: fanout on write pre-computes every friend's feed and suffers the hotkey problem, fanout on read pulls on demand, and the hybrid pushes for most users and lets a celebrity's followers pull; then the five steps of the fanout service through a message queue into the feed cache.
+- Grokking the system design interview, section 9.2, Feed publishing: [page 10](http://127.0.0.1:8765/system-design/grokking-the-system-design-interview.pdf#page=10). The pull model (fan-out-on-load) and the push model (fan-out-on-write), what each costs, and the hybrid that stops pushing for users with millions of followers.
 - System design big archive, How RabbitMQ Works?: [page 207](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=207). The broker's fanout exchange, which copies every message to all bound queues regardless of routing key.
 
 **Videos**

@@ -21,10 +21,10 @@ Artificial Intelligence, Machine Learning. It scores a [[Classifier]]; [[Precisi
 
 **Textbooks**
 
-- Natural language processing with Python, section 6.3: [page 261](../../Mathematics/references/textbooks/natural-language-processing/natural-language-processing-with-python.pdf#page=261). Works it with numbers: 60 names right out of 80 is 60/80 = 75%, computed with `nltk.classify.accuracy`, then why 95% means little when one word sense makes up 19 of every 20 cases.
-- Hands-on large language models, chapter 4: [pages 169 to 170](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=169). Accuracy of 0.80 over 1,066 test reviews in a classification report, defined from the confusion matrix beside precision, recall and F1.
-- Deep learning textbook, section 11.1: [pages 438 to 439](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=438). Accuracy as the usual performance metric, and how a test for a one-in-a-million disease reaches 99.9999% accuracy by always saying "absent".
-- Probabilistic machine learning: an introduction, section 1.2.1.4: [page 33](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=33). The misclassification rate on the training set, (1/N) Σ I(yₙ ≠ f(xₙ; θ)), as the measure classification training aims to lower.
+- Natural language processing with Python, section 6.3: [page 261](http://127.0.0.1:8765/natural-language-processing/natural-language-processing-with-python.pdf#page=261). Works it with numbers: 60 names right out of 80 is 60/80 = 75%, computed with `nltk.classify.accuracy`, then why 95% means little when one word sense makes up 19 of every 20 cases.
+- Hands-on large language models, chapter 4: [pages 169 to 170](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=169). Accuracy of 0.80 over 1,066 test reviews in a classification report, defined from the confusion matrix beside precision, recall and F1.
+- Deep learning textbook, section 11.1: [pages 438 to 439](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=438). Accuracy as the usual performance metric, and how a test for a one-in-a-million disease reaches 99.9999% accuracy by always saying "absent".
+- Probabilistic machine learning: an introduction, section 1.2.1.4: [page 33](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=33). The misclassification rate on the training set, (1/N) Σ I(yₙ ≠ f(xₙ; θ)), as the measure classification training aims to lower.
 
 **Videos**
 

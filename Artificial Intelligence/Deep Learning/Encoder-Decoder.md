@@ -21,10 +21,10 @@ Artificial Intelligence, Deep Learning. The [[U-Net]] is an encoder-decoder for 
 
 **Textbooks**
 
-- Understanding deep learning, sections 12.6 to 12.8: [pages 233 to 241](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=233). The three transformer layouts: an encoder model (BERT), a decoder model (GPT3), and an encoder-decoder for English-to-French translation whose decoder layers also attend to the encoder's output.
-- Deep learning textbook, section 10.4: [pages 412 to 414](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=412). The recurrent sequence-to-sequence architecture: an encoder reads the input sequence into a context C, and a decoder generates an output sequence of a different length from it (figure 10.12).
-- Understanding deep learning, section 10.5.3: [page 193](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=193). A segmentation network whose downsampling side is called the encoder and upsampling side the decoder, an hourglass shape that leads to the U-Net.
-- Mathematics for machine learning, section 10.8: [page 349](../../Mathematics/references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=349). PCA read as a linear auto-encoder: the encoder maps the data to a code z and the decoder maps it back to an approximation of the data.
+- Understanding deep learning, sections 12.6 to 12.8: [pages 233 to 241](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=233). The three transformer layouts: an encoder model (BERT), a decoder model (GPT3), and an encoder-decoder for English-to-French translation whose decoder layers also attend to the encoder's output.
+- Deep learning textbook, section 10.4: [pages 412 to 414](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=412). The recurrent sequence-to-sequence architecture: an encoder reads the input sequence into a context C, and a decoder generates an output sequence of a different length from it (figure 10.12).
+- Understanding deep learning, section 10.5.3: [page 193](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=193). A segmentation network whose downsampling side is called the encoder and upsampling side the decoder, an hourglass shape that leads to the U-Net.
+- Mathematics for machine learning, section 10.8: [page 349](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=349). PCA read as a linear auto-encoder: the encoder maps the data to a code z and the decoder maps it back to an approximation of the data.
 
 **Videos**
 

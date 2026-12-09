@@ -22,10 +22,10 @@ Mathematics, Linear Algebra. [[Vector]] and [[Dot Product]] are the pieces a mat
 
 **Textbooks**
 
-- Linear algebra textbook, section 1.3: [pages 39 to 52](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=39). Matrix notation, then the row-by-column product worked on a 2 by 3 times a 3 by 4 matrix (Example 5, page 43).
-- Mathematics for machine learning, section 2.2: [pages 28 to 32](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=28). Matrix addition and multiplication, inverse and transpose, and a system of linear equations written compactly as one matrix equation.
-- Deep learning textbook, section 2.2: [pages 50 to 51](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=50). The matrix product, the element-wise product and its properties, as deep learning uses them.
-- Probabilistic machine learning: an introduction, section 7.2: [pages 272 to 276](../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=272). Vector-vector, matrix-vector and matrix-matrix products, then manipulating a data matrix.
+- Linear algebra textbook, section 1.3: [pages 39 to 52](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=39). Matrix notation, then the row-by-column product worked on a 2 by 3 times a 3 by 4 matrix (Example 5, page 43).
+- Mathematics for machine learning, section 2.2: [pages 28 to 32](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=28). Matrix addition and multiplication, inverse and transpose, and a system of linear equations written compactly as one matrix equation.
+- Deep learning textbook, section 2.2: [pages 50 to 51](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=50). The matrix product, the element-wise product and its properties, as deep learning uses them.
+- Probabilistic machine learning: an introduction, section 7.2: [pages 272 to 276](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=272). Vector-vector, matrix-vector and matrix-matrix products, then manipulating a data matrix.
 
 **Videos**
 

@@ -21,9 +21,9 @@ Information Technology, System Design. A [[Message Queue]] hands each message to
 
 **Textbooks**
 
-- System design interview, chapter 12, Design a chat system, Online status fanout: [page 196](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=196). Works one case: user A's presence change is published to three channels, A-B, A-C and A-D, and friends B, C and D each receive it on the channel they subscribe to.
+- System design interview, chapter 12, Design a chat system, Online status fanout: [page 196](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=196). Works one case: user A's presence change is published to three channels, A-B, A-C and A-D, and friends B, C and D each receive it on the channel they subscribe to.
 - System design big archive, SQS vs SNS vs EventBridge vs Kinesis: [pages 69 to 70](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=69). SNS as the managed publish/subscribe service that sends one message on a topic to many subscribers, set beside SQS's one-consumer queue.
-- System design interview, chapter 15, Design Google Drive, Notification service: [page 253](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=253). The notification service as a publisher/subscriber system that tells every relevant client when a file is added, edited or removed elsewhere.
+- System design interview, chapter 15, Design Google Drive, Notification service: [page 253](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=253). The notification service as a publisher/subscriber system that tells every relevant client when a file is added, edited or removed elsewhere.
 
 **Videos**
 

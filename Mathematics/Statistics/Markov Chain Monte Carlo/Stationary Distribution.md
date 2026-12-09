@@ -21,10 +21,10 @@ Mathematics, Statistics, Markov Chain Monte Carlo. [[Markov Chain]] holds the ca
 
 **Textbooks**
 
-- Linear algebra textbook, section 10.4: [pages 568 to 571](../../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=568). Regular transition matrices (Definition 3), the powers Pⁿ and the state vectors Pⁿx converging to a fixed steady-state vector (Theorems 10.4.2 and 10.4.3), worked on the section's example chains.
-- Probabilistic machine learning: advanced topics, section 2.6.4: [pages 84 to 88](../../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=84). What a stationary distribution is, how to compute it, when it exists, and detailed balance.
-- Pattern recognition and machine learning, section 11.2.1: [pages 555 to 556](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=555). Invariant distributions, detailed balance as a sufficient condition, and ergodicity, as the ground for Metropolis-Hastings.
-- Stochastic differential equations, section 9.8: [pages 219 to 222](../../references/textbooks/calculus/stochastic-differential-equations.pdf#page=219). Stationary distributions of a diffusion process, how many there can be, and detailed balance in continuous time.
+- Linear algebra textbook, section 10.4: [pages 568 to 571](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=568). Regular transition matrices (Definition 3), the powers Pⁿ and the state vectors Pⁿx converging to a fixed steady-state vector (Theorems 10.4.2 and 10.4.3), worked on the section's example chains.
+- Probabilistic machine learning: advanced topics, section 2.6.4: [pages 84 to 88](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=84). What a stationary distribution is, how to compute it, when it exists, and detailed balance.
+- Pattern recognition and machine learning, section 11.2.1: [pages 555 to 556](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=555). Invariant distributions, detailed balance as a sufficient condition, and ergodicity, as the ground for Metropolis-Hastings.
+- Stochastic differential equations, section 9.8: [pages 219 to 222](http://127.0.0.1:8765/calculus/stochastic-differential-equations.pdf#page=219). Stationary distributions of a diffusion process, how many there can be, and detailed balance in continuous time.
 
 **Videos**
 

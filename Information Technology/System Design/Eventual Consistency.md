@@ -20,11 +20,11 @@ Information Technology, System Design. Stale reads under eventual consistency co
 
 **Textbooks**
 
-- System design interview, chapter 6, Design a key-value store, Consistency models: [pages 95 to 96](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=95). Works the numbers first (with N = 3 replicas, W + R > N guarantees strong consistency, such as W = R = 2), then sets strong, weak and eventual consistency side by side and recommends eventual, as Dynamo and Cassandra use.
-- System design interview, chapter 6, CAP theorem: [pages 90 to 91](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=90). Three replicas n1, n2 and n3 with n3 cut off by a partition, and the choice it forces between refusing writes and serving stale data.
-- System design interview, chapter 6, Inconsistency resolution: versioning: [page 97](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=97). Two servers change the same name at once on two replicas, the conflict eventual consistency lets in, and vector clocks to detect it.
+- System design interview, chapter 6, Design a key-value store, Consistency models: [pages 95 to 96](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=95). Works the numbers first (with N = 3 replicas, W + R > N guarantees strong consistency, such as W = R = 2), then sets strong, weak and eventual consistency side by side and recommends eventual, as Dynamo and Cassandra use.
+- System design interview, chapter 6, CAP theorem: [pages 90 to 91](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=90). Three replicas n1, n2 and n3 with n3 cut off by a partition, and the choice it forces between refusing writes and serving stale data.
+- System design interview, chapter 6, Inconsistency resolution: versioning: [page 97](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=97). Two servers change the same name at once on two replicas, the conflict eventual consistency lets in, and vector clocks to detect it.
 - System design big archive, How CQRS Works?: [pages 218 to 219](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=218). A read database kept eventually consistent with the write database through events applied asynchronously.
-- System design interview, chapter 15, Design Google Drive, High consistency requirement: [page 256](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=256). Memory caches are eventually consistent by default, and what the design does to get strong consistency for file metadata instead.
+- System design interview, chapter 15, Design Google Drive, High consistency requirement: [page 256](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=256). Memory caches are eventually consistent by default, and what the design does to get strong consistency for file metadata instead.
 
 **Videos**
 

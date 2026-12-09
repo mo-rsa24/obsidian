@@ -21,10 +21,10 @@ Mathematics, Statistics. [[Sampling From A Distribution]] holds the card for dra
 
 **Textbooks**
 
-- Probabilistic machine learning: advanced topics, section 11.2: [pages 510 to 513](../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=510). Works π from 5,000 points in a square (3.10 with standard error 0.09), then the accuracy of the estimate, its standard error and the 95 percent interval (equation 11.10).
-- Pattern recognition and machine learning, chapter 11 introduction: [pages 539 to 540](../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=539). An expectation approximated by a finite sum over independent samples (equation 11.2), with the estimator's variance (equation 11.3) and why its accuracy does not depend on the dimension.
-- Deep learning textbook, section 17.1: [pages 606 to 608](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=606). Why machine learning needs Monte Carlo estimates of sums and integrals, then the basics of Monte Carlo sampling and the variance of the estimate.
-- Probabilistic machine learning: an introduction, section 2.8.7: [page 96](../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=96). Approximates the distribution of y = x² for a uniform x by squaring many samples.
+- Probabilistic machine learning: advanced topics, section 11.2: [pages 510 to 513](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=510). Works π from 5,000 points in a square (3.10 with standard error 0.09), then the accuracy of the estimate, its standard error and the 95 percent interval (equation 11.10).
+- Pattern recognition and machine learning, chapter 11 introduction: [pages 539 to 540](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=539). An expectation approximated by a finite sum over independent samples (equation 11.2), with the estimator's variance (equation 11.3) and why its accuracy does not depend on the dimension.
+- Deep learning textbook, section 17.1: [pages 606 to 608](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=606). Why machine learning needs Monte Carlo estimates of sums and integrals, then the basics of Monte Carlo sampling and the variance of the estimate.
+- Probabilistic machine learning: an introduction, section 2.8.7: [page 96](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=96). Approximates the distribution of y = x² for a uniform x by squaring many samples.
 
 **Videos**
 

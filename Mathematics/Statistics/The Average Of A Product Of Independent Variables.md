@@ -11,7 +11,7 @@ sources:
 
 Up: [[Statistics]] · ⬅️ [[Scaling And Shifting A Random Variable]] · [[Moment Generating Function]] ➡️
 
-Mathematics, Statistics. Needs: the mean of a random variable, its [expectation](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=141), read as a weighted average, and [[Variance#What variance measures|variance]] for the slip and the cross term.
+Mathematics, Statistics. Needs: the mean of a random variable, its [expectation](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=141), read as a weighted average, and [[Variance#What variance measures|variance]] for the slip and the cross term.
 
 > [!warning] Unfinished
 > - The three drawn pictures (the form, the mechanism and the deep-dive sheet) are waiting: prompts 1 to 3 in the vault's `.prompts/The Average Of A Product Of Independent Variables.md`.
@@ -41,17 +41,17 @@ Any terminal with Python 3.6 or later (the script uses f-strings) and a new empt
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for it]] ➡️
 
-Textbook: [Introduction to probability for data science, Theorem 5.5, PDF p. 279](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=279) · [its proof and the line for any two functions, PDF p. 280](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=280). Chan prints page numbers 16 lower (PDF page 279 prints 263).
+Textbook: [Introduction to probability for data science, Theorem 5.5, PDF p. 279](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=279) · [its proof and the line for any two functions, PDF p. 280](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=280). Chan prints page numbers 16 lower (PDF page 279 prints 263).
 
 Roll two dice and write the 36 possible pairs as a 6 by 6 table, the first die down the side and the second across the top. Each cell holds the product of its two faces. Because the dice do not influence each other, every cell is equally likely, and the table has a pattern: row $x$ is $x$ times the row $1, 2, 3, 4, 5, 6$. Every row's total is $x$ times 21, so the whole table's total is $21 \times 21$. Averaging the table is averaging one die and then multiplying by the average of the other.
 
-**Independent random variables**: $X$ and $Y$ are independent when the chance of every pair of values is the product of the two single chances, $p_{X,Y}(x, y) = p_X(x)\,p_Y(y)$ for every $x$ and $y$. *Cited:* [Chan, Definition 5.4, PDF p. 267](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=267).
+**Independent random variables**: $X$ and $Y$ are independent when the chance of every pair of values is the product of the two single chances, $p_{X,Y}(x, y) = p_X(x)\,p_Y(y)$ for every $x$ and $y$. *Cited:* [Chan, Definition 5.4, PDF p. 267](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=267).
 
 **The average of a product of independent variables**, also the expectation of a product of independent variables, or "independence factorises the average": for independent $X$ and $Y$ and any functions $g$ and $h$,
 
 $$\mathbb{E}[g(X)\,h(Y)] = \mathbb{E}[g(X)]\;\mathbb{E}[h(Y)], \qquad \text{and with } g(x) = x,\ h(y) = y: \quad \mathbb{E}[XY] = \mathbb{E}[X]\;\mathbb{E}[Y].$$
 
-*Cited:* Chan, Theorem 5.5 and the line under its proof, which writes the functions $f$ and $g$. *Derived* in [[#How the average of a product factors]]. The left side, the average of $XY$ over the joint table, is what Chan calls the [joint expectation, Definition 5.10, PDF p. 273](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=273).
+*Cited:* Chan, Theorem 5.5 and the line under its proof, which writes the functions $f$ and $g$. *Derived* in [[#How the average of a product factors]]. The left side, the average of $XY$ over the joint table, is what Chan calls the [joint expectation, Definition 5.10, PDF p. 273](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=273).
 
 ## When to reach for it
 
@@ -192,7 +192,7 @@ Navigation: ⬅️ [[#Try it on dice yourself]] | 📋 [[#Table of contents|TOC]
 
 Navigation: ⬅️ [[#Reading the dice output]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to get the same average]] ➡️
 
-Textbook: [Introduction to probability for data science, Theorem 5.5, PDF p. 279](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=279) · [the proof by factoring the joint table, and the line for any two functions, PDF p. 280](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=280).
+Textbook: [Introduction to probability for data science, Theorem 5.5, PDF p. 279](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=279) · [the proof by factoring the joint table, and the line for any two functions, PDF p. 280](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=280).
 
 **What it is and why it is there.** An average over two random quantities is a sum over every pair of values they can take, each pair weighted by its chance. When the two are independent, each pair's chance is a product of two single chances, and the whole sum splits into two separate sums multiplied together. That split is the step that kills the cross term when variances add, and the step that turns the fingerprint of a sum into a product of fingerprints, as in [[#When to reach for it]].
 
@@ -209,7 +209,7 @@ $$
 \end{aligned}
 $$
 
-Line 2 is independence, used once, on every cell. Line 3 pulls $g(x)\,p_X(x)$ out of the inner sum, because it does not change while $y$ runs: a [constant factor comes out of a sum](../references/textbooks/algebra/algebra-handbook.pdf#page=165). Line 4 recognises the bracket as the [definition of an average](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=141) for $h(Y)$, a fixed number. Line 5 pulls that number out of the outer sum, the same move. Line 6 recognises what is left as the average of $g(X)$. *Derived;* Chan's proof on PDF p. 280 is the same lines with $g(x) = x$ and $h(y) = y$.
+Line 2 is independence, used once, on every cell. Line 3 pulls $g(x)\,p_X(x)$ out of the inner sum, because it does not change while $y$ runs: a [constant factor comes out of a sum](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=165). Line 4 recognises the bracket as the [definition of an average](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=141) for $h(Y)$, a fixed number. Line 5 pulls that number out of the outer sum, the same move. Line 6 recognises what is left as the average of $g(X)$. *Derived;* Chan's proof on PDF p. 280 is the same lines with $g(x) = x$ and $h(y) = y$.
 
 **A worked example: two fair dice.** Each face has chance $\tfrac16$, and every pair has chance $\tfrac16 \times \tfrac16 = \tfrac{1}{36}$. One die averages $\mathbb{E}[X] = \tfrac{1 + 2 + 3 + 4 + 5 + 6}{6} = \tfrac{21}{6} = 3.5$. The table of products, with each row's total:
 
@@ -257,11 +257,11 @@ $$
 \mathbb{E}[X \cdot X] = \mathbb{E}[X^2] = \tfrac{91}{6} = 15.166667, \quad \text{not} \quad \mathbb{E}[X]^2 = 3.5^2 = 12.25 .
 $$
 
-The gap is $\tfrac{91}{6} - \tfrac{49}{4} = \tfrac{182 - 147}{12} = \tfrac{35}{12} = 2.916667$, which is the die's variance, because $\mathbb{E}[XY] - \mathbb{E}[X]\,\mathbb{E}[Y]$ is the covariance and the covariance of $X$ with itself is its variance ([Chan, Definition 5.12 and Theorem 5.3, PDF p. 278](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=278)). The rule is safe only when the two pieces come from separate, unlinked draws.
+The gap is $\tfrac{91}{6} - \tfrac{49}{4} = \tfrac{182 - 147}{12} = \tfrac{35}{12} = 2.916667$, which is the die's variance, because $\mathbb{E}[XY] - \mathbb{E}[X]\,\mathbb{E}[Y]$ is the covariance and the covariance of $X$ with itself is its variance ([Chan, Definition 5.12 and Theorem 5.3, PDF p. 278](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=278)). The rule is safe only when the two pieces come from separate, unlinked draws.
 
 The other direction does not hold either: $\mathbb{E}[XY] = \mathbb{E}[X]\,\mathbb{E}[Y]$ can be true for two quantities that are not independent, and Chan builds such a pair from one four-valued variable on PDF p. 280 (Theorem 5.6). So the rule cannot be used backwards as a test of independence. *Cited.*
 
-**Check it.** List every outcome and average directly, with no rule. For the dice, all 36 products add to 441 and $441/36 = 12.25$, equal to $3.5 \times 3.5$. For the die and the coin, the 12 values add to 227.5 and $227.5/12 = 18.958333$, equal to $15.166667 \times 1.25$. Both are output lines 8 and 12 of `product_of_averages.py`. A third check uses the variance of a sum, which by [Chan, Theorem 5.4, PDF p. 278](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=278) is $\operatorname{Var}(X) + \operatorname{Var}(Y) + 2(\mathbb{E}[XY] - \mathbb{E}[X]\,\mathbb{E}[Y])$: from all 36 sums of two independent dice it comes out $35/6 = 35/12 + 35/12$, so the cross term is 0, and for the same die twice $\operatorname{Var}(2X) = 35/3 = 35/12 + 35/12 + 2 \times 35/12$.
+**Check it.** List every outcome and average directly, with no rule. For the dice, all 36 products add to 441 and $441/36 = 12.25$, equal to $3.5 \times 3.5$. For the die and the coin, the 12 values add to 227.5 and $227.5/12 = 18.958333$, equal to $15.166667 \times 1.25$. Both are output lines 8 and 12 of `product_of_averages.py`. A third check uses the variance of a sum, which by [Chan, Theorem 5.4, PDF p. 278](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=278) is $\operatorname{Var}(X) + \operatorname{Var}(Y) + 2(\mathbb{E}[XY] - \mathbb{E}[X]\,\mathbb{E}[Y])$: from all 36 sums of two independent dice it comes out $35/6 = 35/12 + 35/12$, so the cross term is 0, and for the same die twice $\operatorname{Var}(2X) = 35/3 = 35/12 + 35/12 + 2 \times 35/12$.
 
 *🖼️ Diagram wanted: the mechanism, the double sum over the 6 by 6 table split into a column of die chances times a row of die chances, beside the same-die table with only its diagonal lit. Prompt 2 in the vault's `.prompts/The Average Of A Product Of Independent Variables.md`.*
 

@@ -20,9 +20,9 @@ Artificial Intelligence, Machine Learning. It is one [[Loss Function]], and [[Me
 
 **Textbooks**
 
-- Introduction to probability for data science, section 7.1.4: [pages 429 to 432](../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=429). Works a concrete case: a fourth-order polynomial fitted to 50 points is pulled off course by a handful of outliers under squared error, then refitted with the absolute error, solved as a linear programme with `scipy.optimize.linprog`.
-- Deep learning textbook, section 6.2.1.2: [pages 196 to 197](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=196). Shows that minimising mean squared error predicts the mean of y for each x while minimising mean absolute error predicts the median, and why both train poorly with saturating output units.
-- Probabilistic machine learning: an introduction, sections 5.1.5.2 to 5.1.5.3: [pages 196 to 197](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=196). The ℓ1 loss |h − a| as the outlier-robust alternative whose best estimate is the posterior median, drawn beside the ℓ2 loss and the Huber loss that blends them.
+- Introduction to probability for data science, section 7.1.4: [pages 429 to 432](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=429). Works a concrete case: a fourth-order polynomial fitted to 50 points is pulled off course by a handful of outliers under squared error, then refitted with the absolute error, solved as a linear programme with `scipy.optimize.linprog`.
+- Deep learning textbook, section 6.2.1.2: [pages 196 to 197](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=196). Shows that minimising mean squared error predicts the mean of y for each x while minimising mean absolute error predicts the median, and why both train poorly with saturating output units.
+- Probabilistic machine learning: an introduction, sections 5.1.5.2 to 5.1.5.3: [pages 196 to 197](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=196). The ℓ1 loss |h − a| as the outlier-robust alternative whose best estimate is the posterior median, drawn beside the ℓ2 loss and the Huber loss that blends them.
 
 **Scenes**
 

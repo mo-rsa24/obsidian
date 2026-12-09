@@ -12,7 +12,7 @@ sources:
 
 Up: [[Integration]] · ⬅️ [[Gaussian Integral]]
 
-Mathematics, Calculus, Integration. Needs: [[Gaussian Integral#The area under the bell]], and [substitution in a definite integral](../../references/textbooks/calculus/calculus-textbook.pdf#page=415).
+Mathematics, Calculus, Integration. Needs: [[Gaussian Integral#The area under the bell]], and [substitution in a definite integral](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=415).
 
 > [!question] Test yourself
 > [The Gaussian integral quiz](https://claude.ai/artifact/X9aXtHxYmNEtTQ6dsCskpr) covers [[Gaussian Integral#The area under the bell]]. [[#The front factor from the bell's area]] is not on it yet.
@@ -42,7 +42,7 @@ You should see a version starting `Python 3.`; this run printed `Python 3.12.10`
 
 Navigation: Up: [[Integration]] · ⬅️ [[Gaussian Integral#The area under the bell]]
 
-Textbook: [Calculus textbook, section 5.9 Evaluating Definite Integrals by Substitution, p. 415](../../references/textbooks/calculus/calculus-textbook.pdf#page=415), and [Introduction to probability for data science, Definition 4.1, p. 190](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=190)
+Textbook: [Calculus textbook, section 5.9 Evaluating Definite Integrals by Substitution, p. 415](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=415), and [Introduction to probability for data science, Definition 4.1, p. 190](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=190)
 
 **Front factor**, also the normalising constant of a normal density, or $1/(\sigma\sqrt{2\pi})$: **the number in front of a Gaussian density that makes the area under it 1.** It is one over the bare bell's area, and a substitution shows that area is $\sigma\sqrt{2\pi}$.
 
@@ -262,7 +262,7 @@ $$
 
 The bell four times wider encloses four times the area, so its front factor is a quarter.
 
-**Two dimensions.** With the same $\sigma$ on both axes and centre $(\mu_1, \mu_2)$, the density is a product of two one-dimensional bells; [[Diagonal Covariance#How it works]] shows that product for any two variances. Write one unknown $C_2$ in front. By the [exponent rules](../../references/textbooks/algebra/algebra-handbook.pdf#page=109), the exponential of a sum is the product of the two exponentials ([[The Exponent Rules#Product of powers]]), so the bell splits into an $x$ part and a $y$ part. The area becomes a volume over the plane, worked as an [iterated integral](../../references/textbooks/calculus/calculus-textbook.pdf#page=1027): integrate over $x$ with $y$ held fixed, and the $y$ part comes out as a constant. Every integral below runs over the whole line.
+**Two dimensions.** With the same $\sigma$ on both axes and centre $(\mu_1, \mu_2)$, the density is a product of two one-dimensional bells; [[Diagonal Covariance#How it works]] shows that product for any two variances. Write one unknown $C_2$ in front. By the [exponent rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109), the exponential of a sum is the product of the two exponentials ([[The Exponent Rules#Product of powers]]), so the bell splits into an $x$ part and a $y$ part. The area becomes a volume over the plane, worked as an [iterated integral](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=1027): integrate over $x$ with $y$ held fixed, and the $y$ part comes out as a constant. Every integral below runs over the whole line.
 
 $$
 \begin{aligned}
@@ -315,7 +315,7 @@ Read in full (by the bank search for quiz 0): algebra handbook PDF p. 74; Anton 
 
 - **`statistics.NormalDist(mu, sigma).pdf(x)`**, in Python's standard library, when a height is all you need. Its second argument is the standard deviation, as step 3 of [[#Try it yourself]] shows.
 - **Writing the factor as $1/\sqrt{2\pi\sigma^2}$**, the same number, when what you hold is the variance: the variance goes inside the root and nothing has to be square-rooted by hand.
-- **The polar route**, which finds $\sigma\sqrt{2\pi}$ straight from the bell with $\sigma$ in it, without passing through $\sqrt{\pi}$. Murphy's [Exercise 2.12](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=99) squares the area into a volume over the plane and changes to polar coordinates, with two hints. *Cited.* It is the same proof [[Gaussian Integral]] still waits on for $\sqrt{\pi}$.
+- **The polar route**, which finds $\sigma\sqrt{2\pi}$ straight from the bell with $\sigma$ in it, without passing through $\sqrt{\pi}$. Murphy's [Exercise 2.12](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=99) squares the area into a volume over the plane and changes to polar coordinates, with two hints. *Cited.* It is the same proof [[Gaussian Integral]] still waits on for $\sqrt{\pi}$.
 - **`scipy.stats.norm.pdf(x, loc, scale)`**, where `scale` is the standard deviation. *Stated:* not run on this page.
 
 ### Why this matters

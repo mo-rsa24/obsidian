@@ -21,8 +21,8 @@ Information Technology, System Design. It is how [[Microservices]] find each oth
 
 **Textbooks**
 
-- System design interview, chapter 12, Design a chat system, Service discovery: [page 190](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=190). Works the login flow in four steps: the load balancer sends the login to the API servers, Apache Zookeeper, which registers every chat server, picks the best one by location and capacity and returns it, and the client opens a WebSocket to that server.
-- System design interview, chapter 12, the adjusted high-level design: [page 185](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=185). Service discovery as the one service the chapter builds itself, whose job is to give the client a list of chat server host names and keep any one server from overloading.
+- System design interview, chapter 12, Design a chat system, Service discovery: [page 190](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=190). Works the login flow in four steps: the load balancer sends the login to the API servers, Apache Zookeeper, which registers every chat server, picks the best one by location and capacity and returns it, and the client opens a WebSocket to that server.
+- System design interview, chapter 12, the adjusted high-level design: [page 185](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=185). Service discovery as the one service the chapter builds itself, whose job is to give the client a list of chat server host names and keep any one server from overloading.
 
 **Videos**
 

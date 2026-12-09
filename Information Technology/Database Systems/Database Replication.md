@@ -1,6 +1,6 @@
 ---
 aliases: [database replication, replication, replica, read replica, primary-replica, leader-follower, primary and replica, leader and replica, stale read, replication lag]
-link-skip: [useful replication, seed replication, isolates replication, GVAE replication, replication of the TC, manages replicas, manual replicas, replicas and autoscaling, rolling updates, three replicas, independent replicas, Walk deployment, smallest replica, cache-aside, crashed mid-write, stale-read bug, stale-read gap, stale read happens, mark the stale read, stale read accepts]
+link-skip: [as a replication, useful replication, seed replication, isolates replication, GVAE replication, replication of the TC, manages replicas, manual replicas, replicas and autoscaling, rolling updates, three replicas, independent replicas, Walk deployment, smallest replica, cache-aside, crashed mid-write, stale-read bug, stale-read gap, stale read happens, mark the stale read, stale read accepts]
 standard: vault-note v2
 ---
 
@@ -22,9 +22,9 @@ Information Technology, Database Systems. [[Sharding]] splits rows across server
 
 **Textbooks**
 
-- System design interview, chapter 1, Database replication: [pages 11 to 13](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=11). Works the master and slave case: writes go to the master, reads to the more numerous slaves, and what happens when a slave goes offline (reads move) or the master does (a slave is promoted).
-- System design interview, chapter 6, Data replication and Consistency: [pages 94 to 96](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=94). Each key copied to N servers along the hash ring, then quorum consensus with numbers: with N = 3, a write needs W acknowledgements and a read R answers, and W + R > N keeps reads current.
-- System design interview, chapter 6, CAP theorem: [pages 91 to 92](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=91). Works the stale read on three replicas n1, n2 and n3: a write reaches n3 but not the other two, so they hold stale data, and the system either blocks writes (consistency) or keeps answering reads that may be stale (availability).
+- System design interview, chapter 1, Database replication: [pages 11 to 13](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=11). Works the master and slave case: writes go to the master, reads to the more numerous slaves, and what happens when a slave goes offline (reads move) or the master does (a slave is promoted).
+- System design interview, chapter 6, Data replication and Consistency: [pages 94 to 96](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=94). Each key copied to N servers along the hash ring, then quorum consensus with numbers: with N = 3, a write needs W acknowledgements and a read R answers, and W + R > N keeps reads current.
+- System design interview, chapter 6, CAP theorem: [pages 91 to 92](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=91). Works the stale read on three replicas n1, n2 and n3: a write reaches n3 but not the other two, so they hold stale data, and the system either blocks writes (consistency) or keeps answering reads that may be stale (availability).
 - System design big archive, How MongoDB works?: [pages 220 to 221](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=220). A real replica set: one primary for writes, secondaries for reads and availability, and a secondary elected when the primary fails.
 
 **Videos**

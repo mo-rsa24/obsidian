@@ -21,11 +21,11 @@ Artificial Intelligence, Deep Learning. Needs: [[Softmax]]. How the composition 
 
 **Textbooks**
 
-- AI engineering, chapter 2, Sampling strategies, Temperature: [pages 192 to 194](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=192). Divides the logits [1, 2] by T and works the change by hand: [0.27, 0.73] at T = 1 becomes [0.12, 0.88] at T = 0.5, then says why temperature 0 means picking the largest logit.
-- Probabilistic machine learning: an introduction, section 2.5.2, The softmax function: [page 79](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=79). Writes S(a/T) and shows it goes to the argmax as T → 0 ("winner takes all") and spreads the mass uniformly as T grows.
-- Hands-on large language models, chapter 6, Temperature: [pages 240 to 241](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=240). Sets `temperature` with `do_sample=True` in a transformers pipeline and compares 0.2 against 0.8.
-- Deep learning, section 17.5.1, Tempering to mix between modes: [page 619](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=619). Writes an energy-based model at inverse temperature β, p_β(x) ∝ exp(−βE(x)), and samples at β < 1 (tempered transitions, parallel tempering) so a Markov chain crosses between modes.
-- Probabilistic machine learning: advanced topics, section 14.2.2.5, Temperature scaling: [page 607](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=607). Calibrates a trained classifier with one learned T, q = softmax(z/T), which changes its confidence and never its predicted class.
+- AI engineering, chapter 2, Sampling strategies, Temperature: [pages 192 to 194](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=192). Divides the logits [1, 2] by T and works the change by hand: [0.27, 0.73] at T = 1 becomes [0.12, 0.88] at T = 0.5, then says why temperature 0 means picking the largest logit.
+- Probabilistic machine learning: an introduction, section 2.5.2, The softmax function: [page 79](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=79). Writes S(a/T) and shows it goes to the argmax as T → 0 ("winner takes all") and spreads the mass uniformly as T grows.
+- Hands-on large language models, chapter 6, Temperature: [pages 240 to 241](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=240). Sets `temperature` with `do_sample=True` in a transformers pipeline and compares 0.2 against 0.8.
+- Deep learning, section 17.5.1, Tempering to mix between modes: [page 619](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=619). Writes an energy-based model at inverse temperature β, p_β(x) ∝ exp(−βE(x)), and samples at β < 1 (tempered transitions, parallel tempering) so a Markov chain crosses between modes.
+- Probabilistic machine learning: advanced topics, section 14.2.2.5, Temperature scaling: [page 607](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=607). Calibrates a trained classifier with one learned T, q = softmax(z/T), which changes its confidence and never its predicted class.
 
 **Videos**
 

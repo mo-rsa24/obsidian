@@ -17,7 +17,7 @@ Artificial Intelligence, Generative Modeling, Diffusion Models, Composition. Nee
 > [!warning] Unfinished
 > - Prompt 6, the deep-dive sheet, is stuck after three revisions and waits for a word from the learner (pane 3 marked points off the note's saved figure (split composition near (-2.65, 1.9) not (-2.0, 2.0); shared composition near -2.2 not -1.5; shared experts centred near -3 and +3 not -2 and +2),), in the vault's `.prompts/Diffusion Models.md`.
 
-**Definition 5.1 of the Mechanisms of Projective Composition paper composes experts by multiplying them and dividing out the background once for each expert, $\mathcal{C}[p_b, p_1, p_2](x) = \frac{1}{Z}\,p_b(x)\,\frac{p_1(x)}{p_b(x)}\,\frac{p_2(x)}{p_b(x)}$, so each expert counts only where it differs from the background.** In [score](../../../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=114) form, which is what a diffusion sampler adds, $\nabla \log \mathcal{C} = \nabla \log p_1 + \nabla \log p_2 - \nabla \log p_b$. *Cited:* the paper, equations (5) and (6).
+**Definition 5.1 of the Mechanisms of Projective Composition paper composes experts by multiplying them and dividing out the background once for each expert, $\mathcal{C}[p_b, p_1, p_2](x) = \frac{1}{Z}\,p_b(x)\,\frac{p_1(x)}{p_b(x)}\,\frac{p_2(x)}{p_b(x)}$, so each expert counts only where it differs from the background.** In [score](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=114) form, which is what a diffusion sampler adds, $\nabla \log \mathcal{C} = \nabla \log p_1 + \nabla \log p_2 - \nabla \log p_b$. *Cited:* the paper, equations (5) and (6).
 
 <!-- video-table: product-of-experts rev=1 -->
 Stanford CS236 on multiplying models into a product of experts, in the order to watch:
@@ -221,7 +221,7 @@ Navigation: ⬅️ [[#Try composing yourself]] | 📋 [[#Table of contents|TOC]]
 
 Navigation: ⬅️ [[#Reading the composition picture]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to compose]] ➡️
 
-Per coordinate, with precision $P = 1/v_1 + 1/v_2 - 1/v_b$ and $B = m_1/v_1 + m_2/v_2 - m_b/v_b$, the composed mean is $B/P$ and the variance $1/P$. The derivation, step by step, is [[Products And Quotients Of Diagonal Gaussians#How the product works]], and the formula in print is the [product of Gaussian densities](../../../../Mathematics/references/textbooks/linear-algebra/matrix-cookbook.pdf#page=42). The four halves of the toy:
+Per coordinate, with precision $P = 1/v_1 + 1/v_2 - 1/v_b$ and $B = m_1/v_1 + m_2/v_2 - m_b/v_b$, the composed mean is $B/P$ and the variance $1/P$. The derivation, step by step, is [[Products And Quotients Of Diagonal Gaussians#How the product works]], and the formula in print is the [product of Gaussian densities](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=42). The four halves of the toy:
 
 $$
 \begin{aligned}
@@ -314,7 +314,7 @@ The left image is the toy's shared case at full scale. Both prompts want the sub
 >
 > *Bradley et al., Mechanisms of Projective Composition of Diffusion Models, ICML 2025, [arXiv 2502.04549](https://arxiv.org/abs/2502.04549), Figure 8. arXiv non-exclusive distribution licence; copied for study with citation.*
 
-A way to tell shared from split before sampling. Each concept's direction away from the background, $\mu_i - \mu_b$, plays the part of the toy's "which half does this expert move". Split experts move different halves, so their directions are perpendicular and [the cosine](/home/molef/goal-setting/learning/deep-learning/diffusion-models/08-spectral-structure-of-the-correction/textbook/refresher-dot-norm-cosine.pdf#page=9) is 0. Read off the colour bar by eye, dog against horse is about 0.55 on image embeddings and 0.7 on text, while dog against hat is about 0.4 and 0.25, and Figures 7 and 1 came out as those numbers predict. The toy's split directions are $(-2, 0)$ and $(0, 2)$, with cosine exactly 0. Shared's are $(-2, 0)$ and $(2, 0)$, with cosine $-1$. *Derived* from the toy's means and the background mean $(0, 0)$.
+A way to tell shared from split before sampling. Each concept's direction away from the background, $\mu_i - \mu_b$, plays the part of the toy's "which half does this expert move". Split experts move different halves, so their directions are perpendicular and [the cosine](http://127.0.0.1:8766/deep-learning/diffusion-models/08-spectral-structure-of-the-correction/textbook/refresher-dot-norm-cosine.pdf#page=9) is 0. Read off the colour bar by eye, dog against horse is about 0.55 on image embeddings and 0.7 on text, while dog against hat is about 0.4 and 0.25, and Figures 7 and 1 came out as those numbers predict. The toy's split directions are $(-2, 0)$ and $(0, 2)$, with cosine exactly 0. Shared's are $(-2, 0)$ and $(2, 0)$, with cosine $-1$. *Derived* from the toy's means and the background mean $(0, 0)$.
 
 The learner's [Gaussian Bowl Sketchpad](https://claude.ai/artifact/2TarMifiFoFyoB23eQFR64) shows one Gaussian's density as a surface. A page for this composition, with the wall, the two experts and the composed cloud, is being built in the journey's `artifacts/scenes/mechanisms-of-projective-composition/` and is not published yet.
 
@@ -322,7 +322,7 @@ The learner's [Gaussian Bowl Sketchpad](https://claude.ai/artifact/2TarMifiFoFyo
 
 Navigation: ⬅️ [[#Why composition matters]] | 📋 [[#Table of contents|TOC]] | [[#Composition taught in, applied in]] ➡️
 
-**"Composition" names at least three different operations, told apart by which variables each expert scores. Co-occurrence is a product over disjoint regions plus a layout. Intersection is a product over the same variables, which is what a product of experts computes. Interaction is the product plus a term that vanishes when the two labels are [conditionally independent](../../../../Mathematics/references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=201) given the image.** Taught in full in [[Kinds Of Composition]].
+**"Composition" names at least three different operations, told apart by which variables each expert scores. Co-occurrence is a product over disjoint regions plus a layout. Intersection is a product over the same variables, which is what a product of experts computes. Interaction is the product plus a term that vanishes when the two labels are [conditionally independent](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=201) given the image.** Taught in full in [[Kinds Of Composition]].
 
 ## Composition taught in, applied in
 

@@ -177,7 +177,7 @@ From step 4:
 
 Navigation: ⬅️ [[#Reading the noised output]] | 📋 [[#Table of contents|TOC]] | [[#One small step, fifty of them, and one jump]] ➡️
 
-One coordinate at a time, with [a Gaussian](../../../Mathematics/references/textbooks/linear-algebra/matrix-cookbook.pdf#page=40) $x_0 \sim \mathcal{N}(m, v)$ and $\varepsilon \sim \mathcal{N}(0, 1)$ independent of it:
+One coordinate at a time, with [a Gaussian](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=40) $x_0 \sim \mathcal{N}(m, v)$ and $\varepsilon \sim \mathcal{N}(0, 1)$ independent of it:
 
 $$
 \begin{aligned}
@@ -187,7 +187,7 @@ x_t &= \sqrt{\bar\alpha}\,x_0 + \sqrt{1 - \bar\alpha}\,\varepsilon \\
 \end{aligned}
 $$
 
-The variances add<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/09-the-forward-process-by-hand.md#91-independent-gaussian-noises-add-their-variances "PoE derivation foundations, chapter 9.1, independent Gaussian noises add their variances"), [2](../../../Mathematics/references/textbooks/linear-algebra/matrix-cookbook.pdf#page=41 "matrix cookbook p. 41")</sub> because $x_0$ and $\varepsilon$ are independent, and each is [multiplied by the square of its weight](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=151), as [[Scaling And Shifting A Random Variable#Why the rule matters]] reads off for a fixed $x_0$. Without the square roots, step 3's weights $0.5$ and $0.5$ give $0.25\,v + 0.25$ instead: $0.5$ and $1.25$, as it printed.
+The variances add<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/09-the-forward-process-by-hand.md#91-independent-gaussian-noises-add-their-variances "PoE derivation foundations, chapter 9.1, independent Gaussian noises add their variances"), [2](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=41 "matrix cookbook p. 41")</sub> because $x_0$ and $\varepsilon$ are independent, and each is [multiplied by the square of its weight](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=151), as [[Scaling And Shifting A Random Variable#Why the rule matters]] reads off for a fixed $x_0$. Without the square roots, step 3's weights $0.5$ and $0.5$ give $0.25\,v + 0.25$ instead: $0.5$ and $1.25$, as it printed.
 
 <!-- video-table: sum-of-independent-gaussians rev=1 -->
 3Blue1Brown on why adding two independent Gaussians gives a Gaussian, in the order to watch:
@@ -317,8 +317,8 @@ Navigation: ⬅️ [[#Why the jump matters]] | 📋 [[#Table of contents|TOC]] |
 
 **Textbooks**
 
-- Understanding deep learning, sections 18.2 and 18.2.1: [pages 363 to 366](../../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=363). Works it on one-dimensional data with T = 100 steps at β = 0.03 (figure 18.2), then derives the diffusion kernel q(z_t | x) by adding the first two steps' noises and draws it for x* = 2.0 at t = 20, 40 and 80 (figure 18.3).
-- The little book of generative AI foundations, section 4.1.1, Gaussian noising and the closed-form forward process: [pages 70 to 72](../../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=70). The one-step rule, the closed form x_t = √ᾱ_t x_0 + √(1 − ᾱ_t) ε, and figure 4.1 with the signal coefficient falling as the noise coefficient rises.
+- Understanding deep learning, sections 18.2 and 18.2.1: [pages 363 to 366](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=363). Works it on one-dimensional data with T = 100 steps at β = 0.03 (figure 18.2), then derives the diffusion kernel q(z_t | x) by adding the first two steps' noises and draws it for x* = 2.0 at t = 20, 40 and 80 (figure 18.3).
+- The little book of generative AI foundations, section 4.1.1, Gaussian noising and the closed-form forward process: [pages 70 to 72](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=70). The one-step rule, the closed form x_t = √ᾱ_t x_0 + √(1 − ᾱ_t) ε, and figure 4.1 with the signal coefficient falling as the noise coefficient rises.
 - Principles and practice of deep representation learning, section 3.2.1, Diffusion processes: [pages 121 to 123](../../../Mathematics/references/textbooks/machine-learning/deep-representation-learning.pdf#page=121). Adds noise as x_t = x + t·g, shows a Gaussian mixture stays a mixture with each covariance grown to Σ_k + t²I, and differentiates the noised Gaussian's entropy to show it rises with t.
 - Principles and practice of deep representation learning, section 3.2.2, Different noise models: [page 136](../../../Mathematics/references/textbooks/machine-learning/deep-representation-learning.pdf#page=136). Writes the general x_t = α_t x + σ_t g, names α_t = 1, σ_t = t the variance-exploding process and α_t = √(1 − t²), σ_t = t the variance-preserving one, whose end point x_1 is exactly N(0, I).
 
@@ -332,8 +332,8 @@ Navigation: ⬅️ [[#Why the jump matters]] | 📋 [[#Table of contents|TOC]] |
 
 **Papers**
 
-- Chan 2024, Tutorial on diffusion models for imaging and vision, Theorem 2.2: [pages 23 to 24](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=23). States q(x_t | x_0) = N(√ᾱ_t x_0, (1 − ᾱ_t) I) (equation 2.8) and proves it by unrolling the recursion to x_t = √ᾱ_t x_0 + √(1 − ᾱ_t) ε_0 (equation 2.11).
-- Chan 2024, the same tutorial, section 2.1: [pages 20 to 21](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=20). The one-step transition q(x_t | x_{t−1}) (equation 2.1), then a two-component Gaussian mixture noised step by step, each component's mean shrinking by √α_t and its variance moving toward 1 (Example 2.1, equation 2.2).
+- Chan 2024, Tutorial on diffusion models for imaging and vision, Theorem 2.2: [pages 23 to 24](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=23). States q(x_t | x_0) = N(√ᾱ_t x_0, (1 − ᾱ_t) I) (equation 2.8) and proves it by unrolling the recursion to x_t = √ᾱ_t x_0 + √(1 − ᾱ_t) ε_0 (equation 2.11).
+- Chan 2024, the same tutorial, section 2.1: [pages 20 to 21](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=20). The one-step transition q(x_t | x_{t−1}) (equation 2.1), then a two-component Gaussian mixture noised step by step, each component's mean shrinking by √α_t and its variance moving toward 1 (Example 2.1, equation 2.2).
 
 **Our plans and chapters**
 

@@ -20,8 +20,8 @@ Information Technology, Networking. A WebSocket replaces [[Polling]] when the se
 
 **Textbooks**
 
-- System design interview, chapter 12, Design a chat system, WebSocket: [pages 182 to 184](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=182). The connection the client opens as HTTP and upgrades through a handshake, bi-directional and persistent, working through firewalls on ports 80 and 443, then used for both sending and receiving in the chat design.
-- System design interview, chapter 12, Design a chat system, Service discovery and 1 on 1 chat flow: [pages 190 to 191](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=190). Works one message end to end: user A connects to chat server 2 over WebSocket, sends a message, and the server holding user B's persistent connection forwards it.
+- System design interview, chapter 12, Design a chat system, WebSocket: [pages 182 to 184](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=182). The connection the client opens as HTTP and upgrades through a handshake, bi-directional and persistent, working through firewalls on ports 80 and 443, then used for both sending and receiving in the chat design.
+- System design interview, chapter 12, Design a chat system, Service discovery and 1 on 1 chat flow: [pages 190 to 191](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=190). Works one message end to end: user A connects to chat server 2 over WebSocket, sends a message, and the server holding user B's persistent connection forwards it.
 - System design big archive, Can a web server provide real-time updates?: [pages 425 to 426](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=425). WebSocket against server-sent events: both let the server send the latest data once connected, but only WebSocket is full-duplex.
 
 **Videos**

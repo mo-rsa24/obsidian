@@ -20,11 +20,11 @@ Artificial Intelligence, Deep Learning. [[Softmax]] turns logits into probabilit
 
 **Textbooks**
 
-- AI engineering, chapter 2, Sampling fundamentals: [pages 190 to 192](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=190). A language model outputs one logit per vocabulary token (figure 2-15); logits can be negative and do not sum to one, so a softmax converts them, and logits [1, 2] become probabilities [0.27, 0.73].
-- Probabilistic machine learning: an introduction, section 2.4.2: [page 76](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=76). Shows the sigmoid's input a equals the log odds log(p / (1 − p)), and names the inverse of the sigmoid the logit function.
-- Probabilistic machine learning: an introduction, section 2.5.2: [page 79](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=79). Calls the inputs to the softmax logits, "a generalization of the log odds", and writes a = Wx + b as the C-dimensional vector of logits.
-- Pattern recognition and machine learning, section 4.2: [page 215](../../Mathematics/references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=215). Derives the two-class posterior as a sigmoid of a = ln(σ / (1 − σ)), the logit function, which is the log of the ratio of the two class probabilities.
-- Deep learning textbook, section 3.10: [page 86](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=86). Notes that σ⁻¹(x), the inverse of the sigmoid, is called the logit in statistics and that machine learning uses that name more rarely, beside the softplus identities.
+- AI engineering, chapter 2, Sampling fundamentals: [pages 190 to 192](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=190). A language model outputs one logit per vocabulary token (figure 2-15); logits can be negative and do not sum to one, so a softmax converts them, and logits [1, 2] become probabilities [0.27, 0.73].
+- Probabilistic machine learning: an introduction, section 2.4.2: [page 76](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=76). Shows the sigmoid's input a equals the log odds log(p / (1 − p)), and names the inverse of the sigmoid the logit function.
+- Probabilistic machine learning: an introduction, section 2.5.2: [page 79](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=79). Calls the inputs to the softmax logits, "a generalization of the log odds", and writes a = Wx + b as the C-dimensional vector of logits.
+- Pattern recognition and machine learning, section 4.2: [page 215](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=215). Derives the two-class posterior as a sigmoid of a = ln(σ / (1 − σ)), the logit function, which is the log of the ratio of the two class probabilities.
+- Deep learning textbook, section 3.10: [page 86](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=86). Notes that σ⁻¹(x), the inverse of the sigmoid, is called the logit in statistics and that machine learning uses that name more rarely, beside the softplus identities.
 
 **Videos**
 

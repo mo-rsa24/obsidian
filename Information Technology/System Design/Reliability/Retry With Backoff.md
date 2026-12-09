@@ -21,9 +21,9 @@ Information Technology, System Design. A retry usually follows a [[Timeout]], an
 
 **Textbooks**
 
-- Hands-on large language models, chapter 4, Text classification with generative models, a tip on rate limit errors: [page 189](../../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=189). Exponential backoff for an API that refuses calls made too often: sleep after each rate limit error, retry, and lengthen the sleep until the call succeeds or the retry limit is reached.
-- System design interview, chapter 10, Design a notification system, Retry mechanism: [page 161](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=161). A notification that a third-party service failed to send goes back on the message queue to be retried, and an alert goes to the developers if it keeps failing.
-- AI engineering, chapter 10, Step 2, Put in guardrails, output guardrails: [page 860](../../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=860). Retrying an empty or malformed model response, what each retry adds in latency and cost, and sending the same query twice at once instead of waiting for the first to fail.
+- Hands-on large language models, chapter 4, Text classification with generative models, a tip on rate limit errors: [page 189](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=189). Exponential backoff for an API that refuses calls made too often: sleep after each rate limit error, retry, and lengthen the sleep until the call succeeds or the retry limit is reached.
+- System design interview, chapter 10, Design a notification system, Retry mechanism: [page 161](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=161). A notification that a third-party service failed to send goes back on the message queue to be retried, and an alert goes to the developers if it keeps failing.
+- AI engineering, chapter 10, Step 2, Put in guardrails, output guardrails: [page 860](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=860). Retrying an empty or malformed model response, what each retry adds in latency and cost, and sending the same query twice at once instead of waiting for the first to fail.
 
 **Videos**
 

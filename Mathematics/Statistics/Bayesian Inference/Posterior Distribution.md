@@ -20,10 +20,10 @@ Mathematics, Statistics, Bayesian Inference. [[Prior Distribution]] and [[Likeli
 
 **Textbooks**
 
-- Introduction to probability for data science, section 8.3: [pages 527 to 529](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=527). Works the posterior of a Gaussian mean by completing the square, then draws it narrowing from prior-dominated to data-dominated as N grows from 0 to 20 (Figure 8.19, page 529).
-- Introduction to probability for data science, section 8.3.1: [pages 519 to 520](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=519). The posterior f(θ | x) set beside the likelihood, which is not a PDF in θ, and a table of how ML and MAP differ.
-- Mathematics for machine learning, section 6.3: [pages 190 to 192](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=190). The sum and product rules, then Bayes' theorem giving the posterior from the prior, the likelihood and the marginal likelihood, also called the evidence.
-- Probabilistic machine learning: an introduction, sections 4.6 to 4.6.2: [pages 149 to 151](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=149). The posterior as the representation of uncertainty about θ, computed in closed form for a coin as posterior Be(6, 3) from prior Be(2, 2) and likelihood Be(5, 2).
+- Introduction to probability for data science, section 8.3: [pages 527 to 529](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=527). Works the posterior of a Gaussian mean by completing the square, then draws it narrowing from prior-dominated to data-dominated as N grows from 0 to 20 (Figure 8.19, page 529).
+- Introduction to probability for data science, section 8.3.1: [pages 519 to 520](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=519). The posterior f(θ | x) set beside the likelihood, which is not a PDF in θ, and a table of how ML and MAP differ.
+- Mathematics for machine learning, section 6.3: [pages 190 to 192](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=190). The sum and product rules, then Bayes' theorem giving the posterior from the prior, the likelihood and the marginal likelihood, also called the evidence.
+- Probabilistic machine learning: an introduction, sections 4.6 to 4.6.2: [pages 149 to 151](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=149). The posterior as the representation of uncertainty about θ, computed in closed form for a coin as posterior Be(6, 3) from prior Be(2, 2) and likelihood Be(5, 2).
 
 **Videos**
 

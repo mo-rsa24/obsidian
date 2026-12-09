@@ -21,11 +21,11 @@ Mathematics, Calculus. [[Backpropagation]] applies it backward through a network
 
 **Textbooks**
 
-- Calculus textbook, section 2.6: [pages 198 to 202](../references/textbooks/calculus/calculus-textbook.pdf#page=198). Why rates of change multiply (Figure 2.6.1), the theorem, and Example 1 differentiating cos(x³).
-- Calculus textbook, section 13.5: [pages 973 to 983](../references/textbooks/calculus/calculus-textbook.pdf#page=973). The chain rule for functions of several variables, with tree diagrams (Figures 13.5.2 and 13.5.3) and implicit differentiation.
-- Mathematics for machine learning, sections 5.1.2 to 5.2.2: [pages 151 to 154](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=151). Works h(x) = (2x + 1)⁴ to 8(2x + 1)³ (Example 5.5), then partial derivatives by the chain rule (Example 5.6) and the multivariate chain rule as a matrix product.
-- Deep learning textbook, section 6.5.2: [pages 221 to 223](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=221). The chain rule of calculus for scalars, vectors and tensors, as the step backpropagation repeats.
-- Calculus handbook, chapter 2: [page 18](../references/textbooks/calculus/calculus-handbook.pdf#page=18). The chain rule in Leibniz, Lagrange and differential notation, beside the quotient and power rules.
+- Calculus textbook, section 2.6: [pages 198 to 202](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=198). Why rates of change multiply (Figure 2.6.1), the theorem, and Example 1 differentiating cos(x³).
+- Calculus textbook, section 13.5: [pages 973 to 983](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=973). The chain rule for functions of several variables, with tree diagrams (Figures 13.5.2 and 13.5.3) and implicit differentiation.
+- Mathematics for machine learning, sections 5.1.2 to 5.2.2: [pages 151 to 154](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=151). Works h(x) = (2x + 1)⁴ to 8(2x + 1)³ (Example 5.5), then partial derivatives by the chain rule (Example 5.6) and the multivariate chain rule as a matrix product.
+- Deep learning textbook, section 6.5.2: [pages 221 to 223](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=221). The chain rule of calculus for scalars, vectors and tensors, as the step backpropagation repeats.
+- Calculus handbook, chapter 2: [page 18](http://127.0.0.1:8765/calculus/calculus-handbook.pdf#page=18). The chain rule in Leibniz, Lagrange and differential notation, beside the quotient and power rules.
 
 **Videos**
 

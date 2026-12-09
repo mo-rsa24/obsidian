@@ -23,7 +23,7 @@ Information Technology, System Design, Software Architecture. Its layers hold [[
 **Textbooks**
 
 - System design big archive, How Clean Architecture Works?: [page 264](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=264). The four layers (entities, use cases, interface adapters with their controllers and presenters, frameworks and drivers) and the rule that dependencies always point inward.
-- Systems analysis and design, chapter 8, Architecture design, elements of an architecture design: [page 309](../../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=309). The older split every system is cut into: data storage, data access logic, application logic and presentation logic, which the clean architecture's layers rearrange around the application logic.
+- Systems analysis and design, chapter 8, Architecture design, elements of an architecture design: [page 309](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=309). The older split every system is cut into: data storage, data access logic, application logic and presentation logic, which the clean architecture's layers rearrange around the application logic.
 
 **Videos**
 

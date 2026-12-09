@@ -67,13 +67,13 @@ Navigation: 📋 [[#Table of contents|TOC]] | [[#Step 3: the quarter turn, squar
 
 Navigation: ⬅️ [[#The squared cosine and its fraction]] | 📋 [[#Table of contents|TOC]] | [[#Step 4: the fraction]] ➡️
 
-Textbook: [Anton, Calculus, the chain rule, PDF p. 198](../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=198)
+Textbook: [Anton, Calculus, the chain rule, PDF p. 198](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=198)
 
 **What step 3 does.** Walk the post from 0 to 100 and the angle sweeps the quarter turn; [[The Cosine Wave#The quarter turn: where the square is flat|the square of its cosine]] falls from 1 to 0. "Quarter turn" is two words, taken apart below: the turn first, then the quarter, then both together and what follows from them.
 
 ### The base word: turn
 
-**What the word means.** A turn is one full rotation round the circle, which is [360°, or 2π radians](../../../Mathematics/references/textbooks/trigonometry/trigonometry-handbook.pdf#page=7).
+**What the word means.** A turn is one full rotation round the circle, which is [360°, or 2π radians](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=7).
 
 $$
 1\ \text{turn} = 360^\circ = 2\pi\ \text{rad}
@@ -111,7 +111,7 @@ $$
 
 ### All the words together: the quarter turn, squared
 
-The share kept follows the squared cosine of the angle, and its slope comes from the [derivative of the cosine](../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=193) and [the chain rule](../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=198):
+The share kept follows the squared cosine of the angle, and its slope comes from the [derivative of the cosine](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=193) and [the chain rule](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=198):
 
 $$
 C_k \;\propto\; \cos^2\theta_k,
@@ -284,7 +284,7 @@ $$
 \textcolor{#ef6c00}{0.03155}
 $$
 
-**What the equation says.** Opened up, both boundary values carry the same 0.99984 underneath, and [dividing one by the other](../../../Mathematics/references/textbooks/general/pre-algebra-handbook.pdf#page=25) strikes it out. What is left is the ratio of the numerators, 0.96845, so $\beta_{50} = 0.03155$ with the denominator or without it.
+**What the equation says.** Opened up, both boundary values carry the same 0.99984 underneath, and [dividing one by the other](http://127.0.0.1:8765/general/pre-algebra-handbook.pdf#page=25) strikes it out. What is left is the ratio of the numerators, 0.96845, so $\beta_{50} = 0.03155$ with the denominator or without it.
 
 ```python
 import matplotlib.pyplot as plt

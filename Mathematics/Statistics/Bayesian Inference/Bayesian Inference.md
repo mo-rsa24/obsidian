@@ -24,10 +24,10 @@ Mathematics, Statistics. [[Likelihood]], [[Prior Distribution]] and [[Posterior 
 
 **Textbooks**
 
-- Probabilistic machine learning: an introduction, sections 4.6 to 4.6.2: [pages 149 to 151](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=149). Works with numbers: the posterior built from a prior and a likelihood, conjugate priors, then a coin's beta-binomial model plotted as prior Be(2, 2), likelihood Be(5, 2) and posterior Be(6, 3) on page 151.
-- Pattern classification, sections 3.3 and 3.4: [pages 113 to 119](../../references/textbooks/machine-learning/pattern-classification.pdf#page=113). Bayesian parameter estimation, worked for the mean of a Gaussian, whose posterior p(μ | D) sharpens as samples arrive (Figure 3.2, page 117).
-- Mathematics for machine learning, section 8.4.2: [pages 279 to 281](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=279). Bayesian inference as finding the whole posterior over parameters from a parameter prior and a likelihood, and the approximations (MCMC, variational inference) used when it has no closed form.
-- Deep learning textbook, section 5.6: [pages 151 to 155](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=151). The Bayesian view of θ as uncertain, updated from a prior by Bayes' rule (equation 5.67), with Bayesian linear regression as the example and the MAP point estimate in section 5.6.1.
+- Probabilistic machine learning: an introduction, sections 4.6 to 4.6.2: [pages 149 to 151](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=149). Works with numbers: the posterior built from a prior and a likelihood, conjugate priors, then a coin's beta-binomial model plotted as prior Be(2, 2), likelihood Be(5, 2) and posterior Be(6, 3) on page 151.
+- Pattern classification, sections 3.3 and 3.4: [pages 113 to 119](http://127.0.0.1:8765/machine-learning/pattern-classification.pdf#page=113). Bayesian parameter estimation, worked for the mean of a Gaussian, whose posterior p(μ | D) sharpens as samples arrive (Figure 3.2, page 117).
+- Mathematics for machine learning, section 8.4.2: [pages 279 to 281](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=279). Bayesian inference as finding the whole posterior over parameters from a parameter prior and a likelihood, and the approximations (MCMC, variational inference) used when it has no closed form.
+- Deep learning textbook, section 5.6: [pages 151 to 155](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=151). The Bayesian view of θ as uncertain, updated from a prior by Bayes' rule (equation 5.67), with Bayesian linear regression as the example and the MAP point estimate in section 5.6.1.
 
 **Videos**
 

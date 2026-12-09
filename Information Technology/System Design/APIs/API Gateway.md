@@ -23,10 +23,10 @@ Information Technology, System Design. A gateway often runs the [[Rate Limiter]]
 **Textbooks**
 
 - System design big archive, What does API gateway do?: [pages 10 to 11](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=10). Walks one HTTP request through the gateway: parsing and validation, allow and deny lists, authentication with an identity provider, rate limiting, routing by path, protocol translation to the backend, then error handling, circuit breaking, logging and caching.
-- System design interview, chapter 4, Design a rate limiter: [page 54](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=54). The API gateway as a managed service that does rate limiting, SSL termination, authentication and IP whitelisting, and when to put a rate limiter there rather than in your own servers.
+- System design interview, chapter 4, Design a rate limiter: [page 54](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=54). The API gateway as a managed service that does rate limiting, SSL termination, authentication and IP whitelisting, and when to put a rate limiter there rather than in your own servers.
 - System design big archive, Load Balancers vs API Gateways vs Reverse Proxy! And how can they Work Together?: [pages 312 to 313](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=312). Where the gateway sits between an edge load balancer and the service-level load balancers, and the checks it runs in order before its reverse proxy forwards the request.
 - System design big archive, Tokens vs API Keys: [pages 236 to 237](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=236). The gateway as the place a JWT is validated for end users and an API key for third-party developers, before the request reaches a service.
-- AI engineering, chapter 10, Gateway: [pages 866 to 870](../../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=866). The same idea in front of model APIs: a model gateway as one interface to several providers, sketched as a small Flask route, then access control, cost limits and fallbacks.
+- AI engineering, chapter 10, Gateway: [pages 866 to 870](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=866). The same idea in front of model APIs: a model gateway as one interface to several providers, sketched as a small Flask route, then access control, cost limits and fallbacks.
 
 **Videos**
 

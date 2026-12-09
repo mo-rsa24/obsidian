@@ -39,7 +39,7 @@ Claims marked stated: 1.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#The limit worked at a = 1 and a = -0.3]] ➡️
 
-Textbook: [calculus textbook, Theorem 5.10.8 and its proof, p. 426](../../references/textbooks/calculus/calculus-textbook.pdf#page=426), and [Table 0.5.2, p. 79](../../references/textbooks/calculus/calculus-textbook.pdf#page=79).
+Textbook: [calculus textbook, Theorem 5.10.8 and its proof, p. 426](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=426), and [Table 0.5.2, p. 79](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=79).
 
 A bank pays 100% interest a year. Paid once, 1 becomes 2. Paid as 50% twice, it becomes $1.5 \times 1.5 = 2.25$. Paid as $\frac{1}{n}$ of 100% at each of $n$ moments, it becomes $(1 + \frac1n)^n$, and however finely the year is cut the amount never passes about 2.718282. That ceiling is the number e. A rate of $a$ in place of 100% gives $e^a$, and a negative rate, a steady loss, gives $e^a$ below 1.
 
@@ -49,7 +49,7 @@ $$\lim_{n \to \infty}\left(1 + \frac{a}{n}\right)^n = e^a \qquad \text{for every
 
 The textbook proves the case $a = 1$ (Theorem 5.10.8, *cited*); [[#The method through logs, step by step]] proves every $a$ the same way (*derived*).
 
-**Why it is here.** The [[Central Limit Theorem#The central limit theorem through fingerprints|central limit theorem through fingerprints]] ends with a fingerprint of the form $\left(1 + \frac{\lambda^2}{2n} + \text{smaller}\right)^n$, and this limit is what turns it into the bell's $e^{\lambda^2/2}$. Chan writes that step as $\left(1 + \frac{s^2}{2N}\right)^N \to e^{s^2/2}$ ([p. 390](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=390)).
+**Why it is here.** The [[Central Limit Theorem#The central limit theorem through fingerprints|central limit theorem through fingerprints]] ends with a fingerprint of the form $\left(1 + \frac{\lambda^2}{2n} + \text{smaller}\right)^n$, and this limit is what turns it into the bell's $e^{\lambda^2/2}$. Chan writes that step as $\left(1 + \frac{s^2}{2N}\right)^N \to e^{s^2/2}$ ([p. 390](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=390)).
 
 ```text
 ( 1  +  a / n ) ^ n        ->   e^a        as n grows
@@ -93,7 +93,7 @@ Three things to read off. The log column closes in on $a$, and from $n = 10$ the
 
 Navigation: ⬅️ [[#The limit worked at a = 1 and a = -0.3]] | 📋 [[#Table of contents|TOC]] | [[#Where it goes wrong: the base tends to 1]] ➡️
 
-Textbook: [calculus textbook, equation (10), p. 697](../../references/textbooks/calculus/calculus-textbook.pdf#page=697), and [Theorem 1.5.5, p. 138](../../references/textbooks/calculus/calculus-textbook.pdf#page=138).
+Textbook: [calculus textbook, equation (10), p. 697](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=697), and [Theorem 1.5.5, p. 138](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=138).
 
 1. **Write the base as $1 + \frac{a}{n}$**, and read $a$ off as the power times how far the base sits above 1: $a = n \times (\text{base} - 1)$.
 2. **Move the power into an exponent.** The base equals $e^{\log(\text{base})}$, so by the power of a power rule
@@ -103,7 +103,7 @@ Textbook: [calculus textbook, equation (10), p. 697](../../references/textbooks/
 4. **Multiply by $n$.** Each term loses one power of $n$ from its denominator:
    $$n\log\left(1 + \frac{a}{n}\right) = a - \frac{a^2}{2n} + \frac{a^3}{3n^2} - \cdots$$
 5. **Let $n$ grow.** The first term is $a$ and does not depend on $n$. Every later term has $n$ in its denominator, so it shrinks to 0, and the sum tends to $a$.
-6. **Pass the limit through the exponential.** $e^u$ is continuous, so a limit can move inside it ([Theorem 1.5.5](../../references/textbooks/calculus/calculus-textbook.pdf#page=138)): $e^{n\log(1 + a/n)} \to e^{a}$. *Derived*; the textbook runs the same two moves for $a = 1$ on p. 426 (*cited*).
+6. **Pass the limit through the exponential.** $e^u$ is continuous, so a limit can move inside it ([Theorem 1.5.5](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=138)): $e^{n\log(1 + a/n)} \to e^{a}$. *Derived*; the textbook runs the same two moves for $a = 1$ on p. 426 (*cited*).
 7. **If the bracket holds more terms**, check that each shrinks faster than $\frac1n$, and repeat steps 3 to 5. With $1 + \frac{a}{n} + \frac{c}{n^2}$, the log is $\frac{a}{n} + \frac{c}{n^2} - \frac{a^2}{2n^2} + (\text{terms in } n^{-3})$, and times $n$ it is $a + \frac{c - a^2/2}{n} + \cdots$, which still tends to $a$. The extra term moves the gap, never the limit.
 8. **Check numerically** at a few $n$, as in [[#Check the limit with the script]].
 
@@ -178,7 +178,7 @@ Navigation: ⬅️ [[#Where it goes wrong: the base tends to 1]] | 📋 [[#Table
 
    ![Both routes print 2.716924|800](assets/limit-for-e-two-routes-agree.png)
 
-   The textbook's Table 0.5.2 on [p. 79](../../references/textbooks/calculus/calculus-textbook.pdf#page=79) lists $(1 + \frac1x)^x$ as 2.000000, 2.593742, 2.704814 and 2.716924 at $x = 1, 10, 100, 1000$, the run's $a = 1$ column to six places. *Cited.*
+   The textbook's Table 0.5.2 on [p. 79](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=79) lists $(1 + \frac1x)^x$ as 2.000000, 2.593742, 2.704814 and 2.716924 at $x = 1, 10, 100, 1000$, the run's $a = 1$ column to six places. *Cited.*
 8. **More worked examples on the same setup.** The redo answers in [[#The method through logs, step by step]] come from changing `[1, -0.3]` to `[2]` or `[0.5]` and reading the `n = 100` row.
 9. **The clean-up**, proven by looking for the folder afterwards:
 
@@ -214,7 +214,7 @@ Navigation: ⬅️ [[#Check the limit with the script]] | 📋 [[#Table of conte
 
 Navigation: ⬅️ [[#Reading the limit output]] | 📋 [[#Table of contents|TOC]] | [[#Why the limit matters]] ➡️
 
-**The derivative of the log at 1.** The textbook's proof on [p. 426](../../references/textbooks/calculus/calculus-textbook.pdf#page=426) uses $\lim_{x \to 0} \frac{\log(1 + x)}{x} = 1$, which is the slope of $\log$ at 1, in place of the series. It needs only one term, and it gives no size for the gap.
+**The derivative of the log at 1.** The textbook's proof on [p. 426](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=426) uses $\lim_{x \to 0} \frac{\log(1 + x)}{x} = 1$, which is the slope of $\log$ at 1, in place of the series. It needs only one term, and it gives no size for the gap.
 
 **The binomial expansion.** Expanding $(1 + \frac{a}{n})^n$ term by term gives $1 + a + \frac{n(n-1)}{n^2}\frac{a^2}{2!} + \cdots$, which approaches the $e^a$ series as $n$ grows (*stated*). It shows where the factorials come from, and it is longer to make rigorous than the log route.
 

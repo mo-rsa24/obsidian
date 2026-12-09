@@ -20,8 +20,8 @@ Information Technology, DevOps. Its indicator is a signal from [[Observability]]
 
 **Textbooks**
 
-- AI engineering, chapter 9, Inference Optimization: [pages 790 to 791](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=790). Goodput, the requests per minute that meet the SLO, worked with a time to first token of at most 200 ms and a time per output token of at most 100 ms: 30 of 100 requests meet it, so goodput is 30 requests per minute.
-- System design interview, chapter 2, Availability numbers: [page 38](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=38). Availability as a percentage counted in nines, and the service level agreement through which a provider such as Amazon, Google or Microsoft promises 99.9% or more.
+- AI engineering, chapter 9, Inference Optimization: [pages 790 to 791](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=790). Goodput, the requests per minute that meet the SLO, worked with a time to first token of at most 200 ms and a time per output token of at most 100 ms: 30 of 100 requests meet it, so goodput is 30 requests per minute.
+- System design interview, chapter 2, Availability numbers: [page 38](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=38). Availability as a percentage counted in nines, and the service level agreement through which a provider such as Amazon, Google or Microsoft promises 99.9% or more.
 
 **Videos**
 

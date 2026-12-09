@@ -39,7 +39,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#How the quarter circle gives the multipliers]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, polar coordinates, PDF p. 68](../../../Mathematics/references/textbooks/trigonometry/trigonometry-handbook.pdf#page=68)
+Textbook: [Whitney, Trigonometry handbook, polar coordinates, PDF p. 68](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=68)
 
 At post 51 the point on the arc is, to within 0.0001, the pair of numbers the forward jump at step 50 multiplies by:
 
@@ -108,7 +108,7 @@ save(fig, "s2-circle-point-is-the-multipliers.svg")
 
 Navigation: ⬅️ [[#Step 2: the point is the two multipliers]] | 📋 [[#Table of contents|TOC]] | [[#The quarter circle's mechanism]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, the unit circle, PDF p. 10](../../../Mathematics/references/textbooks/trigonometry/trigonometry-handbook.pdf#page=10)
+Textbook: [Whitney, Trigonometry handbook, the unit circle, PDF p. 10](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=10)
 
 ### The multipliers lie on the circle
 

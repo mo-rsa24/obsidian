@@ -73,7 +73,7 @@ The reverse direction: $P(F(X) \le u) = P\big(X \le F^{-1}(u)\big) = F\big(F^{-1
 
 Navigation: ⬅️ [[#The proof in two lines]] | 📋 [[#Table of contents]] | [[#Worked example one, the exponential with rate 2]] ➡️
 
-Textbook: [Algebra handbook, ch. 15, converting between exponential and logarithmic forms, p. 113](../../references/textbooks/algebra/algebra-handbook.pdf#page=113)
+Textbook: [Algebra handbook, ch. 15, converting between exponential and logarithmic forms, p. 113](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=113)
 
 1. **Write the CDF.** $F(x) = P(X \le x)$ as a formula in $x$. If you start from a density, integrate it from the lowest value up to $x$.
 2. **Check it can be inverted.** $F$ must climb strictly from 0 to 1 with no jumps and no flat stretches. If it has jumps (a discrete variable), use the lookup in [[#Worked example three, the discrete case]].

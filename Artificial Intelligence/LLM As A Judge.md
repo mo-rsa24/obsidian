@@ -21,9 +21,9 @@ Artificial Intelligence. The statistics of checking a judge against people are i
 
 **Textbooks**
 
-- AI engineering, chapter 3, AI as a Judge: [pages 271 to 281](../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=271). Defines the AI judge, says why teams use one, and gives naive prompts for its three uses: score a response alone, against a reference, or against another response, with a judge being the model plus its prompt.
-- AI engineering, chapter 3, limitations and biases of AI as a judge: [pages 281 to 295](../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=281). Inconsistency, ambiguous criteria, cost and latency, then self, position and verbosity bias (page 289), and which models can act as judges.
-- The big book of MLOps, chapter 6, LLMs as evaluators: [page 69](../Mathematics/references/textbooks/ai-engineering/big-book-of-mlops.pdf#page=69). Recommends a larger, more capable model as the judge and lists speed, cost and, in some cases, accuracy comparable to human raters as the reasons, beside building thumbs-up and hand-off-to-a-human feedback into the application.
+- AI engineering, chapter 3, AI as a Judge: [pages 271 to 281](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=271). Defines the AI judge, says why teams use one, and gives naive prompts for its three uses: score a response alone, against a reference, or against another response, with a judge being the model plus its prompt.
+- AI engineering, chapter 3, limitations and biases of AI as a judge: [pages 281 to 295](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=281). Inconsistency, ambiguous criteria, cost and latency, then self, position and verbosity bias (page 289), and which models can act as judges.
+- The big book of MLOps, chapter 6, LLMs as evaluators: [page 69](http://127.0.0.1:8765/ai-engineering/big-book-of-mlops.pdf#page=69). Recommends a larger, more capable model as the judge and lists speed, cost and, in some cases, accuracy comparable to human raters as the reasons, beside building thumbs-up and hand-off-to-a-human feedback into the application.
 
 **Videos**
 
@@ -34,10 +34,10 @@ Artificial Intelligence. The statistics of checking a judge against people are i
 
 **Papers**
 
-- Zheng and others 2023, Judging LLM-as-a-judge with MT-Bench and Chatbot Arena: [pages 4 to 6](/home/molef/goal-setting/learning/papers/llms/llm-as-a-judge/2306.05685.pdf#page=4). Names three judge setups (pairwise comparison, single-answer grading, reference-guided grading) and measures position, verbosity and self-enhancement bias.
-- Gu and others, A survey on LLM-as-a-judge: [pages 6 to 7](/home/molef/goal-setting/learning/papers/llms/llm-as-a-judge/A%20Survey%20on%20LLM-as-a-Judge.pdf#page=6). Gives a formal definition, E ← P_LLM(x ⊕ C), with the input, the context and the evaluation each named.
-- Thakur and others 2024, Judging the judges: [pages 1 to 5](/home/molef/goal-setting/learning/papers/llms/llm-as-a-judge/2406.12624.pdf#page=1). Measures how well judge models agree with human graders, shows that percent agreement hides differences Scott's π reveals, and finds a bias toward leniency.
-- Shankar and others 2024, Who validates the validators: [pages 1 to 2](/home/molef/goal-setting/learning/papers/llms/llm-as-a-judge/Aligning%20LLM-Assisted%20Evaluation.pdf#page=1). Aligning a judge's criteria with people's grades, and criteria drift: grading outputs changes the criteria people meant to grade by.
+- Zheng and others 2023, Judging LLM-as-a-judge with MT-Bench and Chatbot Arena: [pages 4 to 6](http://127.0.0.1:8766/papers/llms/llm-as-a-judge/2306.05685.pdf#page=4). Names three judge setups (pairwise comparison, single-answer grading, reference-guided grading) and measures position, verbosity and self-enhancement bias.
+- Gu and others, A survey on LLM-as-a-judge: [pages 6 to 7](http://127.0.0.1:8766/papers/llms/llm-as-a-judge/A%20Survey%20on%20LLM-as-a-Judge.pdf#page=6). Gives a formal definition, E ← P_LLM(x ⊕ C), with the input, the context and the evaluation each named.
+- Thakur and others 2024, Judging the judges: [pages 1 to 5](http://127.0.0.1:8766/papers/llms/llm-as-a-judge/2406.12624.pdf#page=1). Measures how well judge models agree with human graders, shows that percent agreement hides differences Scott's π reveals, and finds a bias toward leniency.
+- Shankar and others 2024, Who validates the validators: [pages 1 to 2](http://127.0.0.1:8766/papers/llms/llm-as-a-judge/Aligning%20LLM-Assisted%20Evaluation.pdf#page=1). Aligning a judge's criteria with people's grades, and criteria drift: grading outputs changes the criteria people meant to grade by.
 
 **Our plans and chapters**
 

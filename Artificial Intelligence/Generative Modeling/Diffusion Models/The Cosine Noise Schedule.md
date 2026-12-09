@@ -45,7 +45,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#Try the boundary values yourself]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, the unit circle, PDF p. 10](../../../Mathematics/references/textbooks/trigonometry/trigonometry-handbook.pdf#page=10)
+Textbook: [Whitney, Trigonometry handbook, the unit circle, PDF p. 10](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=10)
 
 **A boundary value $C_k$**, also the cosine boundary value or the paper's $\bar\alpha_t = f(t)/f(0)$, is the share of the clean signal's variance kept at post $k$ of the noise timetable.
 

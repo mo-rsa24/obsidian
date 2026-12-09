@@ -28,7 +28,7 @@ Stated claims: 0.
 
 **What stays fixed.** At the point the draw lands on, the exponent of that density is $-|\varepsilon|^2/2$ whatever $t$ is, because the variance $1 - \bar\alpha_t$ cancels. The next step in the walk differentiates exactly this exponent to get the score.
 
-**Where it comes from.** The density form is *cited* from Ho et al., equation (4), and from [the little book, PDF p. 71](../../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=71). Every step from the draw to it is *derived* below.
+**Where it comes from.** The density form is *cited* from Ho et al., equation (4), and from [the little book, PDF p. 71](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=71). Every step from the draw to it is *derived* below.
 
 **How steps are counted.** Steps are counted as the rebuild's code counts them, from 0, so $\bar\alpha_{50} = 0.4783$ and $\bar\alpha_{25} = 0.8356$, as in [[From Many Steps To One Jump]].
 
@@ -49,7 +49,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for the density]] ➡️
 
-Textbook: [The little book of generative AI foundations, section 4.1.1, the closed form and $q(x_t \mid x_0)$, PDF p. 71](../../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=71)
+Textbook: [The little book of generative AI foundations, section 4.1.1, the closed form and $q(x_t \mid x_0)$, PDF p. 71](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=71)
 
 **The one jump's density**, also the forward density, the one-shot density or $q(x_t \mid x_0)$: for a clean point $x_0$ held fixed, the 2D Gaussian centred at $\sqrt{\bar\alpha_t}\,x_0$ with variance $1 - \bar\alpha_t$ on each axis. *Derived* in [[#How the density follows from the draw]].
 
@@ -78,7 +78,7 @@ $$
 \underbrace{q}_{\text{the forward process's density}}\big(\underbrace{\textcolor{#00838f}{x_t}}_{\text{one noisy draw}}\ \underbrace{\mid}_{\text{given}}\ \underbrace{\textcolor{#1565c0}{x_0}}_{\text{clean point, held fixed}}\big)
 $$
 
-**What the bar means.** The bar reads "given": the clean point is held fixed and only $\varepsilon$ is random. So $q(x_t \mid x_0)$ is how the noisy point is spread once the clean point is chosen, [Chan's conditional PDF, Definition 5.16, PDF p. 287](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=287).
+**What the bar means.** The bar reads "given": the clean point is held fixed and only $\varepsilon$ is random. So $q(x_t \mid x_0)$ is how the noisy point is spread once the clean point is chosen, [Chan's conditional PDF, Definition 5.16, PDF p. 287](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=287).
 
 ### The base word: density
 
@@ -148,7 +148,7 @@ Navigation: ⬅️ [[#The one-shot draw and its density]] | 📋 [[#Table of con
 
 Navigation: ⬅️ [[#When to reach for the density]] | 📋 [[#Table of contents|TOC]] | [[#Try the density yourself]] ➡️
 
-Textbook: [Chan, Introduction to Probability for Data Science, Definition 5.22, the d-dimensional Gaussian density, PDF p. 306](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=306)
+Textbook: [Chan, Introduction to Probability for Data Science, Definition 5.22, the d-dimensional Gaussian density, PDF p. 306](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=306)
 
 **The form, slot by slot.** With $\sigma^2 = 1 - \bar\alpha_t$ and the centre $\mu = \sqrt{\bar\alpha_t}\,x_0$:
 
@@ -178,7 +178,7 @@ $$
 
 **What the equation says.** The draw lands at the centre plus a displacement, and the density is a front factor times $e$ to minus the squared distance over twice the variance. At the drawn point the displacement is $\sqrt{1 - \bar\alpha_t}\,\varepsilon$, so the exponent is $-|\varepsilon|^2/2$.
 
-**Why the conditioning bar is there.** The bar holds $x_0$ fixed, so the centre is one point, $(0, 0.3458)$ at $t = 50$, and $q$ at $x_{50}$ is 0.1419. Without the bar, $q(x_t)$ [averages over every clean point in the data](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=266). On a made-up data set of two clean points, $(0, 0.5)$ and $(0, -0.5)$, it is $(0.1419 + 0.2832)/2 = 0.2126$ at the same $x_{50}$.
+**Why the conditioning bar is there.** The bar holds $x_0$ fixed, so the centre is one point, $(0, 0.3458)$ at $t = 50$, and $q$ at $x_{50}$ is 0.1419. Without the bar, $q(x_t)$ [averages over every clean point in the data](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=266). On a made-up data set of two clean points, $(0, 0.5)$ and $(0, -0.5)$, it is $(0.1419 + 0.2832)/2 = 0.2126$ at the same $x_{50}$.
 
 **Why the square root on the centre is there.** The centre is the mean of the draw, and $\varepsilon$ averages to zero, so the mean is $\sqrt{\bar\alpha_t}\,x_0$. With the root the centre is $(0, 0.3458)$, the exponent −0.7650 at both $t = 50$ and $t = 25$, and $q = 0.1419$; without it the centre is $(0, 0.2391)$, the exponent −0.5987 at $t = 50$ and −0.6535 at $t = 25$, and $q = 0.1676$.
 
@@ -186,7 +186,7 @@ $$
 
 **Why the divisor $2\sigma^2$ is there.** It measures the squared distance against the bell's width. With it the exponent at $x_{50}$ is $-0.7983/(2 \times 0.5217) = -0.765$ at every $t$; dividing by 2 alone gives −0.3991 at $t = 50$ and −0.1258 at $t = 25$, so it moves with $t$. Dividing by $\sigma^2$ alone gives −1.53, the exponent of a bell with half the draw's variance.
 
-**Why the identity matrix is there.** The draw adds $\sigma\varepsilon$ to both coordinates with the same $\sigma$, so both get variance $\sigma^2$ and the contours are [circles](../../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=471). With $I$ the contour through $x_{50}$ is a circle of radius 0.8935 and the exponent there is −0.765. With $(1 - \bar\alpha_t)\,\mathrm{diag}(1, 2)$ in its place the exponent at $x_{50}$ would be −0.405 and $q$ 0.1439, a density that no longer matches the draw.
+**Why the identity matrix is there.** The draw adds $\sigma\varepsilon$ to both coordinates with the same $\sigma$, so both get variance $\sigma^2$ and the contours are [circles](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=471). With $I$ the contour through $x_{50}$ is a circle of radius 0.8935 and the exponent there is −0.765. With $(1 - \bar\alpha_t)\,\mathrm{diag}(1, 2)$ in its place the exponent at $x_{50}$ would be −0.405 and $q$ 0.1439, a density that no longer matches the draw.
 
 ```python
 import numpy as np

@@ -18,13 +18,13 @@ Artificial Intelligence, Deep Learning. The activation inside the [[Multilayer P
 
 ## What the chapters need
 
-**The picture.** Understanding deep learning's Figure 3.13 on [page 51](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=51) plots the smooth activations, GELU among them, beside ReLU, and Swish in panel f. Probabilistic machine learning: advanced topics, Figure 16.2 on [page 658](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=658), plots sigmoid, swish and GELU with their slopes.
+**The picture.** Understanding deep learning's Figure 3.13 on [page 51](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=51) plots the smooth activations, GELU among them, beside ReLU, and Swish in panel f. Probabilistic machine learning: advanced topics, Figure 16.2 on [page 658](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=658), plots sigmoid, swish and GELU with their slopes.
 
 **The idea.**
 
 $$\mathrm{QuickGELU}(x) = x\cdot\frac{1}{1+e^{-1.702x}}$$
 
-The sigmoid runs from 0 for very negative x to 1 for very positive x. So the product is about x when x is large, about 0 when x is very negative, and curves smoothly through 0 in between. The exact GELU is $x\,\Phi(x)$; QuickGELU swaps $\Phi(x)$ for $\sigma(1.702x)$, one exponential instead of the error function. Understanding deep learning's Swish, $x/(1+e^{-\beta x})$ on [page 52](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=52), is the same function with β left free; QuickGELU fixes β at 1.702 *(cited: [the CLIP rebuild, rung 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/rebuild-clip-from-fundamentals.md#rung-3-a-smooth-gate-that-lets-positive-numbers-through))*.
+The sigmoid runs from 0 for very negative x to 1 for very positive x. So the product is about x when x is large, about 0 when x is very negative, and curves smoothly through 0 in between. The exact GELU is $x\,\Phi(x)$; QuickGELU swaps $\Phi(x)$ for $\sigma(1.702x)$, one exponential instead of the error function. Understanding deep learning's Swish, $x/(1+e^{-\beta x})$ on [page 52](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=52), is the same function with β left free; QuickGELU fixes β at 1.702 *(cited: [the CLIP rebuild, rung 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/rebuild-clip-from-fundamentals.md#rung-3-a-smooth-gate-that-lets-positive-numbers-through))*.
 
 **Words the name uses.** *Quick*: the fast version, one sigmoid in place of Φ. *G*, Gaussian: the exact GELU multiplies x by Φ(x), the chance that a standard Gaussian draw falls below x. *E*, error: Φ is written with the Gauss error function, $\Phi(x)=\tfrac12\big[1+\mathrm{erf}(x/\sqrt2)\big]$. *LU*, linear unit: like the rectified linear unit (ReLU), its output is about x itself for large positive x.
 
@@ -36,8 +36,8 @@ The sigmoid runs from 0 for very negative x to 1 for very positive x. So the pro
 
 **Textbooks**
 
-- Understanding deep learning, chapter 3 notes: [pages 51 to 52](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=51). Figure 3.13 plots the activation functions, and page 52 names the Gaussian error linear unit among the smooth ones and gives Swish, x/(1 + exp[−βx]), which is QuickGELU when β = 1.702.
-- Probabilistic machine learning: advanced topics, section 16.2: [page 658](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=658). Table 16.1 lists sigmoid, swish aσ(a) and GELU aΦ(a) with their ranges, and Figure 16.2 plots them with their gradients.
+- Understanding deep learning, chapter 3 notes: [pages 51 to 52](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=51). Figure 3.13 plots the activation functions, and page 52 names the Gaussian error linear unit among the smooth ones and gives Swish, x/(1 + exp[−βx]), which is QuickGELU when β = 1.702.
+- Probabilistic machine learning: advanced topics, section 16.2: [page 658](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=658). Table 16.1 lists sigmoid, swish aσ(a) and GELU aΦ(a) with their ranges, and Figure 16.2 plots them with their gradients.
 
 **Videos**
 

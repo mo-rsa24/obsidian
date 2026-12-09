@@ -206,7 +206,7 @@ From step 5, the first line (split, background divided out), then what differs o
 
 Navigation: ⬅️ [[#Reading the composed output]] | 📋 [[#Table of contents|TOC]] | [[The Area A Product Loses]] ➡️
 
-Textbook: [Matrix Cookbook, section 8.1.8, p. 42](../../../references/textbooks/linear-algebra/matrix-cookbook.pdf#page=42), and [PoE derivation foundations, chapter 10.1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/10-completing-the-square.md#101-the-product-of-two-gaussians-precisions-add)
+Textbook: [Matrix Cookbook, section 8.1.8, p. 42](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=42), and [PoE derivation foundations, chapter 10.1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/10-completing-the-square.md#101-the-product-of-two-gaussians-precisions-add)
 
 For one coordinate, write each density through its logarithm, which drops the constant in front:
 
@@ -214,7 +214,7 @@ $$
 \log \mathcal{N}(x; m, v) = -\frac{(x - m)^2}{2v} + \text{const}
 $$
 
-Multiplying densities adds [logs](../../../references/textbooks/algebra/algebra-handbook.pdf#page=110), and dividing subtracts:
+Multiplying densities adds [logs](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110), and dividing subtracts:
 
 $$
 \begin{aligned}
@@ -233,7 +233,7 @@ x \text{ coefficient: } & \tfrac{m_1}{v_1} + \tfrac{m_2}{v_2} - \tfrac{m_b}{v_b}
 \end{aligned}
 $$
 
-[Complete the square](../../../references/textbooks/algebra/algebra-handbook.pdf#page=74):
+[Complete the square](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=74):
 
 $$
 \begin{aligned}
@@ -305,7 +305,7 @@ Navigation: ⬅️ [[The Area A Product Loses]] | 📋 [[#Table of contents|TOC]
 
 ## Products of Gaussian mixtures
 
-Textbook: [Matrix Cookbook, section 8.1.8, p. 42](../../../references/textbooks/linear-algebra/matrix-cookbook.pdf#page=42)
+Textbook: [Matrix Cookbook, section 8.1.8, p. 42](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=42)
 
 **The product of two Gaussian mixtures is again a Gaussian mixture, with one component for every pair of components: pair $(i, j)$ has the mean and covariance of the plain product of its two Gaussians, and the weight $w_{ij} \propto \pi_i\,\rho_j\,\mathcal{N}(\mu_i; \nu_j, \Sigma_i + \Lambda_j)$.** That last factor is the pair's area, $Z$ of [[The Area A Product Loses]], so a pair whose two components barely overlap gets almost no weight. *Derived* below.
 
@@ -374,9 +374,9 @@ $$
 p_A(x)\,p_B(x) = \sum_{i,j} \underbrace{\pi_i\,\rho_j\,Z_{ij}}_{\text{unnormalised weight}}\ \mathcal{N}(x; \mu_{ij}, \Sigma_{ij}),
 $$
 
-and dividing by the sum of the unnormalised weights gives weights that add to 1. *Derived.* With diagonal covariances in $d$ dimensions, $Z_{ij}$ is a product of $d$ one-dimensional overlaps, so [its log](../../../references/textbooks/algebra/algebra-handbook.pdf#page=110) is a sum of $d$ terms, and the weights are computed from logs to keep them from rounding to 0.
+and dividing by the sum of the unnormalised weights gives weights that add to 1. *Derived.* With diagonal covariances in $d$ dimensions, $Z_{ij}$ is a product of $d$ one-dimensional overlaps, so [its log](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110) is a sum of $d$ terms, and the weights are computed from logs to keep them from rounding to 0.
 
-**The worked numbers, on the parts world.** Setting (c) of [[Kinds Of Composition#Mosaic, blend or two animals from one product]] has 16 coordinates. The cat expert is a [mixture](../../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=355) of two placements with $\pi_1 = \pi_2 = 0.5$: mean $+1$ and variance 0.01 on the left 8 coordinates with mean 0 and variance 1 on the right 8, or the mirror image. The dog expert is the same with $-1$. A side-by-side pair puts a sure value against a loose 0 on every coordinate, each overlap $\mathcal{N}(1; 0, 1.01)$:
+**The worked numbers, on the parts world.** Setting (c) of [[Kinds Of Composition#Mosaic, blend or two animals from one product]] has 16 coordinates. The cat expert is a [mixture](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=355) of two placements with $\pi_1 = \pi_2 = 0.5$: mean $+1$ and variance 0.01 on the left 8 coordinates with mean 0 and variance 1 on the right 8, or the mirror image. The dog expert is the same with $-1$. A side-by-side pair puts a sure value against a loose 0 on every coordinate, each overlap $\mathcal{N}(1; 0, 1.01)$:
 
 $$
 \log(\pi_i \rho_j Z_{ij}) = \log 0.25 + 16 \left( -\tfrac12 \log(2\pi \cdot 1.01) - \frac{1}{2 \cdot 1.01} \right) = -1.386294 + 16 \cdot (-1.418963) = -24.089706

@@ -42,7 +42,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for radians]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, radians and degrees, PDF p. 7](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=7)
+Textbook: [Whitney, Trigonometry handbook, radians and degrees, PDF p. 7](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=7)
 
 **Radian**, also rad, the angle as an arc length, or one radian: the angle whose arc is as long as the circle's radius, 57.30°. Measured in radians, an angle is the length of arc it cuts on radius 1, so a whole turn is $2\pi$ and the quarter turn is $\pi/2$.
 
@@ -81,9 +81,9 @@ $$
 \textcolor{#6d4c41}{0.8072} = 1 \cdot \textcolor{#6d4c41}{0.8072}
 $$
 
-**What the equation says.** On a circle of radius $r$, an angle of θ radians cuts an [arc of length](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=7) $r\theta$. With $r = 1$ the arc and the angle are the same number.
+**What the equation says.** On a circle of radius $r$, an angle of θ radians cuts an [arc of length](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=7) $r\theta$. With $r = 1$ the arc and the angle are the same number.
 
-**Why the radius is there.** Draw the same 46.25° on a circle of radius 10 cm and the arc is $10 \cdot 0.8072 = 8.07$ cm. Without the radius the arc would be 0.8072 on every circle, its length only on radius 1. Dividing the arc by the radius, [θ = s / r](../references/textbooks/calculus/calculus-textbook.pdf#page=1207), gives 0.8072 at any size.
+**Why the radius is there.** Draw the same 46.25° on a circle of radius 10 cm and the arc is $10 \cdot 0.8072 = 8.07$ cm. Without the radius the arc would be 0.8072 on every circle, its length only on radius 1. Dividing the arc by the radius, [θ = s / r](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=1207), gives 0.8072 at any size.
 
 ### Then the conversion: degrees to radians
 
@@ -190,7 +190,7 @@ save(fig, "t8-degrees-fed-as-radians.svg")
 
 Navigation: ⬅️ [[#The angle as a length]] | 📋 [[#Table of contents|TOC]] | [[#Try radians yourself]] ➡️
 
-**An angle is going into code or calculus.** [`math.cos`](https://docs.python.org/3/library/math.html#math.cos) reads its input as radians, and calculus [measures trigonometric angles in radians](../references/textbooks/calculus/calculus-textbook.pdf#page=193). Convert a protractor reading before it goes in.
+**An angle is going into code or calculus.** [`math.cos`](https://docs.python.org/3/library/math.html#math.cos) reads its input as radians, and calculus [measures trigonometric angles in radians](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=193). Convert a protractor reading before it goes in.
 
 **What goes wrong without them.** 46.25 fed in as it stands gives −0.6418 where 0.6915 was meant, as [[#The consequence: degrees fed in as radians]] draws.
 
@@ -281,7 +281,7 @@ Navigation: ⬅️ [[#Try radians yourself]] | 📋 [[#Table of contents|TOC]] |
 
 Navigation: ⬅️ [[#Reading the radians output]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to convert an angle]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, the measure of an arc S = rθ, PDF p. 7](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=7)
+Textbook: [Whitney, Trigonometry handbook, the measure of an arc S = rθ, PDF p. 7](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=7)
 
 **The derivation, one step per line.** The circumference of a circle of radius $r$ is $2\pi r$, and one whole turn sweeps all of it. An angle that sweeps a share of the turn sweeps the same share of the circumference.
 
@@ -307,7 +307,7 @@ $$
 \end{aligned}
 $$
 
-**What the derivation says.** The degree reading times π/180 is the angle in radians, and the arc is the radius times it, $s = r\theta$, as the [handbook derives](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=7). A whole turn is both 360° and $2\pi$ radians, which gives the last line.
+**What the derivation says.** The degree reading times π/180 is the angle in radians, and the arc is the radius times it, $s = r\theta$, as the [handbook derives](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=7). A whole turn is both 360° and $2\pi$ radians, which gives the last line.
 
 **The worked numbers.**
 
@@ -341,7 +341,7 @@ python3 -c "import numpy as np; print(np.deg2rad([46.25, 90]), np.rad2deg(1))"
 
 Navigation: ⬅️ [[#Other ways to convert an angle]] | 📋 [[#Table of contents|TOC]] | [[#Radians taught in, applied in]] ➡️
 
-**Where they are used.** Every `cos` in code takes radians, so the π/2 in the cosine schedule's formula is the quarter turn written as an arc. Calculus [measures trigonometric angles in radians](../references/textbooks/calculus/calculus-textbook.pdf#page=193) too, and that is what makes the slope of $\cos\theta$ equal $-\sin\theta$, which [[The Cosine Wave]] uses to show where $\cos^2$ is flat.
+**Where they are used.** Every `cos` in code takes radians, so the π/2 in the cosine schedule's formula is the quarter turn written as an arc. Calculus [measures trigonometric angles in radians](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=193) too, and that is what makes the slope of $\cos\theta$ equal $-\sin\theta$, which [[The Cosine Wave]] uses to show where $\cos^2$ is flat.
 
 ## Radians taught in, applied in
 

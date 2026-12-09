@@ -23,8 +23,8 @@ Information Technology, DevOps. A [[Smoke Test]] or a [[Canary Release]] decides
 **Textbooks**
 
 - System design big archive, How to Deploy Services: [pages 160 to 161](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=160). Four release styles judged partly by how hard each is to roll back: hard when every service upgrades at once, simple with blue-green and canary.
-- AI engineering, chapter 10, Monitoring and Observability: [page 878](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=878). Change failure rate, the share of deployments that end in a fix or a rollback, as one of three numbers that say how observable a system is.
-- Systems analysis and design, chapter 13, Selecting the Conversion Strategy: [page 503](../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=503). Parallel conversion rated low risk because the old system keeps running, so a new one with bugs can be shut down while the old one carries the work.
+- AI engineering, chapter 10, Monitoring and Observability: [page 878](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=878). Change failure rate, the share of deployments that end in a fix or a rollback, as one of three numbers that say how observable a system is.
+- Systems analysis and design, chapter 13, Selecting the Conversion Strategy: [page 503](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=503). Parallel conversion rated low risk because the old system keeps running, so a new one with bugs can be shut down while the old one carries the work.
 
 **Videos**
 

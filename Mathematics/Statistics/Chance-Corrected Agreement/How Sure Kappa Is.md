@@ -32,7 +32,7 @@ Mathematics, Statistics, Chance-Corrected Agreement. Needs: [[Chance-Corrected A
 
 Navigation: 📋 [[#Table of contents]] | [[#Rows against whole products]] ➡️
 
-Textbook: [Introduction to probability for data science, 9.2 bootstrapping, p. 576](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=576)
+Textbook: [Introduction to probability for data science, 9.2 bootstrapping, p. 576](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=576)
 
 **Standard error** is the typical distance between a number computed on a sample and the value it would take on all the data. For kappa, Rao and Callison-Burch say (section 4.3, PDF page 7) that at $N = 300$ binary decisions the delta-method standard error of $\hat\kappa$ falls between 0.04 and 0.06 for most tables, so gaps of a few points between judges are within sampling noise. Their advice: resample whole items, not individual verdicts.
 

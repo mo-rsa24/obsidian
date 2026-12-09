@@ -20,10 +20,10 @@ Artificial Intelligence, Large Language Models. The token IDs it produces are wh
 
 **Textbooks**
 
-- Understanding deep learning, section 12.5.1: [pages 231 to 232](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=231). Works byte-pair encoding on a nursery rhyme with the counts shown: the first merge joins s and e, the second e and the space, and after 22 merges the tokens are a mix of letters, fragments and common words (Figure 12.8).
-- Hands-on large language models, chapter 2, LLM tokenization: [pages 68 to 94](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=68). Runs a tokenizer in code (token 3323 is "Sub" and 622 is "ject"), compares word, subword, character and byte tokens, then splits one test text with a row of real trained tokenizers.
-- AI engineering, chapter 1: [page 36](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=36). Defines tokenization and the vocabulary (32,000 tokens for Mixtral 8x7B, 100,256 for GPT-4), and gives three reasons models use tokens instead of words or characters.
-- Natural language processing with Python, section 3.7: [pages 131 to 134](../../Mathematics/references/textbooks/natural-language-processing/natural-language-processing-with-python.pdf#page=131). Classic word tokenization with regular expressions and NLTK's tokenizer, worked on a passage of Alice's Adventures in Wonderland.
+- Understanding deep learning, section 12.5.1: [pages 231 to 232](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=231). Works byte-pair encoding on a nursery rhyme with the counts shown: the first merge joins s and e, the second e and the space, and after 22 merges the tokens are a mix of letters, fragments and common words (Figure 12.8).
+- Hands-on large language models, chapter 2, LLM tokenization: [pages 68 to 94](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=68). Runs a tokenizer in code (token 3323 is "Sub" and 622 is "ject"), compares word, subword, character and byte tokens, then splits one test text with a row of real trained tokenizers.
+- AI engineering, chapter 1: [page 36](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=36). Defines tokenization and the vocabulary (32,000 tokens for Mixtral 8x7B, 100,256 for GPT-4), and gives three reasons models use tokens instead of words or characters.
+- Natural language processing with Python, section 3.7: [pages 131 to 134](http://127.0.0.1:8765/natural-language-processing/natural-language-processing-with-python.pdf#page=131). Classic word tokenization with regular expressions and NLTK's tokenizer, worked on a passage of Alice's Adventures in Wonderland.
 
 **Videos**
 

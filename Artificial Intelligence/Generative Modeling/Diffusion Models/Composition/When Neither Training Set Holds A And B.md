@@ -31,7 +31,7 @@ a trained expert's density in A∩B  =  its training data there  +  the smoothin
 
 A trained expert matches its training set smoothed by the noise, as step 2 of [[What An Expert Learns From Its Training Set#How the expert's training set works]] says. In 2D, an earlier walk measured trained MLP experts within 0.04 nats of the ideal smoothed-data experts, so there the third term is absent. *Cited:* run 2 of the overlap-dial walk, `artifacts/ideas/poe-overlap-dial/IDEA_MAP.md` line 157 in the reduce-reuse-recycle research repository.
 
-**Try it yourself.** The two experts are the ones the authors' notebook composes in its ring-times-bar toy (`notebooks/simple_distributions.ipynb` in the reduce-reuse-recycle repository). Cell 14 builds a ring of 8 Gaussian modes at radius 0.5, cell 32 line 49 trains it with mode width 0.03, and cell 17 builds a bar uniform on $|x_1| < 0.2$, $|x_2| < 1$. The ring's modes at $(0, \pm 0.5)$ are 2 of the 8, so 25% of the ring's data already sits inside the bar. The script compares that pair with a second pair where neither expert has A-and-B: the ring without those two modes, and the bar with the band $0.4 < |x_2| < 0.6$ cut out. A width $h$ stands in for the smoothing a trained expert adds. The ring is smoothed by adding $h^2$ to each mode's variance, because [variances add](../../../../Mathematics/references/textbooks/linear-algebra/matrix-cookbook.pdf#page=41) when two independent Gaussians are summed. The bar's edges are blurred with the same width.
+**Try it yourself.** The two experts are the ones the authors' notebook composes in its ring-times-bar toy (`notebooks/simple_distributions.ipynb` in the reduce-reuse-recycle repository). Cell 14 builds a ring of 8 Gaussian modes at radius 0.5, cell 32 line 49 trains it with mode width 0.03, and cell 17 builds a bar uniform on $|x_1| < 0.2$, $|x_2| < 1$. The ring's modes at $(0, \pm 0.5)$ are 2 of the 8, so 25% of the ring's data already sits inside the bar. The script compares that pair with a second pair where neither expert has A-and-B: the ring without those two modes, and the bar with the band $0.4 < |x_2| < 0.6$ cut out. A width $h$ stands in for the smoothing a trained expert adds. The ring is smoothed by adding $h^2$ to each mode's variance, because [variances add](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=41) when two independent Gaussians are summed. The bar's edges are blurred with the same width.
 
 1. You need Python 3: `python3 --version` prints a version. The script imports only `math`, so no prepared environment or package is needed.
 2. Make an empty folder:
@@ -175,7 +175,7 @@ A trained expert matches its training set smoothed by the noise, as step 2 of [[
 
 - **Construction (2), two separately fine-tuned experts.** Both start from one model pretrained on all four quadrants equally. After fine-tuning, expert A keeps $1 - 3\varepsilon$ of its weight on bottom-right and a leftover $\varepsilon$ on each other quadrant; expert B keeps $1 - 3\varepsilon$ on top-left. The composed density is the product $p_A(x)\,p_B(x)$.
 - **Construction (1), one conditional model with "contains" labels**, composed as $p(x \mid A)\,p(x \mid B)/p(x)$, the score sum $s(x \mid A) + s(x \mid B) - s(x)$ of [[What An Expert Learns From Its Training Set]]. A share $r$ of all training films is A and B. Every film with A among its labels trains condition A, so the A-and-B films train both conditions, and the base model $p(x)$ holds all four quadrants.
-- **Experts that each model only their own part.** Expert A models $x_1$ (the lung part) from bottom-right films and takes $x_2$ (the chest-wall part) from the [marginal](../../../../Mathematics/references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=190) of all films; expert B does the mirror image. No training film is in top-right.
+- **Experts that each model only their own part.** Expert A models $x_1$ (the lung part) from bottom-right films and takes $x_2$ (the chest-wall part) from the [marginal](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=190) of all films; expert B does the mirror image. No training film is in top-right.
 
 **What the numbers stand for.**
 
@@ -275,7 +275,7 @@ The rows between fill in each curve. Construction (1) stays at `0.9889` from $r 
 
    $$p_A(x)\,p_B(x) = \sum_q \sum_{q'} a_q\, b_{q'}\, \mathcal N_q(x)\, \mathcal N_{q'}(x).$$
 
-   By [the area under a product of two Gaussians](../../../../Mathematics/references/textbooks/linear-algebra/matrix-cookbook.pdf#page=42), each pair carries mass
+   By [the area under a product of two Gaussians](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=42), each pair carries mass
 
    $$\int \mathcal N_q(x)\, \mathcal N_{q'}(x)\, dx = \frac{1}{4\pi\sigma^2}\, e^{-\lVert m_q - m_{q'} \rVert^2/(4\sigma^2)}.$$
 
@@ -297,7 +297,7 @@ The rows between fill in each curve. Construction (1) stays at `0.9889` from $r 
 
 5. **Leftover next door only.** $a = (\varepsilon,\ 1 - 2\varepsilon,\ 0,\ \varepsilon)$ and $b = (\varepsilon,\ 0,\ 1 - 2\varepsilon,\ \varepsilon)$. The matching products are $\varepsilon^2$, 0, 0 and $\varepsilon^2$, so top-right and bottom-left get half each (field 7). *Derived.* Nothing in "A, not B" or "B, not A" films tells an expert the top-right blob from the bottom-left one, so a half is the most this construction can be expected to give. *Stated:* what leftover a trained, fine-tuned expert keeps is not measured here.
 
-6. **One conditional model.** By [Bayes' rule](../../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=105), $p(x \mid A) = p(A \mid x)\,p(x)/p(A)$, so $p(x \mid A)\,p(x \mid B)/p(x)$ is proportional to $p(x, A)\,p(x, B)/p(x)$. With a share $r$ of films in top-right and $o = (1 - r)/3$ in each other quadrant, $p(x, A) = r\,\mathcal N_{TR} + o\,\mathcal N_{BR}$, $p(x, B) = r\,\mathcal N_{TR} + o\,\mathcal N_{TL}$ and $p(x) = r\,\mathcal N_{TR} + o\,(\mathcal N_{BR} + \mathcal N_{TL} + \mathcal N_{BL})$. Near the top-right blob only $\mathcal N_{TR}$ is more than a far tail:
+6. **One conditional model.** By [Bayes' rule](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=105), $p(x \mid A) = p(A \mid x)\,p(x)/p(A)$, so $p(x \mid A)\,p(x \mid B)/p(x)$ is proportional to $p(x, A)\,p(x, B)/p(x)$. With a share $r$ of films in top-right and $o = (1 - r)/3$ in each other quadrant, $p(x, A) = r\,\mathcal N_{TR} + o\,\mathcal N_{BR}$, $p(x, B) = r\,\mathcal N_{TR} + o\,\mathcal N_{TL}$ and $p(x) = r\,\mathcal N_{TR} + o\,(\mathcal N_{BR} + \mathcal N_{TL} + \mathcal N_{BL})$. Near the top-right blob only $\mathcal N_{TR}$ is more than a far tail:
 
    $$\frac{p(x, A)\,p(x, B)}{p(x)} \approx \frac{r\,\mathcal N_{TR} \cdot r\,\mathcal N_{TR}}{r\,\mathcal N_{TR}} = r\,\mathcal N_{TR}.$$
 

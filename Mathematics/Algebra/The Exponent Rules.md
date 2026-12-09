@@ -43,7 +43,7 @@ Claims marked stated: 1, in 1 place. It does not keep the note unfinished.
 
 Navigation: 📋 [[#Table of contents]] | [[#The five rules and why each holds]] ➡️
 
-Textbook: [Algebra handbook, ch. 15, p. 109, the table of exponent formulas](../references/textbooks/algebra/algebra-handbook.pdf#page=109)
+Textbook: [Algebra handbook, ch. 15, p. 109, the table of exponent formulas](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109)
 
 **The exponent rules**, also the laws of exponents or the index laws, are five facts about repeated multiplication. Multiplying two powers of the same number adds their counts. Raising a power to a further power multiplies the counts. Raising a product to a power gives every factor in it that power. A count of zero means nothing was multiplied, which leaves 1. A count below zero means divide by the number that many times instead of multiplying.
 
@@ -113,7 +113,7 @@ On the toy: $e^{-0.5} = \frac{1}{e^{0.5}} = \frac{1}{1.648721} = 0.606531$. A ne
 
 Navigation: ⬅️ [[#The five rules and why each holds]] | 📋 [[#Table of contents]] | [[#The method, step by step]] ➡️
 
-**One height.** The [Gaussian density](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=204) with mean $\mu$ and variance $\sigma^2$ is $p(x) = \frac{1}{\sigma\sqrt{2\pi}}\, e^{-\frac{(x - \mu)^2}{2\sigma^2}}$; where the front factor comes from is in [[The Front Factor Of A Gaussian Density#The front factor from the bell's area|the front factor from the bell's area]]. The toy has $\mu = 0$ and $\sigma = 0.5$, so $\sigma^2 = 0.25$:
+**One height.** The [Gaussian density](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=204) with mean $\mu$ and variance $\sigma^2$ is $p(x) = \frac{1}{\sigma\sqrt{2\pi}}\, e^{-\frac{(x - \mu)^2}{2\sigma^2}}$; where the front factor comes from is in [[The Front Factor Of A Gaussian Density#The front factor from the bell's area|the front factor from the bell's area]]. The toy has $\mu = 0$ and $\sigma = 0.5$, so $\sigma^2 = 0.25$:
 
 $$
 \begin{aligned}

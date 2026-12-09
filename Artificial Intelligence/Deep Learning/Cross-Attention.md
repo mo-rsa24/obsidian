@@ -21,8 +21,8 @@ Artificial Intelligence, Deep Learning. The operation it varies is [[Attention]]
 
 **Textbooks**
 
-- Understanding deep learning, section 12.8: [pages 240 to 241](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=240). The encoder-decoder translation model, where a new attention layer in each decoder block takes its queries from the decoder and its keys and values from the encoder (Figure 12.14).
-- Probabilistic machine learning: an introduction, section 15.5.4: [pages 577 to 578](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=577). Writes the decoder block with the cross-attention step Z′ = LN(MHA(Z, E, E) + Z), where E is the encoder's output.
+- Understanding deep learning, section 12.8: [pages 240 to 241](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=240). The encoder-decoder translation model, where a new attention layer in each decoder block takes its queries from the decoder and its keys and values from the encoder (Figure 12.14).
+- Probabilistic machine learning: an introduction, section 15.5.4: [pages 577 to 578](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=577). Writes the decoder block with the cross-attention step Z′ = LN(MHA(Z, E, E) + Z), where E is the encoder's output.
 
 **Videos**
 
@@ -33,11 +33,11 @@ Artificial Intelligence, Deep Learning. The operation it varies is [[Attention]]
 
 **Papers**
 
-- Dahary and others 2024, Be yourself: bounded attention for multi-subject text-to-image generation, sections 3 and 4.2: [pages 3 to 4](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/region-and-binding-failures/bounded-attention-for-multi-subject-text-to-image-generation.pdf#page=3). How Stable Diffusion's cross-attention layers inject the prompt into the latent, and how their queries leak meaning between two similar subjects (Figure 3).
+- Dahary and others 2024, Be yourself: bounded attention for multi-subject text-to-image generation, sections 3 and 4.2: [pages 3 to 4](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/region-and-binding-failures/bounded-attention-for-multi-subject-text-to-image-generation.pdf#page=3). How Stable Diffusion's cross-attention layers inject the prompt into the latent, and how their queries leak meaning between two similar subjects (Figure 3).
 
 **Our plans and chapters**
 
-- [Say how cross-attention differs from self-attention](/home/molef/goal-setting/learning/deep-learning/transformers/textbook/45-say-how-cross-attention-differs-from-self.md), deep-learning/transformers, chapter 45. Works a 2-word decoder reading a 3-word encoder by hand, down to its [2 by 3 weights matrix](../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=91).
+- [Say how cross-attention differs from self-attention](/home/molef/goal-setting/learning/deep-learning/transformers/textbook/45-say-how-cross-attention-differs-from-self.md), deep-learning/transformers, chapter 45. Works a 2-word decoder reading a 3-word encoder by hand, down to its [2 by 3 weights matrix](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=91).
 - [Run cross-attention with a 2-word decoder reading a 3-word encoder](/home/molef/goal-setting/learning/deep-learning/transformers/plans/46-run-cross-attention-with-a-2-word.md), deep-learning/transformers, plan 46. The same calculation rebuilt in code, then rerun with the sources swapped to show what changes.
 - [Cross-attention: asking for a 7](/home/molef/goal-setting/learning/deep-learning/diffusion-models/00-from-scratch-to-sdxl/plans/04-cross-attention-asking-for-a-seven.md), deep-learning/diffusion-models/00-from-scratch-to-sdxl, plan 04. Derives cross-attention with image features as queries and the digit label as keys and values, then types it into a UNet.
 - [Cross-attention, attn2, where text enters](/home/molef/goal-setting/learning/deep-learning/diffusion-models/latent-diffusion-architecture-rebuilt/plans/07-cross-attention.md), deep-learning/diffusion-models/latent-diffusion-architecture-rebuilt, plan 07. The `attn2` block of a toy latent-diffusion UNet: queries from image tokens, keys and values from the conditioning sequence.

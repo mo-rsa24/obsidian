@@ -11,7 +11,7 @@ standard: vault-note v2
 
 Up: [[Trigonometry]] · [[Polar Coordinates]] ➡️
 
-Mathematics, Trigonometry. Needs: dividing two decimals, and the [theorem of Pythagoras](../references/textbooks/geometry/geometry-handbook.pdf#page=80), $a^2 + b^2 = c^2$ on a right triangle.
+Mathematics, Trigonometry. Needs: dividing two decimals, and the [theorem of Pythagoras](http://127.0.0.1:8765/geometry/geometry-handbook.pdf#page=80), $a^2 + b^2 = c^2$ on a right triangle.
 
 **The cosine of an angle is how far right of the centre a point at that angle sits on a circle of radius 1.**
 
@@ -43,7 +43,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for the unit circle]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, the unit circle, PDF p. 10](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=10)
+Textbook: [Whitney, Trigonometry handbook, the unit circle, PDF p. 10](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=10)
 
 ### The angles and their table
 
@@ -65,7 +65,7 @@ Textbook: [Whitney, Trigonometry handbook, the unit circle, PDF p. 10](../refere
 
 ### The base word: cosine, on a right triangle
 
-The school definition, from the [ratios of a right triangle](../references/textbooks/calculus/calculus-textbook.pdf#page=1207):
+The school definition, from the [ratios of a right triangle](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=1207):
 
 $$
 \cos\theta = \frac{\text{adjacent}}{\text{hypotenuse}}
@@ -129,11 +129,11 @@ Navigation: ⬅️ [[#The cosine on the unit circle]] | 📋 [[#Table of content
 
 Navigation: ⬅️ [[#When to reach for the unit circle]] | 📋 [[#Table of contents|TOC]] | [[#Polar coordinates]] ➡️
 
-Textbook: [Whitney, Geometry handbook, parts of circles, PDF p. 92](../references/textbooks/geometry/geometry-handbook.pdf#page=92)
+Textbook: [Whitney, Geometry handbook, parts of circles, PDF p. 92](http://127.0.0.1:8765/geometry/geometry-handbook.pdf#page=92)
 
 ### The base word: circle
 
-**What the word means.** A [circle](../references/textbooks/geometry/geometry-handbook.pdf#page=92) is every point at the same distance from one centre, and that distance is its radius $r$. With the centre at the origin, Pythagoras turns "distance $r$" into an equation (*derived*):
+**What the word means.** A [circle](http://127.0.0.1:8765/geometry/geometry-handbook.pdf#page=92) is every point at the same distance from one centre, and that distance is its radius $r$. With the centre at the origin, Pythagoras turns "distance $r$" into an equation (*derived*):
 
 $$
 x^2 + y^2 = r^2
@@ -161,7 +161,7 @@ $$
 
 ### The circle: every point at distance 1
 
-**All the words together.** Stand every hypotenuse of length 1 at its angle from the origin and the far ends trace the [unit circle](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=10), the circle of radius 1. Each point's x-coordinate is its cosine, and the scene Dissolving the Dog draws [one point on this circle's quarter arc](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-plane) for you to move.
+**All the words together.** Stand every hypotenuse of length 1 at its angle from the origin and the far ends trace the [unit circle](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=10), the circle of radius 1. Each point's x-coordinate is its cosine, and the scene Dissolving the Dog draws [one point on this circle's quarter arc](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-plane) for you to move.
 
 $$
 x^2 + y^2 = 1
@@ -276,7 +276,7 @@ $$
 
 ### The angle: one line from the origin
 
-An angle in [standard position](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=8) starts on the positive x-axis, its initial side, and turns anticlockwise to its terminal side. On the unit circle the terminal side is a line of length 1 from the origin.
+An angle in [standard position](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=8) starts on the positive x-axis, its initial side, and turns anticlockwise to its terminal side. On the unit circle the terminal side is a line of length 1 from the origin.
 
 $$
 \theta = 46.25^\circ \quad\Longrightarrow\quad (\cos\theta,\ \sin\theta) = (0.6915,\ 0.7224)
@@ -334,7 +334,7 @@ Navigation: ⬅️ [[#Polar coordinates]] | 📋 [[#Table of contents|TOC]] | [[
 
 Navigation: ⬅️ [[#Try the unit circle yourself]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to get a cosine]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, cos θ = x / r, PDF p. 9](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=9)
+Textbook: [Whitney, Trigonometry handbook, cos θ = x / r, PDF p. 9](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=9)
 
 **The derivation, one step per line.** Put the angle at the origin with its initial side on the positive x-axis, and let the hypotenuse run to the point $(x, y)$. A triangle scaled by $k$ has sides $ka$ and $kh$.
 
@@ -380,7 +380,7 @@ Navigation: ⬅️ [[#How the unit circle works]] | 📋 [[#Table of contents|TO
 
 **`math.cos` in Python.** After converting the angle, `math.cos(math.radians(46.25))` gives `0.6915`. Feeding it 46.25 itself goes wrong, as [[Radians#The consequence: degrees fed in as radians]] shows. It wins whenever the angle is not one of the key angles.
 
-**The key angles by heart.** $\cos 30^\circ = \sqrt3/2$, $\cos 45^\circ = \sqrt2/2$ and $\cos 60^\circ = 1/2$ are read off the [unit circle diagram](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=10). They win on paper, where an exact root beats a rounded decimal.
+**The key angles by heart.** $\cos 30^\circ = \sqrt3/2$, $\cos 45^\circ = \sqrt2/2$ and $\cos 60^\circ = 1/2$ are read off the [unit circle diagram](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=10). They win on paper, where an exact root beats a rounded decimal.
 
 **Drag it.** The scene Dissolving the Dog moves the point round the quarter circle in its frames [the plane](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-plane) and [polar coordinates](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-polar). It wins when you want to see every angle on the quarter turn rather than one.
 

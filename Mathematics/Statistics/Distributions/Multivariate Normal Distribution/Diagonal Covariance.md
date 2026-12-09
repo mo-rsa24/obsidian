@@ -197,7 +197,7 @@ Navigation: ⬅️ [[#Try it yourself]] | 📋 [[#Table of contents|TOC]] | [[#H
 
 Navigation: ⬅️ [[#Reading the output]] | 📋 [[#Table of contents|TOC]] | [[#Other ways]] ➡️
 
-Textbook: [Introduction to probability for data science, section 5.6, p. 307](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=307)
+Textbook: [Introduction to probability for data science, section 5.6, p. 307](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=307)
 
 With $\Sigma = \operatorname{diag}(\sigma_1^2, \sigma_2^2)$ and $u = x - \mu$:
 

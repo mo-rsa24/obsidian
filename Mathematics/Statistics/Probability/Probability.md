@@ -28,11 +28,11 @@ Mathematics, Statistics. [[Conditional Probability]], [[Bayes Theorem]], [[Stati
 
 **Textbooks**
 
-- Pattern recognition and machine learning, section 1.2: [pages 31 to 34](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=31). Works with numbers: a red box picked 40% of the time and a blue box 60%, holding apples and oranges, from which joint, marginal and conditional probabilities and the sum and product rules are read.
-- Introduction to probability for data science, sections 2.2 and 2.3: [pages 74 to 95](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=74). Probability as a measure of the size of a set, built from a sample space, an event space and a probability law (page 74), then the axioms and what follows from them, with dice worked through.
-- Introduction to statistics (Wits lecture notes), sections 3.5 to 3.7.2: [pages 64 to 70](../../references/textbooks/statistics/introduction-to-statistics.pdf#page=64). The axioms, the subjective, relative-frequency and classical approaches, the addition rule and mutually exclusive events.
-- Mathematics for machine learning, section 6.1: [pages 178 to 183](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=178). Probability as a fraction of times or a degree of belief, the probability space, and random variables over a target space.
-- Deep learning textbook, section 3.1: [pages 70 to 72](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=70). Why machine learning needs probability to handle uncertainty, and frequentist against Bayesian probability.
+- Pattern recognition and machine learning, section 1.2: [pages 31 to 34](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=31). Works with numbers: a red box picked 40% of the time and a blue box 60%, holding apples and oranges, from which joint, marginal and conditional probabilities and the sum and product rules are read.
+- Introduction to probability for data science, sections 2.2 and 2.3: [pages 74 to 95](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=74). Probability as a measure of the size of a set, built from a sample space, an event space and a probability law (page 74), then the axioms and what follows from them, with dice worked through.
+- Introduction to statistics (Wits lecture notes), sections 3.5 to 3.7.2: [pages 64 to 70](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=64). The axioms, the subjective, relative-frequency and classical approaches, the addition rule and mutually exclusive events.
+- Mathematics for machine learning, section 6.1: [pages 178 to 183](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=178). Probability as a fraction of times or a degree of belief, the probability space, and random variables over a target space.
+- Deep learning textbook, section 3.1: [pages 70 to 72](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=70). Why machine learning needs probability to handle uncertainty, and frequentist against Bayesian probability.
 
 **Videos**
 

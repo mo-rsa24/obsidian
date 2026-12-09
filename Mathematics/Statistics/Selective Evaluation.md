@@ -75,7 +75,7 @@ $\mathbf 1\{\cdot\}$ is 1 when the condition holds and 0 otherwise. This is the 
 
 Navigation: ⬅️ [[#Coverage and risk]] | 📋 [[#Table of contents]] | [[#Fixed-sequence testing and the guarantee]] ➡️
 
-Textbook: [Introduction to probability for data science, 3.5.2 binomial random variable, p. 159](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=159)
+Textbook: [Introduction to probability for data science, 3.5.2 binomial random variable, p. 159](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=159)
 
 **The exact binomial upper bound** is the largest true disagreement rate $R$ that would still, with probability at least $\delta$, show as few disagreements as you saw. Among $n$ answered rows, the number of disagreements is a binomial count with $n$ trials, so the paper's equation (4) is:
 

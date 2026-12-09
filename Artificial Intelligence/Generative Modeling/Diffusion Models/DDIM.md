@@ -20,8 +20,8 @@ Artificial Intelligence, Generative Modeling, Diffusion Models. It samples a net
 
 **Textbooks**
 
-- Understanding deep learning, section 18.6: [pages 378 to 379](../../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=378). Shows on one-dimensional data that the same trained model serves a family of processes: five DDPM trajectories, five deterministic DDIM trajectories and an accelerated sampler that skips steps, each with its histogram against the true density (Figure 18.10).
-- Probabilistic machine learning: advanced topics, section 25.5.1: [page 905](../../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=905). The non-Markovian forward step q(x_{t−1} ∣ x_t, x_0) and its reverse with the predicted x̂_0, which becomes fully deterministic when σ̃_t² = 0.
+- Understanding deep learning, section 18.6: [pages 378 to 379](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=378). Shows on one-dimensional data that the same trained model serves a family of processes: five DDPM trajectories, five deterministic DDIM trajectories and an accelerated sampler that skips steps, each with its histogram against the true density (Figure 18.10).
+- Probabilistic machine learning: advanced topics, section 25.5.1: [page 905](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=905). The non-Markovian forward step q(x_{t−1} ∣ x_t, x_0) and its reverse with the predicted x̂_0, which becomes fully deterministic when σ̃_t² = 0.
 - Principles and practice of deep representation learning, section 3.2.2, Sampling a distribution via iterative denoising: [pages 137 to 138](../../../Mathematics/references/textbooks/machine-learning/deep-representation-learning.pdf#page=137). Writes the step x̂_{t_{ℓ−1}} = (σ_{t_{ℓ−1}}/σ_{t_ℓ})x̂_{t_ℓ} + (α_{t_{ℓ−1}} − (σ_{t_{ℓ−1}}/σ_{t_ℓ})α_{t_ℓ})x̄(t_ℓ, x̂_{t_ℓ}) in denoiser form (eq. 3.2.87), names it the DDIM sampler and sets it out as Algorithm 3.1.
 
 **Videos**
@@ -32,7 +32,7 @@ Artificial Intelligence, Generative Modeling, Diffusion Models. It samples a net
 
 **Papers**
 
-- Chan 2024, Tutorial on diffusion models for imaging and vision, section 2.6: [pages 39 to 43](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=39). Why DDPM is slow, the noise in the x_{t−1} marginal replaced by an estimate, the DDIM transition distribution (Theorem 2.9), and the sampling step set beside DDPM's.
+- Chan 2024, Tutorial on diffusion models for imaging and vision, section 2.6: [pages 39 to 43](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=39). Why DDPM is slow, the noise in the x_{t−1} marginal replaced by an estimate, the DDIM transition distribution (Theorem 2.9), and the sampling step set beside DDPM's.
 
 **Our plans and chapters**
 

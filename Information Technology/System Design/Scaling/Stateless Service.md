@@ -21,8 +21,8 @@ Information Technology, System Design. A stateless service is what lets a [[Load
 
 **Textbooks**
 
-- System design interview, chapter 1, Stateless web tier: [pages 20 to 22](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=20). Works user A's case: on a stateful server A's session lives on server 1, so a request routed to server 2 fails to authenticate; moving sessions to a shared store lets any server answer and the web tier autoscale.
-- System design interview, chapter 12, Design a chat system, High-level design: [pages 184 to 185](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=184). One system split into stateless request and response services behind a load balancer and one stateful chat service whose clients hold a persistent connection to a single server.
+- System design interview, chapter 1, Stateless web tier: [pages 20 to 22](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=20). Works user A's case: on a stateful server A's session lives on server 1, so a request routed to server 2 fails to authenticate; moving sessions to a shared store lets any server answer and the web tier autoscale.
+- System design interview, chapter 12, Design a chat system, High-level design: [pages 184 to 185](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=184). One system split into stateless request and response services behind a load balancer and one stateful chat service whose clients hold a persistent connection to a single server.
 - System design big archive, JWT 101: Key to stateless authentication: [page 51](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=51). A token that carries its own claims, so the server checks a signature instead of looking up a session.
 
 **Videos**

@@ -20,8 +20,8 @@ Information Technology, System Design. A [[Rate Limiter]] and a token check are 
 
 **Textbooks**
 
-- System design interview, chapter 4, Design a rate limiter: [pages 53 to 54](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=53). Works a rate limiter middleware with numbers: an API allows 2 requests a second, a client sends 3, the first two reach the API servers and the middleware answers the third with HTTP 429, then the API gateway is named as a middleware of this kind.
-- Systems analysis and design, chapter 8, Architecture design, client-server architectures: [page 310](../../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=310). The older, wider sense of the word: system software installed on both client and server that translates between different vendors' software.
+- System design interview, chapter 4, Design a rate limiter: [pages 53 to 54](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=53). Works a rate limiter middleware with numbers: an API allows 2 requests a second, a client sends 3, the first two reach the API servers and the middleware answers the third with HTTP 429, then the API gateway is named as a middleware of this kind.
+- Systems analysis and design, chapter 8, Architecture design, client-server architectures: [page 310](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=310). The older, wider sense of the word: system software installed on both client and server that translates between different vendors' software.
 
 **Videos**
 

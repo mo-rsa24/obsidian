@@ -11,7 +11,7 @@ sources:
 
 Up: [[Algebra]] · ⬅️ [[Arithmetic And Geometric Mean]]
 
-Mathematics, Algebra. Needs: multiplying out brackets, the [distributive property](../references/textbooks/algebra/algebra-handbook.pdf#page=16), and the [[The Exponent Rules#Zero exponent|zero exponent]], $a^0 = 1$.
+Mathematics, Algebra. Needs: multiplying out brackets, the [distributive property](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=16), and the [[The Exponent Rules#Zero exponent|zero exponent]], $a^0 = 1$.
 
 > [!warning] Unfinished
 > - The three drawn pictures (the form, the mechanism and the deep-dive sheet) are waiting: prompts 1 to 3 in the vault's `.prompts/The Binomial Theorem.md`.
@@ -41,7 +41,7 @@ Any terminal with Python 3.8 or later (the script uses `math.comb`, added in 3.8
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for it]] ➡️
 
-Textbook: [Algebra handbook, Binomial Expansion, PDF p. 175](../references/textbooks/algebra/algebra-handbook.pdf#page=175) · [Pascal's Triangle, PDF p. 174](../references/textbooks/algebra/algebra-handbook.pdf#page=174) · [Introduction to probability for data science, Theorem 1.2, PDF p. 22](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=22). Chan prints page numbers 16 lower (PDF page 22 prints 6).
+Textbook: [Algebra handbook, Binomial Expansion, PDF p. 175](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=175) · [Pascal's Triangle, PDF p. 174](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=174) · [Introduction to probability for data science, Theorem 1.2, PDF p. 22](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=22). Chan prints page numbers 16 lower (PDF page 22 prints 6).
 
 Write $(a + b)^2$ as two brackets side by side, $(a + b)(a + b)$. Multiplying them out takes one number from the first bracket and one from the second, every way it can: $a \cdot a$, $a \cdot b$, $b \cdot a$, $b \cdot b$. Two of the four picks give the same thing, $ab$, so they merge into $2ab$, and $(a + b)^2 = a^2 + 2ab + b^2$. The 2 in front is a count of picks. With $n$ brackets there are $2^n$ picks, and the counts in front are the binomial coefficients.
 
@@ -51,9 +51,9 @@ $$(a + b)^n = \sum_{k=0}^{n} \binom{n}{k}\, a^{n-k}\, b^k .$$
 
 *Cited:* Chan, Theorem 1.2, and the handbook's general formula on PDF p. 175. *Derived* in [[#How the binomial theorem works]].
 
-**Binomial coefficient**, also "$n$ choose $k$", written $\binom{n}{k}$ or $C(n, k)$: the number of ways to choose $k$ things out of $n$ when the order does not matter, $\binom{n}{k} = \dfrac{n!}{k!\,(n-k)!}$, where $n! = n \times (n - 1) \times \dots \times 1$ and $0! = 1$. *Cited:* [Chan, Theorem 1.7, PDF p. 51](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=51), which proves the count.
+**Binomial coefficient**, also "$n$ choose $k$", written $\binom{n}{k}$ or $C(n, k)$: the number of ways to choose $k$ things out of $n$ when the order does not matter, $\binom{n}{k} = \dfrac{n!}{k!\,(n-k)!}$, where $n! = n \times (n - 1) \times \dots \times 1$ and $0! = 1$. *Cited:* [Chan, Theorem 1.7, PDF p. 51](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=51), which proves the count.
 
-**Pascal's triangle**: the binomial coefficients laid out in rows, row $n$ holding $\binom{n}{0}$ to $\binom{n}{n}$. Each row starts and ends with 1, and every other entry is the sum of the two entries above it. That adding step is **Pascal's rule**, also Pascal's identity, $\binom{n}{k-1} + \binom{n}{k} = \binom{n+1}{k}$. *Cited:* the handbook, PDF p. 174, and [Chan, Theorem 1.3, PDF p. 23](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=23).
+**Pascal's triangle**: the binomial coefficients laid out in rows, row $n$ holding $\binom{n}{0}$ to $\binom{n}{n}$. Each row starts and ends with 1, and every other entry is the sum of the two entries above it. That adding step is **Pascal's rule**, also Pascal's identity, $\binom{n}{k-1} + \binom{n}{k} = \binom{n+1}{k}$. *Cited:* the handbook, PDF p. 174, and [Chan, Theorem 1.3, PDF p. 23](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=23).
 
 ## When to reach for it
 
@@ -188,11 +188,11 @@ Navigation: ⬅️ [[#Try the binomial theorem yourself]] | 📋 [[#Table of con
 
 Navigation: ⬅️ [[#Reading the binomial output]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to expand a power of a sum]] ➡️
 
-Textbook: [Algebra handbook, Binomial Expansion, four steps on $(2x - 3)^4$, PDF p. 175](../references/textbooks/algebra/algebra-handbook.pdf#page=175) · [Introduction to probability for data science, Theorem 1.2, PDF p. 22](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=22).
+Textbook: [Algebra handbook, Binomial Expansion, four steps on $(2x - 3)^4$, PDF p. 175](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=175) · [Introduction to probability for data science, Theorem 1.2, PDF p. 22](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=22).
 
 **What it is and why it is there.** Raising a sum to a power means multiplying the same bracket by itself, and multiplying brackets means taking one piece from each bracket in every possible way and adding the results. Many of those picks give the same product, so the theorem counts them instead of writing each one out. It is there because a power of a sum turns up wherever independent trials multiply, as in [[#When to reach for it]].
 
-**Why the coefficients count choices.** Write the power as $n$ brackets and multiply them out by the [distributive property](../references/textbooks/algebra/algebra-handbook.pdf#page=16), [one pair of brackets at a time](../references/textbooks/algebra/algebra-handbook.pdf#page=62):
+**Why the coefficients count choices.** Write the power as $n$ brackets and multiply them out by the [distributive property](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=16), [one pair of brackets at a time](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=62):
 
 $$
 \begin{aligned}
@@ -206,7 +206,7 @@ $$
 
 Line 2 has $2^n$ picks in all, since each bracket offers two choices. Line 3 uses that multiplication can be done in any order, so only the count of $b$s matters. Line 5 groups the $2^n$ picks by that count. The picks are all counted once, so $\sum_k \binom{n}{k} = 2^n$, which is the theorem with $a = b = 1$. *Derived.*
 
-Pascal's rule follows from one more bracket. $(a + b)^{n+1} = (a + b)^n (a + b)$, and a term $a^{n+1-k} b^k$ of the result comes from two places: a term of $(a + b)^n$ with $k$ $b$s times the new $a$, and a term with $k - 1$ $b$s times the new $b$. So its count is $\binom{n}{k} + \binom{n}{k-1} = \binom{n+1}{k}$, each entry the sum of the two above it. *Derived;* Chan proves the theorem by induction on this step, [PDF p. 25](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=25).
+Pascal's rule follows from one more bracket. $(a + b)^{n+1} = (a + b)^n (a + b)$, and a term $a^{n+1-k} b^k$ of the result comes from two places: a term of $(a + b)^n$ with $k$ $b$s times the new $a$, and a term with $k - 1$ $b$s times the new $b$. So its count is $\binom{n}{k} + \binom{n}{k-1} = \binom{n+1}{k}$, each entry the sum of the two above it. *Derived;* Chan proves the theorem by induction on this step, [PDF p. 25](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=25).
 
 **A worked example: $(2 + 3)^4$ term by term.** Here $a = 2$, $b = 3$, $n = 4$. The coefficients are $\binom{4}{k} = \dfrac{24}{k!\,(4-k)!}$: $\dfrac{24}{1 \cdot 24} = 1$, $\dfrac{24}{1 \cdot 6} = 4$, $\dfrac{24}{2 \cdot 2} = 6$, $\dfrac{24}{6 \cdot 1} = 4$, $\dfrac{24}{24 \cdot 1} = 1$.
 
@@ -218,7 +218,7 @@ Pascal's rule follows from one more bracket. $(a + b)^{n+1} = (a + b)^n (a + b)$
 | 3 | 4 | 2 | 27 | $4 \times 2 \times 27 = 216$ | 544 |
 | 4 | 1 | 1 | 81 | $1 \times 1 \times 81 = 81$ | 625 |
 
-The sum is 625, and $(2 + 3)^4 = 5^4 = 5 \times 5 \times 5 \times 5 = 625$. The $3^0 = 1$ and $2^0 = 1$ in the first and last rows are the [zero exponent](../references/textbooks/algebra/algebra-handbook.pdf#page=109).
+The sum is 625, and $(2 + 3)^4 = 5^4 = 5 \times 5 \times 5 \times 5 = 625$. The $3^0 = 1$ and $2^0 = 1$ in the first and last rows are the [zero exponent](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109).
 
 **A second worked example: $(x + 1)^5$ from Pascal's triangle.** Build the rows by adding neighbours, starting from row 0:
 
@@ -267,7 +267,7 @@ k = 3:&\quad \binom{3}{3}\,0.25^3\,0.75^0 = 1 \times 0.015625 \times 1 = 0.01562
 \end{aligned}
 $$
 
-Each term is the chance of exactly $k$ successes in three independent tries that each succeed with probability 0.25: $\binom{3}{k}$ orders, each with chance $0.25^k\,0.75^{3-k}$. They add to 1 because the left side is $1^3$. *Cited:* Chan uses the theorem for this sum, $(p + (1 - p))^n = 1$, on [PDF p. 25](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=25), and motivates it with three coins on PDF p. 22. Every number above is output line 18 of the sandbox.
+Each term is the chance of exactly $k$ successes in three independent tries that each succeed with probability 0.25: $\binom{3}{k}$ orders, each with chance $0.25^k\,0.75^{3-k}$. They add to 1 because the left side is $1^3$. *Cited:* Chan uses the theorem for this sum, $(p + (1 - p))^n = 1$, on [PDF p. 25](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=25), and motivates it with three coins on PDF p. 22. Every number above is output line 18 of the sandbox.
 
 *🖼️ Diagram wanted: the mechanism, the 2 by 2 box of (2 + 3)^2 with its two mixed cells lit, beside Pascal's triangle rows 0 to 5 with each entry's two parents linked. Prompt 2 in the vault's `.prompts/The Binomial Theorem.md`.*
 
@@ -277,7 +277,7 @@ Each term is the chance of exactly $k$ successes in three independent tries that
 
 Navigation: ⬅️ [[#How the binomial theorem works]] | 📋 [[#Table of contents|TOC]] | [[#Why the binomial theorem matters]] ➡️
 
-- **Multiply the brackets out one at a time**, with the [FOIL or box method](../references/textbooks/algebra/algebra-handbook.pdf#page=62). Always right, and slow past $n = 3$: $(a + b)^4$ takes three rounds of multiplying and collecting.
+- **Multiply the brackets out one at a time**, with the [FOIL or box method](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=62). Always right, and slow past $n = 3$: $(a + b)^4$ takes three rounds of multiplying and collecting.
 - **Read the coefficients off Pascal's triangle** for small $n$, as in step 7 of the sandbox; it needs the rows above, and nothing else.
 - **Use the factorial formula** for one coefficient deep in a large row, such as $\binom{20}{3} = \dfrac{20 \times 19 \times 18}{6} = 1140$, with no triangle. In Python, `math.comb(20, 3)` returns 1140; Chan, PDF p. 23, gives `scipy.special.comb` for the same.
 - **Prove it by induction** instead of by counting picks: Chan's proof, PDF p. 25, assumes the case $n$, multiplies by one more $(a + b)$ and merges the two sums with Pascal's rule.

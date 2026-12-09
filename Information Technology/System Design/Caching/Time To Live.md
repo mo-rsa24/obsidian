@@ -21,8 +21,8 @@ Information Technology, System Design. A TTL is how a [[Cache]] decides an entry
 
 **Textbooks**
 
-- System design interview, chapter 1, Content delivery network: [pages 17 to 18](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=17). Works one image through a CDN step by step: the origin returns it with a TTL header, the CDN serves user B from cache until the TTL expires, and the expiry must be neither too long nor too short.
-- System design interview, chapter 1, Cache: [page 15](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=15). The expiration policy for a cache tier: too short reloads the database too often, too long serves stale data.
+- System design interview, chapter 1, Content delivery network: [pages 17 to 18](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=17). Works one image through a CDN step by step: the origin returns it with a TTL header, the CDN serves user B from cache until the TTL expires, and the expiry must be neither too long nor too short.
+- System design interview, chapter 1, Cache: [page 15](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=15). The expiration policy for a cache tier: too short reloads the database too often, too long serves stale data.
 - System design big archive, How can cache systems go wrong?: [pages 246 to 247](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=246). What goes wrong when many keys expire at the same moment or a hot key expires, and the fixes: a random offset on each expiry, and no expiry on hot keys.
 - System design big archive, Where do we cache data?: [page 302](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=302). The browser keeps an HTTP response under the expiry policy in its header and tries its own cache first on the next request.
 

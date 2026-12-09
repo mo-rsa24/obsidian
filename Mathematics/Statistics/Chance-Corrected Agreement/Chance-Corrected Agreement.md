@@ -457,7 +457,7 @@ Navigation: ⬅️ [[#Taught in, applied in]] | 📋 [[#Table of contents]] | [[
 
 **Textbooks**
 
-- Natural language processing with Python, section 11.2, Quality control: [pages 435 to 436](../../references/textbooks/natural-language-processing/natural-language-processing-with-python.pdf#page=435). Works the correction with numbers: with four equally likely codes two random annotators agree 25% of the time, so 25% maps to kappa 0 and 50% agreement to 0.333, a third of the way from 25% to 100%.
+- Natural language processing with Python, section 11.2, Quality control: [pages 435 to 436](http://127.0.0.1:8765/natural-language-processing/natural-language-processing-with-python.pdf#page=435). Works the correction with numbers: with four equally likely codes two random annotators agree 25% of the time, so 25% maps to kappa 0 and 50% agreement to 0.333, a third of the way from 25% to 100%.
 
 No other shelf book teaches kappa: the back-of-book indexes list it only in this book, and `find-examples.py` found no other chance-corrected agreement worked on the shelf.
 
@@ -467,8 +467,8 @@ No other shelf book teaches kappa: the back-of-book indexes list it only in this
 
 **Papers**
 
-- Thakur and others 2024, Judging the judges, appendix B: [pages 13 to 14](/home/molef/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/sources/judging-the-judges/paper/2406.12624.pdf#page=13). Explains why Cohen's kappa misleads when one judge passes nearly everything and uses Scott's pi instead, whose chance baseline pools the two raters' distributions.
-- Rao and Callison-Burch 2026, agreement metrics for LLM judges, section 4.2, Marginal normalization: kappa versus phi: [page 5](/home/molef/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/sources/agreement-metrics-for-llm-judges/paper/2606.00093.pdf#page=5). Places kappa outside the family of correlations on binary verdicts (Pearson, phi, MCC) because it discounts the agreement the marginal rates alone predict.
+- Thakur and others 2024, Judging the judges, appendix B: [pages 13 to 14](http://127.0.0.1:8766/ai-engineering/prototype-product-data-validation-end-to-end/sources/judging-the-judges/paper/2406.12624.pdf#page=13). Explains why Cohen's kappa misleads when one judge passes nearly everything and uses Scott's pi instead, whose chance baseline pools the two raters' distributions.
+- Rao and Callison-Burch 2026, agreement metrics for LLM judges, section 4.2, Marginal normalization: kappa versus phi: [page 5](http://127.0.0.1:8766/ai-engineering/prototype-product-data-validation-end-to-end/sources/agreement-metrics-for-llm-judges/paper/2606.00093.pdf#page=5). Places kappa outside the family of correlations on binary verdicts (Pearson, phi, MCC) because it discounts the agreement the marginal rates alone predict.
 
 **Our plans and chapters**
 

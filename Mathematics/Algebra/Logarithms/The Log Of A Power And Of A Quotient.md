@@ -14,7 +14,7 @@ Mathematics, Algebra, Logarithms. Needs: nothing beyond the log of a product.
 > - Prompt 28, the concept picture, is stuck after three revisions and waits for a word from the learner (tangent segments at x = 5 not parallel), in the vault's `.prompts/Diffusion Models.md`.
 > - `logs.py` has not been run through the prepared environment: this machine (the cluster) has no prepared environment `~/.vault-sandbox/bin/python`. Make it with `uv venv ~/.vault-sandbox` then `uv pip install --python ~/.vault-sandbox/bin/python pandas numpy scipy matplotlib statsmodels openpyxl`, and run it.
 
-Textbook: [Algebra handbook, ch. 15, p. 110](../../references/textbooks/algebra/algebra-handbook.pdf#page=110)
+Textbook: [Algebra handbook, ch. 15, p. 110](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110)
 
 **The log of a power is the power times the log, $\log(a^b) = b \log a$, and the log of a quotient is the difference of the logs, $\log(a / b) = \log a - \log b$, so $\log \pi_\beta(x) = \log\big(p(x)^\beta / Z_\beta\big)$ becomes $\beta \log p(x) - \log Z_\beta$: the old log density scaled by $\beta$, minus one constant.** *Cited* for both rules: algebra handbook, page 110, "The log of something to a power is the power times the log" and "The log of a quotient is the difference of the logs". [[The Tempered Density And Its Score]] uses them in one line; this subsection says why they hold and checks them on numbers.
 
@@ -49,7 +49,7 @@ $$
 
 Squaring the height doubles its log. *Derived.*
 
-**With the normaliser.** By the [exponent rules](../../references/textbooks/algebra/algebra-handbook.pdf#page=109), $h(x)^\beta = e^{-\beta (x - 3)^2 / 8}$, a slid and stretched bell. The [[Gaussian Integral#The area under the bell|Gaussian integral]] $\int e^{-a(x + b)^2}\,dx = \sqrt{\pi / a}$, with $a = \beta / 8$, gives its area:
+**With the normaliser.** By the [exponent rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109), $h(x)^\beta = e^{-\beta (x - 3)^2 / 8}$, a slid and stretched bell. The [[Gaussian Integral#The area under the bell|Gaussian integral]] $\int e^{-a(x + b)^2}\,dx = \sqrt{\pi / a}$, with $a = \beta / 8$, gives its area:
 
 $$
 \begin{aligned}
@@ -73,7 +73,7 @@ The log of 0.005167 taken directly is the same $-5.265512$, to six decimals from
 
 *Derived*, every row.
 
-**The two-dimensional score.** The [score](../../references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=114) of $\pi_\beta$ is the slope of $\beta \log h - \log Z_\beta$ in each coordinate. With $\log h = -(x_1^2 + x_2^2)/2$:
+**The two-dimensional score.** The [score](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=114) of $\pi_\beta$ is the slope of $\beta \log h - \log Z_\beta$ in each coordinate. With $\log h = -(x_1^2 + x_2^2)/2$:
 
 $$
 \begin{aligned}

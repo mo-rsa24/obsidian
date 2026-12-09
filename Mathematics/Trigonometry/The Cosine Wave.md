@@ -49,9 +49,9 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for the cosine wave]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, graphs of the parent functions, PDF p. 16](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=16)
+Textbook: [Whitney, Trigonometry handbook, graphs of the parent functions, PDF p. 16](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=16)
 
-**The cosine wave**, also the graph of cosine or the cosine graph: $\cos\theta$ plotted against the angle θ in radians, rising and falling between 1 and −1. *Cited* from the [graph of cosine, PDF p. 16](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=16).
+**The cosine wave**, also the graph of cosine or the cosine graph: $\cos\theta$ plotted against the angle θ in radians, rising and falling between 1 and −1. *Cited* from the [graph of cosine, PDF p. 16](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=16).
 
 **The square of the cosine**, also cos squared or $\cos^2\theta$: the share of 1 the horizontal leg holds once squared. *Derived* in [[#The two shares]] and [[#How the cosine wave works]].
 
@@ -75,7 +75,7 @@ Textbook: [Whitney, Trigonometry handbook, graphs of the parent functions, PDF p
 
 ### The two shares
 
-[Pythagoras](../references/textbooks/geometry/geometry-handbook.pdf#page=80) on [[Polar Coordinates#The point: from length and angle to x and y|the triangle with hypotenuse 1]] gives the [Pythagorean identity](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=9):
+[Pythagoras](http://127.0.0.1:8765/geometry/geometry-handbook.pdf#page=80) on [[Polar Coordinates#The point: from length and angle to x and y|the triangle with hypotenuse 1]] gives the [Pythagorean identity](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=9):
 
 $$
 \cos^2\theta + \sin^2\theta = 1
@@ -140,13 +140,13 @@ Navigation: ⬅️ [[#The square of the cosine]] | 📋 [[#Table of contents|TOC
 
 Navigation: ⬅️ [[#When to reach for the cosine wave]] | 📋 [[#Table of contents|TOC]] | [[#Try the cosine wave yourself]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, graphs of the parent functions and their period, PDF p. 17](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=17)
+Textbook: [Whitney, Trigonometry handbook, graphs of the parent functions and their period, PDF p. 17](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=17)
 
 "Cosine wave" is two words, taken apart below: the wave first, then the cosine, then both together, where the square is flat, and what follows from dropping the square.
 
 ### The base word: wave
 
-**What the word means.** A wave rises, falls and comes back to where it started. The [graph of cosine](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=16) does this between 1 and −1, and repeats every $2\pi$, its [period](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=17).
+**What the word means.** A wave rises, falls and comes back to where it started. The [graph of cosine](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=16) does this between 1 and −1, and repeats every $2\pi$, its [period](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=17).
 
 $$
 \cos(\theta + 2\pi) = \cos\theta
@@ -204,7 +204,7 @@ $$
 
 ### The quarter turn: where the square is flat
 
-The slope of $\cos^2\theta$ comes from the [derivative of the cosine](../references/textbooks/calculus/calculus-textbook.pdf#page=193) and the [chain rule](../references/textbooks/calculus/calculus-textbook.pdf#page=198), with θ in radians. The scene draws [the chain rule slope $-2\cos\theta\sin\theta$](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-why-offset) as tangents at the schedule's posts.
+The slope of $\cos^2\theta$ comes from the [derivative of the cosine](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=193) and the [chain rule](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=198), with θ in radians. The scene draws [the chain rule slope $-2\cos\theta\sin\theta$](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-why-offset) as tangents at the schedule's posts.
 
 $$
 \frac{d}{d\theta}\cos^2\theta = -2\cos\theta\sin\theta = -\sin 2\theta
@@ -228,7 +228,7 @@ $$
 
 **Why the minus sign is there.** The cosine falls over the quarter turn, so its slope $-\sin\theta$ is negative. Without the minus the slope at 45° reads +1, a rise, while the table falls from 0.75 at 30° to 0.25 at 60°.
 
-**Why the double angle is there.** The [double-angle rule](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=37) $\sin 2\theta = 2\sin\theta\cos\theta$ turns the slope into one sine at twice the angle, steepest where $2\theta = 90°$, so at θ = 45°, and never steeper than −1. At 46.25° it gives $-\sin 92.5° = -0.9990$, matching $-2\cos\theta\sin\theta$. Leave the angle undoubled and $-\sin 46.25° = -0.7224$, the slope of $\cos$ alone, not of its square.
+**Why the double angle is there.** The [double-angle rule](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=37) $\sin 2\theta = 2\sin\theta\cos\theta$ turns the slope into one sine at twice the angle, steepest where $2\theta = 90°$, so at θ = 45°, and never steeper than −1. At 46.25° it gives $-\sin 92.5° = -0.9990$, matching $-2\cos\theta\sin\theta$. Leave the angle undoubled and $-\sin 46.25° = -0.7224$, the slope of $\cos$ alone, not of its square.
 
 ```python
 import math

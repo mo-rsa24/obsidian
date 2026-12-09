@@ -8,7 +8,7 @@ Up: [[Statistics]]
 
 Mathematics, Statistics. Needs: [[Distributions]].
 
-**Markov chain Monte Carlo draws samples from a density by running [a chain](/home/molef/goal-setting/learning/deep-learning/diffusion-models/00-from-scratch-to-sdxl/textbook/l3-stochastic-processes/l3-stochastic-processes.pdf#page=4) whose moves [leave that density unchanged](/home/molef/goal-setting/learning/deep-learning/diffusion-models/00-from-scratch-to-sdxl/textbook/l3-stochastic-processes/l3-stochastic-processes.pdf#page=12), so after enough steps the chain's position is a sample.** These notes were met while composing diffusion models, in [[Composition]], and hold for any density.
+**Markov chain Monte Carlo draws samples from a density by running [a chain](http://127.0.0.1:8766/deep-learning/diffusion-models/00-from-scratch-to-sdxl/textbook/l3-stochastic-processes/l3-stochastic-processes.pdf#page=4) whose moves [leave that density unchanged](http://127.0.0.1:8766/deep-learning/diffusion-models/00-from-scratch-to-sdxl/textbook/l3-stochastic-processes/l3-stochastic-processes.pdf#page=12), so after enough steps the chain's position is a sample.** These notes were met while composing diffusion models, in [[Composition]], and hold for any density.
 
 ## Notes in this folder
 
@@ -27,9 +27,9 @@ Read them in this order.
 
 **Textbooks**
 
-- Pattern recognition and machine learning, section 11.2: [pages 553 to 557](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=553). The Metropolis algorithm with a symmetric proposal, drawn as accepted and rejected steps on a 2D Gaussian, then Markov chains, detailed balance and the Metropolis-Hastings algorithm.
-- Probabilistic machine learning: advanced topics, sections 12.1 to 12.2: [pages 526 to 531](../../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=526). The Metropolis-Hastings algorithm (Algorithm 12.1), why it works, and the choice of proposal from the independence sampler to random walk Metropolis.
-- Deep learning textbook, section 17.3: [pages 611 to 614](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=611). MCMC for energy-based models: running many chains in parallel, the distribution q(t) over their states converging to the target, and burning in.
+- Pattern recognition and machine learning, section 11.2: [pages 553 to 557](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=553). The Metropolis algorithm with a symmetric proposal, drawn as accepted and rejected steps on a 2D Gaussian, then Markov chains, detailed balance and the Metropolis-Hastings algorithm.
+- Probabilistic machine learning: advanced topics, sections 12.1 to 12.2: [pages 526 to 531](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=526). The Metropolis-Hastings algorithm (Algorithm 12.1), why it works, and the choice of proposal from the independence sampler to random walk Metropolis.
+- Deep learning textbook, section 17.3: [pages 611 to 614](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=611). MCMC for energy-based models: running many chains in parallel, the distribution q(t) over their states converging to the target, and burning in.
 
 **Videos**
 
@@ -41,7 +41,7 @@ Read them in this order.
 
 **Papers**
 
-- Du and others 2023, Reduce, reuse, recycle: compositional generation with energy-based diffusion models and MCMC, section 2.2: [page 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/compositional-generation-with-energy-based-diffusion-models-and-mcmc.pdf#page=3). Energy-based models and MCMC sampling, naming the unadjusted Langevin, MALA and Hamiltonian samplers the paper composes diffusion models with.
+- Du and others 2023, Reduce, reuse, recycle: compositional generation with energy-based diffusion models and MCMC, section 2.2: [page 3](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/compositional-generation-with-energy-based-diffusion-models-and-mcmc.pdf#page=3). Energy-based models and MCMC sampling, naming the unadjusted Langevin, MALA and Hamiltonian samplers the paper composes diffusion models with.
 
 **Our plans and chapters**
 

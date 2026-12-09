@@ -55,7 +55,7 @@ b = \frac{S_{xy}}{S_{xx}},\quad a = \bar y - b\,\bar x,
 S_{xy} = \sum_i (x_i - \bar x)(y_i - \bar y),\quad S_{xx} = \sum_i (x_i - \bar x)^2 .
 $$
 
-In matrix form, with $M$ the $n \times 2$ matrix whose rows are $(1, x_i)$ and $\theta = (a, b)$, the two equations are $M^\top M\,\theta = M^\top y$ ([Anton, Theorem 6.5.1](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=403); [Chan, equation 7.7](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=415)). Here $M^\top$ is the [transpose](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=49) of $M$, its rows turned into columns, and $M^\top M$ is a [matrix product](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=43).
+In matrix form, with $M$ the $n \times 2$ matrix whose rows are $(1, x_i)$ and $\theta = (a, b)$, the two equations are $M^\top M\,\theta = M^\top y$ ([Anton, Theorem 6.5.1](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=403); [Chan, equation 7.7](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=415)). Here $M^\top$ is the [transpose](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=49) of $M$, its rows turned into columns, and $M^\top M$ is a [matrix product](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=43).
 
 *🖼️ Diagram wanted: the form, four points under the line y = 1.5 + x with each vertical miss drawn as a dashed segment and its square drawn on it, the four squares of area 0.25 adding to 1.0, and each piece of the sum's formula pointing at its part. Prompt 1 in the vault's `.prompts/Least Squares Line.md`.*
 
@@ -171,7 +171,7 @@ through (0, 0): b 0.5004, mean squared error 0.5001
 
 ![The run of toy_draws.py with markers 1 to 3 on the two means, the fit with an intercept and the fit through the origin|850](assets/least-squares-toy-draws-output.png)
 
-**6. New points: six salaries against an education score.** The data of [Introduction to Statistics, Example 6.4](../references/textbooks/statistics/introduction-to-statistics.pdf#page=131), fitted by the steps in [[#How the line is found]]. Save as `salary.py`:
+**6. New points: six salaries against an education score.** The data of [Introduction to Statistics, Example 6.4](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=131), fitted by the steps in [[#How the line is found]]. Save as `salary.py`:
 
 ```python
 ed = [2.8, 3.4, 3.2, 3.8, 3.2, 3.4]               # education score, the x column
@@ -249,7 +249,7 @@ From step 6, `salary.py`:
 
 Navigation: ⬅️ [[#Reading the fit output]] | 📋 [[#Table of contents|TOC]] | [[#Where the fit goes wrong]] ➡️
 
-Textbook: [Introduction to Statistics, section 6.7, equations 6.14 to 6.17, PDF pp. 128 to 130](../references/textbooks/statistics/introduction-to-statistics.pdf#page=128) · [Chan, section 7.1.2, Theorem 7.1 and equation 7.7, PDF pp. 413 to 415](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=413) · [Anton, section 6.5, Theorem 6.5.1 and Example 1, PDF pp. 403 and 404](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=403). The page numbers are the PDF files' own; the books print numbers 1 lower (Introduction to Statistics), 16 lower (Chan) and 14 lower (Anton).
+Textbook: [Introduction to Statistics, section 6.7, equations 6.14 to 6.17, PDF pp. 128 to 130](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=128) · [Chan, section 7.1.2, Theorem 7.1 and equation 7.7, PDF pp. 413 to 415](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=413) · [Anton, section 6.5, Theorem 6.5.1 and Example 1, PDF pp. 403 and 404](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=403). The page numbers are the PDF files' own; the books print numbers 1 lower (Introduction to Statistics), 16 lower (Chan) and 14 lower (Anton).
 
 ### The normal equations
 
@@ -258,11 +258,11 @@ Textbook: [Introduction to Statistics, section 6.7, equations 6.14 to 6.17, PDF 
 The method, which you can redo on any points, each step worked on $(0, 1), (1, 3), (2, 4), (3, 4)$:
 
 1. **Write the quantity to make small.** $E(a, b) = \sum_i (y_i - a - b\,x_i)^2$, the residual sum of squares.
-2. **Differentiate in $a$ and set it to zero.** Take the [partial derivative](../references/textbooks/calculus/calculus-textbook.pdf#page=951) in $a$, holding $b$ fixed: the [chain rule](../references/textbooks/calculus/calculus-textbook.pdf#page=198) turns each $(y_i - a - b x_i)^2$ into $2(y_i - a - b x_i) \times (-1)$, and at a minimum [both partial derivatives are zero](../references/textbooks/calculus/calculus-textbook.pdf#page=1003). $\partial E/\partial a = -2\sum_i (y_i - a - b x_i) = 0$, so $\sum y_i = n\,a + b \sum x_i$. Here $12 = 4a + 6b$. Dividing by $n$ says the line passes through $(\bar x, \bar y) = (1.5, 3)$ ([Introduction to Statistics, equation 6.14](../references/textbooks/statistics/introduction-to-statistics.pdf#page=129)).
+2. **Differentiate in $a$ and set it to zero.** Take the [partial derivative](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=951) in $a$, holding $b$ fixed: the [chain rule](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=198) turns each $(y_i - a - b x_i)^2$ into $2(y_i - a - b x_i) \times (-1)$, and at a minimum [both partial derivatives are zero](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=1003). $\partial E/\partial a = -2\sum_i (y_i - a - b x_i) = 0$, so $\sum y_i = n\,a + b \sum x_i$. Here $12 = 4a + 6b$. Dividing by $n$ says the line passes through $(\bar x, \bar y) = (1.5, 3)$ ([Introduction to Statistics, equation 6.14](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=129)).
 3. **Differentiate in $b$ and set it to zero.** $\partial E/\partial b = -2\sum_i x_i (y_i - a - b x_i) = 0$, so $\sum x_i y_i = a \sum x_i + b \sum x_i^2$. Here $23 = 6a + 14b$ (equation 6.15).
-4. **Solve the pair for the slope.** Substitute $a = \bar y - b\,\bar x$ from step 2 into step 3, which gives $b = S_{xy}/S_{xx}$ ([equation 6.17](../references/textbooks/statistics/introduction-to-statistics.pdf#page=130)). Here $S_{xx} = (-1.5)^2 + (-0.5)^2 + 0.5^2 + 1.5^2 = 5$ and $S_{xy} = (-1.5)(-2) + (-0.5)(0) + (0.5)(1) + (1.5)(1) = 5$, so $b = 1$.
+4. **Solve the pair for the slope.** Substitute $a = \bar y - b\,\bar x$ from step 2 into step 3, which gives $b = S_{xy}/S_{xx}$ ([equation 6.17](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=130)). Here $S_{xx} = (-1.5)^2 + (-0.5)^2 + 0.5^2 + 1.5^2 = 5$ and $S_{xy} = (-1.5)(-2) + (-0.5)(0) + (0.5)(1) + (1.5)(1) = 5$, so $b = 1$.
 5. **Get the intercept.** $a = \bar y - b\,\bar x = 3 - 1 \times 1.5 = 1.5$.
-6. **Confirm it is a minimum.** $\partial^2 E/\partial a^2 = 2n = 8 > 0$ and $\partial^2 E/\partial b^2 = 2\sum x_i^2 = 28 > 0$, and $E$ is a bowl in $(a, b)$ ([Chan, the remark after Theorem 7.1](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=414)).
+6. **Confirm it is a minimum.** $\partial^2 E/\partial a^2 = 2n = 8 > 0$ and $\partial^2 E/\partial b^2 = 2\sum x_i^2 = 28 > 0$, and $E$ is a bowl in $(a, b)$ ([Chan, the remark after Theorem 7.1](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=414)).
 
 ![Two panels over the same four points: left, y = 1.5 + 1.0 x with residuals -0.5, +0.5, +0.5, -0.5 and residual sum of squares 1.0; right, y = 1.6429 x forced through the origin with residuals +1, +1.3571, +0.7143, -0.9286 and residual sum of squares 4.2143|900](assets/least-squares-four-points-two-lines.png)
 
@@ -282,7 +282,7 @@ $$
 M = \begin{bmatrix}1&0\\1&1\\1&2\\1&3\end{bmatrix},\qquad \theta = \begin{bmatrix}a\\b\end{bmatrix},\qquad y = \begin{bmatrix}1\\3\\4\\4\end{bmatrix}.
 $$
 
-No line passes through all four points, so no $\theta$ solves it exactly. Multiplying both sides by $M^\top$ gives the two normal equations at once ([Chan, equation 7.7](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=415)):
+No line passes through all four points, so no $\theta$ solves it exactly. Multiplying both sides by $M^\top$ gives the two normal equations at once ([Chan, equation 7.7](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=415)):
 
 $$
 \begin{aligned}
@@ -291,7 +291,7 @@ M^\top y &= \begin{bmatrix}1+3+4+4\\0+3+8+12\end{bmatrix} = \begin{bmatrix}12\\2
 \end{aligned}
 $$
 
-The first row of $M^\top M\,\theta = M^\top y$ is $4a + 6b = 12$, step 2's equation, and the second row is $6a + 14b = 23$, step 3's. The determinant of $M^\top M$ is $4 \times 14 - 6 \times 6 = 20$, which is not 0, so the [inverse of the 2 by 2 matrix](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=59) exists:
+The first row of $M^\top M\,\theta = M^\top y$ is $4a + 6b = 12$, step 2's equation, and the second row is $6a + 14b = 23$, step 3's. The determinant of $M^\top M$ is $4 \times 14 - 6 \times 6 = 20$, which is not 0, so the [inverse of the 2 by 2 matrix](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=59) exists:
 
 $$
 \begin{aligned}
@@ -300,7 +300,7 @@ $$
 \end{aligned}
 $$
 
-That is $a = 1.5$ and $b = 1$ again, Anton's Example 1 ([PDF p. 404](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=404)), and `matrix_form.py` in step 4 of [[#Try the fit yourself]] prints every line of it. Chan orders the columns the other way, $X = [x, 1]$ with the slope first, which swaps the rows of the answer and nothing else.
+That is $a = 1.5$ and $b = 1$ again, Anton's Example 1 ([PDF p. 404](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=404)), and `matrix_form.py` in step 4 of [[#Try the fit yourself]] prints every line of it. Chan orders the columns the other way, $X = [x, 1]$ with the slope first, which swaps the rows of the answer and nothing else.
 
 *🖼️ Diagram wanted: the deep-dive sheet composing the form, the mechanism and the run of `least_squares_line.py`, with six numbered field cards. Prompt 3 in the same file.*
 
@@ -312,7 +312,7 @@ Navigation: ⬅️ [[#How the line is found]] | 📋 [[#Table of contents|TOC]] 
 
 **All the $x$ values equal.** If every $x_i$ is 2, then $S_{xx} = 0$, $M^\top M = [[4, 8], [8, 16]]$ has determinant 0, and step 4 divides by zero: no single slope fits a vertical stack of points (Anton's theorem asks for points "not all lying on a vertical line"). Step 4 of [[#Try the fit yourself]] prints it: `det 0.0`, then `solve raised: Singular matrix`.
 
-**Rounding the slope before the intercept.** [Introduction to Statistics, Example 6.4](../references/textbooks/statistics/introduction-to-statistics.pdf#page=130) rounds the slope to 5,370 and then prints the intercept 4,779; the unrounded slope 5,370.37 gives 4,777.78. Keep full precision until the last step.
+**Rounding the slope before the intercept.** [Introduction to Statistics, Example 6.4](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=130) rounds the slope to 5,370 and then prints the intercept 4,779; the unrounded slope 5,370.37 gives 4,777.78. Keep full precision until the last step.
 
 **The check.** Three routes agree on these points: the hand sums (steps 1 to 5), NumPy's `lstsq`, which prints $[1.5, 1]$, and Anton's printed answer $y = 1.5 + x$. The residuals also check themselves: $\sum r_i = 0$ and $\sum x_i r_i = 0$ are the two normal equations, so any proposed line whose residuals fail either test is not the least-squares line.
 

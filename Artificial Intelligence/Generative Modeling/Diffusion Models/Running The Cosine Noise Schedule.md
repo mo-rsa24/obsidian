@@ -230,7 +230,7 @@ From step 6:
 | 4 | $\theta_1$ | `1.607 deg` | $\frac{0.018}{1.008} \times 90^\circ$ | derived |
 | 5 | $C_1$ | `0.99937` | $0.99921 / 0.99984$, the share kept after code step 0 | derived |
 | 6 | $\theta_{51}$ | `46.250 deg` | $\frac{0.518}{1.008} \times 90^\circ$, just past halfway round | derived |
-| 7 | $\cos\theta_{51}$ | `0.69151` | the horizontal reach of the angle on the unit circle | cited, [trigonometry handbook p. 10](../../../Mathematics/references/textbooks/trigonometry/trigonometry-handbook.pdf#page=10) |
+| 7 | $\cos\theta_{51}$ | `0.69151` | the horizontal reach of the angle on the unit circle | cited, [trigonometry handbook p. 10](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=10) |
 | 8 | $C_{51}$ | `0.47826` | $0.47819 / 0.99984$: a little under half the variance kept | derived |
 | 9 | $\theta_{100}$ | `90.000 deg` | $\frac{1.008}{1.008} \times 90^\circ$, exactly a quarter turn | derived |
 | 10 | $C_{100}$ | `0.00000` | $\cos 90^\circ = 0$: nothing of the clean signal is kept at the last boundary | derived |

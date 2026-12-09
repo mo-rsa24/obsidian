@@ -41,7 +41,7 @@ Colour key for every equation in this note: $\color{#1f6fb4}{\text{blue}}$ is th
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#Try a linear map yourself]] ➡️
 
-Textbook: [Mathematics for machine learning, Definition 2.15, PDF p. 54](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=54) · [Linear algebra textbook, section 8.1, Definition 1, PDF p. 461](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=461) · [its Theorem 8.1.1, T(0) = 0, PDF p. 462](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=462)
+Textbook: [Mathematics for machine learning, Definition 2.15, PDF p. 54](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=54) · [Linear algebra textbook, section 8.1, Definition 1, PDF p. 461](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=461) · [its Theorem 8.1.1, T(0) = 0, PDF p. 462](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=462)
 
 **Linear map**, also a linear mapping or linear transformation: a rule $f$ from vectors to vectors with $f(a\,u + b\,v) = a\,f(u) + b\,f(v)$ for every pair of inputs $u, v$ and every pair of numbers $a, b$. *Cited:* Definition 2.15.
 
@@ -73,7 +73,7 @@ $$
 
 ### The consequence: 0 goes to 0
 
-Put $a = 0$: $f(0) = f(0 \cdot u) = 0 \cdot f(u) = 0$. *Derived* here, and stated as part (a) of [Theorem 8.1.1](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=462). So any rule with $f(0) \neq 0$ is not linear, which is the quickest test there is: $g(x) = 3x + 2$ gives $g(0) = 2$.
+Put $a = 0$: $f(0) = f(0 \cdot u) = 0 \cdot f(u) = 0$. *Derived* here, and stated as part (a) of [Theorem 8.1.1](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=462). So any rule with $f(0) \neq 0$ is not linear, which is the quickest test there is: $g(x) = 3x + 2$ gives $g(0) = 2$.
 
 <table>
 <tr><th>rule</th><th>f(0)</th><th>mix first: f(2·1 + 3·3)</th><th>map first: 2·f(1) + 3·f(3)</th><th>linear?</th></tr>
@@ -194,7 +194,7 @@ Navigation: ⬅️ [[#Try a linear map yourself]] | 📋 [[#Table of contents|TO
 
 Navigation: ⬅️ [[#Reading the linear-map output]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to say linear]] ➡️
 
-Textbook: [Linear algebra textbook, Theorem 1.8.3, PDF p. 93](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=93)
+Textbook: [Linear algebra textbook, Theorem 1.8.3, PDF p. 93](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=93)
 
 The rule splits into two properties, each the full rule with one weight set aside:
 
@@ -206,9 +206,9 @@ f(0) &= f(0 \cdot u) = 0 \cdot f(u) = 0 && \text{put } a = 0 \text{ in the line 
 \end{aligned}
 $$
 
-The linear algebra textbook calls the first additivity and the second homogeneity ([Definition 1, PDF p. 461](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=461)).
+The linear algebra textbook calls the first additivity and the second homogeneity ([Definition 1, PDF p. 461](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=461)).
 
-**Every linear map from $\mathbb{R}^n$ to $\mathbb{R}^m$ is a matrix times the vector.** That is [Theorem 1.8.3](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=93), and the matrix's columns are where the map sends the basis vectors $(1, 0, \dots)$, $(0, 1, \dots)$ and so on. *Cited.* The worked numbers: $M$ in the sandbox sends $(1, 0)$ to $(2, 0)$ and $(0, 1)$ to $(1, 1)$, which are its two columns, so $M(9, 8) = 9\,(2, 0) + 8\,(1, 1) = (26, 8)$, field 3.
+**Every linear map from $\mathbb{R}^n$ to $\mathbb{R}^m$ is a matrix times the vector.** That is [Theorem 1.8.3](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=93), and the matrix's columns are where the map sends the basis vectors $(1, 0, \dots)$, $(0, 1, \dots)$ and so on. *Cited.* The worked numbers: $M$ in the sandbox sends $(1, 0)$ to $(2, 0)$ and $(0, 1)$ to $(1, 1)$, which are its two columns, so $M(9, 8) = 9\,(2, 0) + 8\,(1, 1) = (26, 8)$, field 3.
 
 **The method, to test a rule on new numbers.**
 
@@ -225,7 +225,7 @@ The linear algebra textbook calls the first additivity and the second homogeneit
 
 Navigation: ⬅️ [[#How a linear map works]] | 📋 [[#Table of contents|TOC]] | [[#Why linear maps matter]] ➡️
 
-- **A matrix transformation**, the linear algebra textbook's name for $x \mapsto A x$ ([section 1.8, PDF p. 91](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=91)); for maps between $\mathbb{R}^n$ and $\mathbb{R}^m$ the two names mean the same thing, by Theorem 1.8.3.
+- **A matrix transformation**, the linear algebra textbook's name for $x \mapsto A x$ ([section 1.8, PDF p. 91](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=91)); for maps between $\mathbb{R}^n$ and $\mathbb{R}^m$ the two names mean the same thing, by Theorem 1.8.3.
 - **A vector space homomorphism**, Mathematics for Machine Learning's formal name in Definition 2.15.
 - **"Linear function" in school algebra** means $y = mx + b$, which is an [[Affine Map]] unless $b = 0$. The same word, two meanings, so this note does not take it as an alias.
 
@@ -251,10 +251,10 @@ Navigation: ⬅️ [[#Linear map taught in, applied in]] | 📋 [[#Table of cont
 
 **Textbooks**
 
-- Mathematics for machine learning, section 2.7, Definition 2.15: [page 54](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=54). The definition Φ(λx + ψy) = λΦ(x) + ψΦ(y), and that linear mappings can be written as matrices.
-- Linear algebra textbook, section 1.8: [pages 91 to 93](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=91). Matrix transformations, their four properties (Theorem 1.8.1), and Theorem 1.8.3 on page 93: every linear transformation from Rⁿ to Rᵐ is a matrix transformation.
-- Linear algebra textbook, section 8.1: [pages 461 to 464](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=461). Linear transformations between general vector spaces, T(0) = 0 (Theorem 8.1.1, page 462), and Example 8 on page 464, translation is not linear.
-- Algebra handbook, linear combination of functions: [page 53](../references/textbooks/algebra/algebra-handbook.pdf#page=53). The weighted sum a₁f₁ + … + aₙfₙ that a linear map passes through, written for functions.
+- Mathematics for machine learning, section 2.7, Definition 2.15: [page 54](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=54). The definition Φ(λx + ψy) = λΦ(x) + ψΦ(y), and that linear mappings can be written as matrices.
+- Linear algebra textbook, section 1.8: [pages 91 to 93](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=91). Matrix transformations, their four properties (Theorem 1.8.1), and Theorem 1.8.3 on page 93: every linear transformation from Rⁿ to Rᵐ is a matrix transformation.
+- Linear algebra textbook, section 8.1: [pages 461 to 464](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=461). Linear transformations between general vector spaces, T(0) = 0 (Theorem 8.1.1, page 462), and Example 8 on page 464, translation is not linear.
+- Algebra handbook, linear combination of functions: [page 53](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=53). The weighted sum a₁f₁ + … + aₙfₙ that a linear map passes through, written for functions.
 
 **Videos**
 

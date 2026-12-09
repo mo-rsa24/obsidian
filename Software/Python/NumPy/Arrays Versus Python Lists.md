@@ -208,7 +208,7 @@ The arrays, from step 4:
 
 Navigation: ⬅️ [[#Reading the output]] | 📋 [[#Table of contents|TOC]] | [[#Other ways]] ➡️
 
-The numbers in step 4 follow from adding precisions<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/10-completing-the-square.md#101-the-product-of-two-gaussians-precisions-add "PoE derivation foundations, chapter 10.1, the product of two Gaussians"), [2](../../../Mathematics/references/textbooks/linear-algebra/matrix-cookbook.pdf#page=42 "matrix cookbook p. 42")</sub>, one coordinate at a time.
+The numbers in step 4 follow from adding precisions<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/10-completing-the-square.md#101-the-product-of-two-gaussians-precisions-add "PoE derivation foundations, chapter 10.1, the product of two Gaussians"), [2](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=42 "matrix cookbook p. 42")</sub>, one coordinate at a time.
 
 $$
 \begin{aligned}

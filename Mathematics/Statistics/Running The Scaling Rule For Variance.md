@@ -159,7 +159,7 @@ fig.savefig("scaling-rule-200000-scaled-draws.svg", format="svg", bbox_inches="t
 
 **How to read this.** The x-axis is the value of $c\varepsilon$ and the y-axis the density; the shaded bars are the 200,000 scaled draws in 160 bins, and the orange curve is $\mathcal{N}(0, c^2)$ with $c^2 = 0.5217$. The bars fill the orange curve, not the dotted purple $\mathcal{N}(0, 1)$. The number to look at is the measured variance, 0.520635, the same as step 6's second line.
 
-**7. Another way to get the same answer: the moment form.** The variance is also $\mathbb{E}[Y^2] - \mathbb{E}[Y]^2$ (Theorem 3.5 (i) on [PDF p. 151](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=151)). Save this as `moment_form.py`:
+**7. Another way to get the same answer: the moment form.** The variance is also $\mathbb{E}[Y^2] - \mathbb{E}[Y]^2$ (Theorem 3.5 (i) on [PDF p. 151](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=151)). Save this as `moment_form.py`:
 
 ```python
 import random

@@ -44,13 +44,13 @@ Any terminal with Python 3.8 or later, and a new empty folder. The scripts use t
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for the fingerprint]] ➡️
 
-Textbook: [probability for data science, Definition 6.1, p. 340](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=340), and [introduction to statistics, Definition 12, p. 83](../references/textbooks/statistics/introduction-to-statistics.pdf#page=83) for the uniqueness property.
+Textbook: [probability for data science, Definition 6.1, p. 340](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=340), and [introduction to statistics, Definition 12, p. 83](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=83) for the uniqueness property.
 
-**Moment generating function**, also the MGF or the distribution's fingerprint: for a random variable $Z$ and a real number $\lambda$, $M_Z(\lambda) = \mathbb{E}[e^{\lambda Z}]$, the [average](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=193) of $e^{\lambda Z}$ over the distribution of $Z$. It is a function of $\lambda$, not of $Z$: the variable is averaged out. Chan writes $s$ for the dial and the statistics text writes $t$; the walk and this note write $\lambda$. *Cited:* both definitions above.
+**Moment generating function**, also the MGF or the distribution's fingerprint: for a random variable $Z$ and a real number $\lambda$, $M_Z(\lambda) = \mathbb{E}[e^{\lambda Z}]$, the [average](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=193) of $e^{\lambda Z}$ over the distribution of $Z$. It is a function of $\lambda$, not of $Z$: the variable is averaged out. Chan writes $s$ for the dial and the statistics text writes $t$; the walk and this note write $\lambda$. *Cited:* both definitions above.
 
 For a variable with a density $f$, the average is an integral, $M_Z(\lambda) = \int e^{\lambda u} f(u)\,du$. For a variable with a list of values, it is a weighted sum, $M_Z(\lambda) = \sum_u e^{\lambda u}\,P(Z = u)$. At $\lambda = 0$ every fingerprint is 1, because $e^{0} = 1$ and the probabilities add to 1.
 
-**The name, taken apart.** A *moment* is $\mathbb{E}[Z^k]$: the first is the mean, the second is the mean square that [[Variance]] is built from. *Generating* means the function holds every moment as a coefficient. The [series for $e^x$](../references/textbooks/calculus/calculus-textbook.pdf#page=684) gives
+**The name, taken apart.** A *moment* is $\mathbb{E}[Z^k]$: the first is the mean, the second is the mean square that [[Variance]] is built from. *Generating* means the function holds every moment as a coefficient. The [series for $e^x$](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=684) gives
 
 $$e^{\lambda Z} = 1 + \lambda Z + \frac{\lambda^2 Z^2}{2!} + \frac{\lambda^3 Z^3}{3!} + \cdots$$
 
@@ -58,7 +58,7 @@ and averaging term by term gives
 
 $$M_Z(\lambda) = 1 + \lambda\,\mathbb{E}[Z] + \frac{\lambda^2}{2!}\,\mathbb{E}[Z^2] + \frac{\lambda^3}{3!}\,\mathbb{E}[Z^3] + \cdots$$
 
-so $\mathbb{E}[Z^k]$ is $k!$ times the coefficient of $\lambda^k$. *Cited:* the equivalent derivative form, $\mathbb{E}[Z^k] = M_Z^{(k)}(0)$, is [Theorem 6.1, p. 341](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=341).
+so $\mathbb{E}[Z^k]$ is $k!$ times the coefficient of $\lambda^k$. *Cited:* the equivalent derivative form, $\mathbb{E}[Z^k] = M_Z^{(k)}(0)$, is [Theorem 6.1, p. 341](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=341).
 
 ### Computing a fingerprint from a list of values
 
@@ -115,7 +115,7 @@ Markers 1 to 3 are the three terms of the table, marker 4 the total, marker 5 th
 
 ### Same fingerprint, same distribution
 
-If $M_X(\lambda)$ and $M_Y(\lambda)$ both exist and agree for every $\lambda$ in an interval $[-h, h]$ with $h > 0$, then $X$ and $Y$ have the same distribution. This is a theorem above the school floor, and this note states it without proving it. *Cited:* property 2 under Definition 12 on [p. 83 of introduction to statistics](../references/textbooks/statistics/introduction-to-statistics.pdf#page=83), which also gives the interval condition. It is what turns the fingerprint from a summary into an identity check: once a sum's fingerprint is shown to equal $e^{v\lambda^2/2}$, the sum is $\mathcal{N}(0, v)$.
+If $M_X(\lambda)$ and $M_Y(\lambda)$ both exist and agree for every $\lambda$ in an interval $[-h, h]$ with $h > 0$, then $X$ and $Y$ have the same distribution. This is a theorem above the school floor, and this note states it without proving it. *Cited:* property 2 under Definition 12 on [p. 83 of introduction to statistics](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=83), which also gives the interval condition. It is what turns the fingerprint from a summary into an identity check: once a sum's fingerprint is shown to equal $e^{v\lambda^2/2}$, the sum is $\mathcal{N}(0, v)$.
 
 **Using it as a tool.** The property turns "what distribution is this?" into a comparison of two functions, and the comparison is often one line of algebra.
 
@@ -124,7 +124,7 @@ If $M_X(\lambda)$ and $M_Y(\lambda)$ both exist and agree for every $\lambda$ in
 3. Show the two are equal for every $\lambda$ in some interval $[-h, h]$ with $h > 0$. An algebraic identity, true for every $\lambda$, does this. A list of matching numbers does not.
 4. Conclude that $X$ has the distribution of $Y$.
 
-**Worked use: the two forward-process noises.** Step 1: the sum $a e_1 + b e_2$ with $a^2 = 0.08$ and $b^2 = 0.2$ has fingerprint $e^{0.04\lambda^2} e^{0.1\lambda^2}$, by [[#The fingerprint of a sum is the product]]. Step 2: $\mathcal{N}(0, 0.28)$ has fingerprint $e^{0.28\lambda^2/2} = e^{0.14\lambda^2}$. Step 3: by the [exponent rules](../references/textbooks/algebra/algebra-handbook.pdf#page=109), $e^{0.04\lambda^2} e^{0.1\lambda^2} = e^{(0.04 + 0.1)\lambda^2} = e^{0.14\lambda^2}$ for every $\lambda$, so on every interval. Step 4: the sum is $\mathcal{N}(0, 0.28)$. The script below prints the two side by side from $\lambda = -1$ to $1$, equal on every row (1.150274, 1.035620, 1.000000, 1.035620, 1.150274); the rows illustrate step 3, and the identity is what proves it. *Derived*, with step 4 *cited*.
+**Worked use: the two forward-process noises.** Step 1: the sum $a e_1 + b e_2$ with $a^2 = 0.08$ and $b^2 = 0.2$ has fingerprint $e^{0.04\lambda^2} e^{0.1\lambda^2}$, by [[#The fingerprint of a sum is the product]]. Step 2: $\mathcal{N}(0, 0.28)$ has fingerprint $e^{0.28\lambda^2/2} = e^{0.14\lambda^2}$. Step 3: by the [exponent rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109), $e^{0.04\lambda^2} e^{0.1\lambda^2} = e^{(0.04 + 0.1)\lambda^2} = e^{0.14\lambda^2}$ for every $\lambda$, so on every interval. Step 4: the sum is $\mathcal{N}(0, 0.28)$. The script below prints the two side by side from $\lambda = -1$ to $1$, equal on every row (1.150274, 1.035620, 1.000000, 1.035620, 1.150274); the rows illustrate step 3, and the identity is what proves it. *Derived*, with step 4 *cited*.
 
 **Where it goes wrong: agreement at a few points proves nothing.** Take the fair $\pm 1$ coin, fingerprint $\cosh\lambda$, and the bell $\mathcal{N}(0, v)$ with $v = 2\log\cosh 1 = 0.867562$, fingerprint $e^{v\lambda^2/2}$. At $\lambda = 0$ both are 1, as every fingerprint is. At $\lambda = 1$ the bell gives $e^{v/2} = e^{\log\cosh 1} = \cosh 1 = 1.543081$, the coin's value exactly, because $v$ was chosen to make it so. Two agreements, and the two variables are different: the coin lands only on $\pm 1$. At $\lambda = 2$ the coin gives $\cosh 2 = 3.762196$ and the bell $e^{2v} = 5.669627$, and at $\lambda = 0.5$ they already differ, $1.127626$ against $1.114544$. One free parameter can match any single point, so a few matching points are no evidence. The theorem asks for a whole interval.
 
@@ -294,8 +294,8 @@ python3 sampled.py
 
 **How far off the sampled average can be.** **The spread of $e^{\lambda\varepsilon}$**, also the variance of a sampled fingerprint's draws: an average of $N$ draws misses its target by about one [[Bootstrap#Standard error|standard error]], the spread of a single draw divided by $\sqrt{N}$. So the sampling route is only as good as the spread of one draw of $e^{\lambda\varepsilon}$, and the fingerprint itself supplies that spread in four lines.
 
-1. By the [variance shortcut](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=151), $\mathrm{Var}(Y) = \mathbb{E}[Y^2] - \mathbb{E}[Y]^2$. Take $Y = e^{\lambda\varepsilon}$.
-2. By the [power of a power rule](../references/textbooks/algebra/algebra-handbook.pdf#page=109), $(e^{\lambda\varepsilon})^2 = e^{2\lambda\varepsilon}$, so $\mathbb{E}[Y^2] = \mathbb{E}[e^{(2\lambda)\varepsilon}] = M(2\lambda)$, the fingerprint at twice the dial.
+1. By the [variance shortcut](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=151), $\mathrm{Var}(Y) = \mathbb{E}[Y^2] - \mathbb{E}[Y]^2$. Take $Y = e^{\lambda\varepsilon}$.
+2. By the [power of a power rule](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109), $(e^{\lambda\varepsilon})^2 = e^{2\lambda\varepsilon}$, so $\mathbb{E}[Y^2] = \mathbb{E}[e^{(2\lambda)\varepsilon}] = M(2\lambda)$, the fingerprint at twice the dial.
 3. $\mathbb{E}[Y] = M(\lambda)$, so $\mathbb{E}[Y]^2 = M(\lambda)^2$.
 4. Put them together, with $M(2\lambda) = e^{(2\lambda)^2/2} = e^{2\lambda^2}$ and $M(\lambda)^2 = e^{\lambda^2}$:
 
@@ -441,13 +441,13 @@ Navigation: ⬅️ [[#Try the fingerprint yourself]] | 📋 [[#Table of contents
 
 Navigation: ⬅️ [[#Reading the fingerprint output]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to pin down a distribution]] ➡️
 
-Textbook: [completing the square, algebra handbook p. 74](../references/textbooks/algebra/algebra-handbook.pdf#page=74), and [Table 6.1 in probability for data science, p. 342](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=342), which lists the Gaussian's fingerprint $\exp(\mu s + \sigma^2 s^2/2)$.
+Textbook: [completing the square, algebra handbook p. 74](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=74), and [Table 6.1 in probability for data science, p. 342](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=342), which lists the Gaussian's fingerprint $\exp(\mu s + \sigma^2 s^2/2)$.
 
 ### The standard normal's fingerprint
 
-Take $\varepsilon \sim \mathcal{N}(0, 1)$ with [density](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=204) $\varphi(u) = \frac{1}{\sqrt{2\pi}} e^{-u^2/2}$. Five steps.
+Take $\varepsilon \sim \mathcal{N}(0, 1)$ with [density](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=204) $\varphi(u) = \frac{1}{\sqrt{2\pi}} e^{-u^2/2}$. Five steps.
 
-1. Write the average as an integral, and join the two powers of $e$ by the [exponent rules](../references/textbooks/algebra/algebra-handbook.pdf#page=109):
+1. Write the average as an integral, and join the two powers of $e$ by the [exponent rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109):
 
    $$M_\varepsilon(\lambda) = \int_{-\infty}^{\infty} e^{\lambda u}\,\frac{1}{\sqrt{2\pi}}\,e^{-u^2/2}\,du = \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi}}\,e^{\lambda u - u^2/2}\,du$$
 
@@ -461,7 +461,7 @@ Take $\varepsilon \sim \mathcal{N}(0, 1)$ with [density](../references/textbooks
 
    $$M_\varepsilon(\lambda) = e^{\lambda^2/2} \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi}}\,e^{-(u - \lambda)^2/2}\,du$$
 
-4. [Substitute](../references/textbooks/calculus/calculus-textbook.pdf#page=415) $v = u - \lambda$. Then $dv = du$, and the limits stay $-\infty$ to $\infty$, so the integral is $\int \varphi(v)\,dv$, the area under a standard normal density, which is 1 ([[The Front Factor Of A Gaussian Density#The front factor from the bell's area]]). [[#Why step 4's limits stay infinite]] shows what changes when they do not.
+4. [Substitute](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=415) $v = u - \lambda$. Then $dv = du$, and the limits stay $-\infty$ to $\infty$, so the integral is $\int \varphi(v)\,dv$, the area under a standard normal density, which is 1 ([[The Front Factor Of A Gaussian Density#The front factor from the bell's area]]). [[#Why step 4's limits stay infinite]] shows what changes when they do not.
 
 5. So
 
@@ -515,7 +515,7 @@ A shift slides every point of the line by the same amount. Over the whole line t
 
 $$\int_0^\infty e^{\lambda u}\varphi(u)\,du = e^{\lambda^2/2}\int_{-\lambda}^{\infty}\varphi(v)\,dv = e^{\lambda^2/2}\,P(V > -\lambda)$$
 
-where $V$ is a standard normal draw. $P(V > -\lambda)$ is the area to the right of $-\lambda$, which Python computes from the [standard normal's CDF](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=230) as `0.5 * math.erfc(-lam / math.sqrt(2))`. At $\lambda = 1$ it is $0.841345$ and the integral is $1.648721 \times 0.841345 = 1.387143$. At $\lambda = 2$ it is $0.977250$ and the integral is $7.389056 \times 0.977250 = 7.220954$. *Derived.*
+where $V$ is a standard normal draw. $P(V > -\lambda)$ is the area to the right of $-\lambda$, which Python computes from the [standard normal's CDF](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=230) as `0.5 * math.erfc(-lam / math.sqrt(2))`. At $\lambda = 1$ it is $0.841345$ and the integral is $1.648721 \times 0.841345 = 1.387143$. At $\lambda = 2$ it is $0.977250$ and the integral is $7.389056 \times 0.977250 = 7.220954$. *Derived.*
 
 **The method, for a shift on any interval.**
 
@@ -566,7 +566,7 @@ $s\varepsilon$ is $\mathcal{N}(0, s^2)$ by [[Scaling And Shifting A Random Varia
 
 $$M_{aX+b}(\lambda) = \mathbb{E}\big[e^{\lambda(aX + b)}\big] = e^{b\lambda}\,\mathbb{E}\big[e^{(a\lambda)X}\big] = e^{b\lambda}\,M_X(a\lambda)$$
 
-*Cited:* property 4 under Definition 12, [p. 83 of introduction to statistics](../references/textbooks/statistics/introduction-to-statistics.pdf#page=83), where it reads $M_Y(t) = e^{bt}M_X(at)$.
+*Cited:* property 4 under Definition 12, [p. 83 of introduction to statistics](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=83), where it reads $M_Y(t) = e^{bt}M_X(at)$.
 
 1. Split the power: $e^{\lambda(aX + b)} = e^{b\lambda}\,e^{(a\lambda)X}$ by the exponent rules.
 2. Take the slide out: $e^{b\lambda}$ is a fixed number for a given $\lambda$, so it comes out of the average.
@@ -609,7 +609,7 @@ Markers 1 to 3 are steps 2 to 4, marker 4 the grid sum that matches them, marker
 
 ### Why it is called moment generating
 
-Expand the standard normal's fingerprint with the [series for $e^x$](../references/textbooks/calculus/calculus-textbook.pdf#page=684), putting $x = \lambda^2/2$:
+Expand the standard normal's fingerprint with the [series for $e^x$](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=684), putting $x = \lambda^2/2$:
 
 $$e^{\lambda^2/2} = 1 + \frac{\lambda^2}{2} + \frac{\lambda^4}{8} + \cdots$$
 
@@ -659,9 +659,9 @@ Markers 1 and 3 are the bare coefficients the slip would report, markers 2 and 4
 
 ### The fingerprint of a sum is the product
 
-Textbook: [Theorem 6.2, p. 343](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=343).
+Textbook: [Theorem 6.2, p. 343](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=343).
 
-For independent $X$ and $Y$, $e^{\lambda(X + Y)} = e^{\lambda X}e^{\lambda Y}$, and the [average of a product of independent variables is the product of their averages](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=280), so
+For independent $X$ and $Y$, $e^{\lambda(X + Y)} = e^{\lambda X}e^{\lambda Y}$, and the [average of a product of independent variables is the product of their averages](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=280), so
 
 $$M_{X+Y}(\lambda) = \mathbb{E}\big[e^{\lambda X}\big]\,\mathbb{E}\big[e^{\lambda Y}\big] = M_X(\lambda)\,M_Y(\lambda)$$
 
@@ -700,13 +700,13 @@ Markers 1 and 2 are the reused coin's outcomes and fingerprint, marker 3 the wro
 
 ### A yes-or-no variable and reading probabilities off a fingerprint
 
-Textbook: [Definition 3.8, the Bernoulli random variable, p. 153](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=153).
+Textbook: [Definition 3.8, the Bernoulli random variable, p. 153](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=153).
 
 **A yes-or-no variable**, also a Bernoulli variable, is 1 with probability $p$ and 0 otherwise: a pass or a fail, a pixel on or off. Its list has two values, so its fingerprint is the two-term sum of [[#Computing a fingerprint from a list of values]]:
 
 $$M(\lambda) = (1 - p)\,e^{\lambda \times 0} + p\,e^{\lambda \times 1} = 1 - p + p\,e^{\lambda}$$
 
-*Cited:* the same fingerprint is worked in Practice Exercise 6.3 on [p. 342](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=342).
+*Cited:* the same fingerprint is worked in Practice Exercise 6.3 on [p. 342](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=342).
 
 **Worked: $p = 0.2$ at $\lambda = 1$.** $M(1) = 0.8 + 0.2 \times 2.718282 = 0.8 + 0.543656 = 1.343656$.
 
@@ -765,7 +765,7 @@ A coin $c$ that is $+1$ or $-1$ with probability $\frac12$ each has fingerprint
 
 $$M_c(\lambda) = \tfrac12 e^{\lambda} + \tfrac12 e^{-\lambda} = \cosh\lambda$$
 
-by the [definition of the hyperbolic cosine](../references/textbooks/calculus/calculus-handbook.pdf#page=79). Two independent flips sum to $S = c_1 + c_2$ with fingerprint $\cosh(\lambda)^2$ by the product rule. Directly, $S$ is $-2$, $0$ or $2$ with probabilities $\frac14, \frac12, \frac14$, and $\frac14 e^{-2\lambda} + \frac12 + \frac14 e^{2\lambda} = \big(\frac{e^{\lambda} + e^{-\lambda}}{2}\big)^2$, the same function.
+by the [definition of the hyperbolic cosine](http://127.0.0.1:8765/calculus/calculus-handbook.pdf#page=79). Two independent flips sum to $S = c_1 + c_2$ with fingerprint $\cosh(\lambda)^2$ by the product rule. Directly, $S$ is $-2$, $0$ or $2$ with probabilities $\frac14, \frac12, \frac14$, and $\frac14 e^{-2\lambda} + \frac12 + \frac14 e^{2\lambda} = \big(\frac{e^{\lambda} + e^{-\lambda}}{2}\big)^2$, the same function.
 
 Its variance is $1 + 1 = 2$, because variances add for any independent variables. Its fingerprint at $\lambda = 1$ is $\cosh(1)^2 = 2.381098$, and the fingerprint of $\mathcal{N}(0, 2)$ there is $e^{1} = 2.718282$. Expanding, $\cosh(\lambda)^2 = 1 + \lambda^2 + \frac{\lambda^4}{3} + \cdots$ against $e^{\lambda^2} = 1 + \lambda^2 + \frac{\lambda^4}{2} + \cdots$: the $\lambda^2$ terms agree (second moment 2 for both), and the $\lambda^4$ terms give fourth moments $4!/3 = 8$ and $4!/2 = 12$. *Derived.*
 
@@ -854,8 +854,8 @@ Read in full (by the coverage audit of the moment generating function quiz): Cha
 
 Navigation: ⬅️ [[#How the fingerprint works]] | 📋 [[#Table of contents|TOC]] | [[#Why the fingerprint matters]] ➡️
 
-- **Convolution.** The density of $X + Y$ is $\int f_X(u) f_Y(z - u)\,du$. It gives the density itself rather than a fingerprint, at the cost of an integral per sum. *Cited:* [p. 340](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=340) introduces the MGF as the way around this integral, and Theorem 5.12 on [p. 299](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=299) does the Gaussian sum by convolution.
-- **The characteristic function**, $\mathbb{E}[e^{j\omega Z}]$, the same average with an imaginary dial. It exists for every distribution, where the MGF can fail to: a heavy-tailed distribution such as the Cauchy has no MGF on any interval around 0 (*stated*). *Cited:* Definition 6.2 and the remark that not all densities have a Laplace transform, on [p. 345](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=345).
+- **Convolution.** The density of $X + Y$ is $\int f_X(u) f_Y(z - u)\,du$. It gives the density itself rather than a fingerprint, at the cost of an integral per sum. *Cited:* [p. 340](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=340) introduces the MGF as the way around this integral, and Theorem 5.12 on [p. 299](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=299) does the Gaussian sum by convolution.
+- **The characteristic function**, $\mathbb{E}[e^{j\omega Z}]$, the same average with an imaginary dial. It exists for every distribution, where the MGF can fail to: a heavy-tailed distribution such as the Cauchy has no MGF on any interval around 0 (*stated*). *Cited:* Definition 6.2 and the remark that not all densities have a Laplace transform, on [p. 345](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=345).
 - **Comparing moments one at a time.** Steps 5 and 8 do this: the second moments agree and the fourth moments do not. It needs no integral, but a finite list of agreeing moments never proves two distributions equal.
 - **Sampling.** Step 7: average $e^{\lambda Z}$ over draws. It needs no algebra and is only good to the standard error $\sqrt{M(2\lambda) - M(\lambda)^2}/\sqrt{N}$, which grows fast with $\lambda$.
 

@@ -20,10 +20,10 @@ Information Technology, Database Systems. A join follows a [[Foreign Key]] from 
 
 **Textbooks**
 
-- Database systems textbook, section 8-1, SQL Join Operators: [page 367](../../Mathematics/references/textbooks/database-systems/database-systems-textbook.pdf#page=367). Joins PRODUCT to VENDOR through their common V_CODE, the old-style WHERE join, before the operators that replace it.
-- Database systems textbook, section 8-1e, Outer Joins: [page 373](../../Mathematics/references/textbooks/database-systems/database-systems-textbook.pdf#page=373). The left and right outer joins that keep unmatched rows, which is what a nullable foreign key needs.
-- Database systems textbook, section 8-1b, Natural Join: [page 369](../../Mathematics/references/textbooks/database-systems/database-systems-textbook.pdf#page=369). Joining on the columns two tables share by name, with duplicate columns dropped.
-- Database systems textbook, section 8-1d, JOIN ON Clause: [page 371](../../Mathematics/references/textbooks/database-systems/database-systems-textbook.pdf#page=371). Joining on an explicit condition, the form Django's select_related writes.
+- Database systems textbook, section 8-1, SQL Join Operators: [page 367](http://127.0.0.1:8765/database-systems/database-systems-textbook.pdf#page=367). Joins PRODUCT to VENDOR through their common V_CODE, the old-style WHERE join, before the operators that replace it.
+- Database systems textbook, section 8-1e, Outer Joins: [page 373](http://127.0.0.1:8765/database-systems/database-systems-textbook.pdf#page=373). The left and right outer joins that keep unmatched rows, which is what a nullable foreign key needs.
+- Database systems textbook, section 8-1b, Natural Join: [page 369](http://127.0.0.1:8765/database-systems/database-systems-textbook.pdf#page=369). Joining on the columns two tables share by name, with duplicate columns dropped.
+- Database systems textbook, section 8-1d, JOIN ON Clause: [page 371](http://127.0.0.1:8765/database-systems/database-systems-textbook.pdf#page=371). Joining on an explicit condition, the form Django's select_related writes.
 - System design big archive, The 4 Types of SQL Joins: [page 151](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=151). Inner, left, right and full joins side by side in one page.
 
 **Videos**

@@ -20,8 +20,8 @@ Artificial Intelligence, Large Language Models. Needs: [[Attention]] for what a 
 
 **Textbooks**
 
-- AI engineering, chapter 9, Attention mechanism optimization: [pages 820 to 826](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=820). Defines the KV cache as reusing earlier tokens' key and value vectors, sizes it as 2 × B × S × L × H × M with Llama 2 13B (page 823), then shrinks it with multi-query and grouped-query attention, PagedAttention and cache quantization.
-- Hands-on large language models, chapter 3, Speeding Up Generation by Caching Keys and Values: [pages 129 to 131](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=129). Shows why only the last token's stream needs computing once earlier results are cached, then times a 100-token generation with and without `use_cache`.
+- AI engineering, chapter 9, Attention mechanism optimization: [pages 820 to 826](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=820). Defines the KV cache as reusing earlier tokens' key and value vectors, sizes it as 2 × B × S × L × H × M with Llama 2 13B (page 823), then shrinks it with multi-query and grouped-query attention, PagedAttention and cache quantization.
+- Hands-on large language models, chapter 3, Speeding Up Generation by Caching Keys and Values: [pages 129 to 131](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=129). Shows why only the last token's stream needs computing once earlier results are cached, then times a 100-token generation with and without `use_cache`.
 
 **Videos**
 

@@ -21,7 +21,7 @@ Information Technology, DevOps. It trades the cost of a second environment for a
 **Textbooks**
 
 - System design big archive, How to Deploy Services: [pages 160 to 161](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=160). Blue as staging one version ahead of green as production, traffic switched once testing passes, with a simple rollback and the cost of two production-quality environments.
-- Systems analysis and design, chapter 13, Selecting the Conversion Strategy: [pages 500 to 501](../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=500). Parallel conversion, the older organisational form: old and new systems run side by side for a period with their outputs compared, the old one kept as the fallback.
+- Systems analysis and design, chapter 13, Selecting the Conversion Strategy: [pages 500 to 501](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=500). Parallel conversion, the older organisational form: old and new systems run side by side for a period with their outputs compared, the old one kept as the fallback.
 
 **Videos**
 

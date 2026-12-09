@@ -34,9 +34,9 @@ Left, one of CLIP's 12 text blocks: a layer norm box sits before the attention a
 
 **Textbooks**
 
-- Understanding deep learning, chapter 11 notes: [pages 217 to 218](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=217). Sets LayerNorm beside BatchNorm, GroupNorm and InstanceNorm: it computes the statistics for each batch member separately, and Figure 11.14 on page 218 draws which numbers each scheme averages over.
-- Probabilistic machine learning: an introduction, section 14.2.4: [page 522](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=522). Batch, layer, instance and group norm drawn side by side (Figure 14.14), with layer normalization as one set of statistics per example across its channels.
-- Understanding deep learning, section 12.4: [page 230](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=230). The transformer layer as two residual blocks, each followed by LayerNorm (equation 12.13). CLIP puts the layer norm before each block's branch instead.
+- Understanding deep learning, chapter 11 notes: [pages 217 to 218](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=217). Sets LayerNorm beside BatchNorm, GroupNorm and InstanceNorm: it computes the statistics for each batch member separately, and Figure 11.14 on page 218 draws which numbers each scheme averages over.
+- Probabilistic machine learning: an introduction, section 14.2.4: [page 522](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=522). Batch, layer, instance and group norm drawn side by side (Figure 14.14), with layer normalization as one set of statistics per example across its channels.
+- Understanding deep learning, section 12.4: [page 230](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=230). The transformer layer as two residual blocks, each followed by LayerNorm (equation 12.13). CLIP puts the layer norm before each block's branch instead.
 
 **Videos**
 
@@ -47,7 +47,7 @@ Left, one of CLIP's 12 text blocks: a layer norm box sits before the attention a
 
 **Papers**
 
-- [CLIP paper, page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=5): the [EOS] activation "is layer normalized and then linearly projected", and the vision transformer gets an extra layer normalization on the combined patch and position embeddings.
+- [CLIP paper, page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=5): the [EOS] activation "is layer normalized and then linearly projected", and the vision transformer gets an extra layer normalization on the combined patch and position embeddings.
 
 **Our plans and chapters**
 

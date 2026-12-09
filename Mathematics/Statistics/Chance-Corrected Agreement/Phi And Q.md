@@ -111,7 +111,7 @@ The four judges read the same 20 products. The reviewer passes 17 and fails 3. E
 
 Navigation: ⬅️ [[#Worked example on four judges]] | 📋 [[#Table of contents]] | [[#Where it goes wrong]] ➡️
 
-Textbook: [Introduction to probability for data science, PDF p. 278, the covariance expansion used in step 6](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=278)
+Textbook: [Introduction to probability for data science, PDF p. 278, the covariance expansion used in step 6](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=278)
 
 **From kappa's definition to $\kappa = q\phi$.** With $r = TP + FN$, $j = TP + FP$ and $N$ products:
 
@@ -297,7 +297,7 @@ Navigation: ⬅️ [[#Other ways]] | 📋 [[#Table of contents]] | [[#How this w
 
 - [Step 5 of the worked example for validating an LLM judge](/Users/molefemolefe/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/drips/combine-validating-an-llm-judge/checks/worked-example-latex.md#step-5-raos-identity-kappa--q-times-phi), the 20-product table with kappa 0.3182, phi 0.3267 and $q$ 0.9738.
 - [The script `test-jung.py` and its saved output](/Users/molefemolefe/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/drips/combine-validating-an-llm-judge/checks/test-jung.out), the last line of which is the same $A = 34$, $B = 54$.
-- [Rao and Callison-Burch, section 4.2](/Users/molefemolefe/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/sources/agreement-metrics-for-llm-judges/paper/2606.00093.pdf#page=5), Eq. (7) and (8), the paragraph crediting Sahu and Demirtas and the one on a judge that orders items like the human but at a different rate (PDF pages 5 and 6).
+- [Rao and Callison-Burch, section 4.2](http://127.0.0.1:8766/ai-engineering/prototype-product-data-validation-end-to-end/sources/agreement-metrics-for-llm-judges/paper/2606.00093.pdf#page=5), Eq. (7) and (8), the paragraph crediting Sahu and Demirtas and the one on a judge that orders items like the human but at a different rate (PDF pages 5 and 6).
 
 **Applied in.**
 

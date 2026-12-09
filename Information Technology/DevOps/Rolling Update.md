@@ -20,7 +20,7 @@ Information Technology, DevOps. It is the default way a [[Kubernetes]] deploymen
 
 **Textbooks**
 
-- Systems analysis and design, chapter 13, Selecting the Conversion Strategy: [pages 501 to 502](../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=501). Phased conversion, the same idea at the scale of an organisation: one set of locations converted, then the next, sometimes with a pause between phases so problems show before too much is affected.
+- Systems analysis and design, chapter 13, Selecting the Conversion Strategy: [pages 501 to 502](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=501). Phased conversion, the same idea at the scale of an organisation: one set of locations converted, then the next, sometimes with a pause between phases so problems show before too much is affected.
 
 **Videos**
 

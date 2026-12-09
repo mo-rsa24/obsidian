@@ -43,7 +43,7 @@ Claims marked stated: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#When to reach for the scaling rule]] ➡️
 
-Textbook: [Introduction to probability for data science, Theorem 3.5 (ii), PDF p. 151](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=151) · [its proof, PDF p. 152](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=152) · [$\mathbb{E}[cX] = c\,\mathbb{E}[X]$, Theorem 3.4, PDF p. 147](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=147).
+Textbook: [Introduction to probability for data science, Theorem 3.5 (ii), PDF p. 151](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=151) · [its proof, PDF p. 152](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=152) · [$\mathbb{E}[cX] = c\,\mathbb{E}[X]$, Theorem 3.4, PDF p. 147](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=147).
 
 **Scaling rule for variance**, also the scale property of variance or $\operatorname{Var}(cX) = c^2 \operatorname{Var}(X)$: multiplying a random draw by a fixed number $c$ multiplies its variance by $c^2$ and its standard deviation by $|c|$. *Cited:* Theorem 3.5 (ii). *Derived* in [[#How the scaling rule works]].
 
@@ -308,7 +308,7 @@ $$
 
 **Two coordinates.** With $\varepsilon = (\varepsilon_1, \varepsilon_2)$ independent and each of variance 1, scaling both by $c$ gives each coordinate variance $c^2$. The covariance of the two stays $c^2 \operatorname{Cov}(\varepsilon_1, \varepsilon_2) = c^2 \times 0 = 0$.
 
-**The same rule as a matrix.** The covariance matrix is $c^2 I$, the matrix form $\operatorname{Var}[Ax] = A \operatorname{Var}[x] A^\top$ of [the matrix cookbook's linear forms](../references/textbooks/linear-algebra/matrix-cookbook.pdf#page=35) with $A = cI$. [[Running The Scaling Rule For Variance#Two coordinates scaled together]] measures it on 200,000 pairs.
+**The same rule as a matrix.** The covariance matrix is $c^2 I$, the matrix form $\operatorname{Var}[Ax] = A \operatorname{Var}[x] A^\top$ of [the matrix cookbook's linear forms](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=35) with $A = cI$. [[Running The Scaling Rule For Variance#Two coordinates scaled together]] measures it on 200,000 pairs.
 
 $$
 \operatorname{Cov}(c\,\varepsilon) = c^2 I
@@ -331,9 +331,9 @@ $$
 
 Navigation: ⬅️ [[#How the scaling rule works]] | 📋 [[#Table of contents|TOC]] | [[#Why the scaling rule matters]] ➡️
 
-**Shifting.** $X + c$ moves the mean and leaves the variance alone (Theorem 3.5 (iii), [PDF p. 151](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=151)). That is why $\mu + \sigma\varepsilon$ has variance $\sigma^2$: the shift by $\mu$ adds nothing to the spread. [[Scaling And Shifting A Random Variable#How scaling and shifting work]] derives the scale and the shift together, $aX + b$, and works them on a fair die.
+**Shifting.** $X + c$ moves the mean and leaves the variance alone (Theorem 3.5 (iii), [PDF p. 151](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=151)). That is why $\mu + \sigma\varepsilon$ has variance $\sigma^2$: the shift by $\mu$ adds nothing to the spread. [[Scaling And Shifting A Random Variable#How scaling and shifting work]] derives the scale and the shift together, $aX + b$, and works them on a fair die.
 
-**Adding an independent draw.** $X + Y$ adds the variances, $\operatorname{Var}(X + Y) = \operatorname{Var}(X) + 2\operatorname{Cov}(X, Y) + \operatorname{Var}(Y)$, and the covariance is 0 when they are independent ([Theorem 5.4, PDF p. 278](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=278); [Theorem 5.5, PDF p. 279](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=279)). With the scaling rule this gives $\operatorname{Var}(aX + bY) = a^2\operatorname{Var}(X) + b^2\operatorname{Var}(Y)$, the line [[The Forward Process#How the jump works]] uses. The sum rule has its own note, [[Sums Of Independent Gaussians#How the rule works]].
+**Adding an independent draw.** $X + Y$ adds the variances, $\operatorname{Var}(X + Y) = \operatorname{Var}(X) + 2\operatorname{Cov}(X, Y) + \operatorname{Var}(Y)$, and the covariance is 0 when they are independent ([Theorem 5.4, PDF p. 278](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=278); [Theorem 5.5, PDF p. 279](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=279)). With the scaling rule this gives $\operatorname{Var}(aX + bY) = a^2\operatorname{Var}(X) + b^2\operatorname{Var}(Y)$, the line [[The Forward Process#How the jump works]] uses. The sum rule has its own note, [[Sums Of Independent Gaussians#How the rule works]].
 
 **A matrix instead of a number.** $Ax$ multiplies the covariance on both sides, $A \Sigma A^\top$, when the coordinates must be mixed rather than only stretched. The number $c$ is the case $A = cI$.
 

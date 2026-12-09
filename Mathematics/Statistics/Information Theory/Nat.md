@@ -21,10 +21,10 @@ Mathematics, Statistics, Information Theory. [[Entropy]] and [[KL Divergence]] a
 
 **Textbooks**
 
-- Probabilistic machine learning: advanced topics, section 5.1.3.1: [page 255](../../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=255). Names the nat as the "natural unit", gives 1 bit = 0.693 nats and 1 nat = 1.44 bits, then works a KL between two Bernoulli distributions as 0.692 nats (about 1 bit) one way and 1.38 nats (about 2 bits) the other.
-- Deep learning textbook, section 3.13: [page 89](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=89). Defines the self-information −log P(x) in nats, says one nat is the information gained by seeing an event of probability 1/e, and says bits are a rescaling of nats.
-- Pattern recognition and machine learning, section 1.6: [page 69](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=69). Switches entropy from base 2 to natural logs and says the two units differ by a factor of ln 2.
-- AI engineering, chapter 3, Perplexity: [page 247](../../references/textbooks/ai-engineering/ai-engineering.pdf#page=247). Says TensorFlow and PyTorch report entropy and cross entropy in nats, so perplexity becomes e raised to the cross entropy instead of 2 raised to it.
+- Probabilistic machine learning: advanced topics, section 5.1.3.1: [page 255](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=255). Names the nat as the "natural unit", gives 1 bit = 0.693 nats and 1 nat = 1.44 bits, then works a KL between two Bernoulli distributions as 0.692 nats (about 1 bit) one way and 1.38 nats (about 2 bits) the other.
+- Deep learning textbook, section 3.13: [page 89](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=89). Defines the self-information −log P(x) in nats, says one nat is the information gained by seeing an event of probability 1/e, and says bits are a rescaling of nats.
+- Pattern recognition and machine learning, section 1.6: [page 69](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=69). Switches entropy from base 2 to natural logs and says the two units differ by a factor of ln 2.
+- AI engineering, chapter 3, Perplexity: [page 247](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=247). Says TensorFlow and PyTorch report entropy and cross entropy in nats, so perplexity becomes e raised to the cross entropy instead of 2 raised to it.
 
 **Our plans and chapters**
 

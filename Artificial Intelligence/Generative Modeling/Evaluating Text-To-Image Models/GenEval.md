@@ -55,7 +55,7 @@ Navigation: ⬅️ [What GenEval is](#what-geneval-is) | 📋 [TOC](#table-of-co
 
 ![A render goes through an object detector, which lists boxes for cup 0.94 and wine glass 0.98 and 0.89; the rule that each named class is found at least once gives PASS|800](assets/geneval-how-a-pass-is-decided.svg)
 
-**How to read this.** The picture reads left to right: a render, the detector's boxes with class and confidence, the rule, and PASS. The figure is drawn by `make_geneval.py` in the journey's `artifacts/figures/metric-sheets/geneval/` folder. The paper's own picture of the chain, for an umbrella and a backpack, is [page 2, Figure 1](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=2).
+**How to read this.** The picture reads left to right: a render, the detector's boxes with class and confidence, the rule, and PASS. The figure is drawn by `make_geneval.py` in the journey's `artifacts/figures/metric-sheets/geneval/` folder. The paper's own picture of the chain, for an umbrella and a backpack, is [page 2, Figure 1](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=2).
 
 **The detector.** A Mask2Former trained on MS-COCO, from the MMDetection toolbox. The repository keeps detections above 0.3 confidence, and the paper uses 0.9 for counting *(cited: paper page 5; code docstring)*. A mug is named by its COCO class, cup.
 
@@ -137,7 +137,7 @@ Navigation: ⬅️ [The six tasks](#the-six-tasks) | 📋 [TOC](#table-of-conten
 
 - [Journey chapter 4, GenEval](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/textbook/04-geneval.md#how-a-pass-is-decided), deep-learning/diffusion-models, plan folder 12: the detector, the rule, the six tasks and the ruler.
 - [Journey plan 5, run GenEval and read pass or fail per object](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/plans/05-geneval-a-detector-checks-the-objects.md): the sitting that runs it.
-- The GenEval paper, [page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=5) and [page 7](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=7).
+- The GenEval paper, [page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=5) and [page 7](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=7).
 
 **Applied in.** The research project's appendix table R14 only, on GenEval's own prompts, reporting passes with no verdict. In words only.
 

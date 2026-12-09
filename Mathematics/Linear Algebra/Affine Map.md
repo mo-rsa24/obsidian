@@ -57,7 +57,7 @@ Navigation: 📋 [[#Table of contents|TOC]] | [[#What an affine map is]] ➡️
 
 Navigation: ⬅️ [[#Words this uses]] | 📋 [[#Table of contents|TOC]] | [[#Affine combination]] ➡️
 
-Textbook: [Mathematics for machine learning, Definition 2.26, PDF p. 68](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=68) (it finishes on [PDF p. 69](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=69)) · [Linear algebra textbook, Example 8, Translation Is Not Linear, PDF p. 464](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=464)
+Textbook: [Mathematics for machine learning, Definition 2.26, PDF p. 68](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=68) (it finishes on [PDF p. 69](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=69)) · [Linear algebra textbook, Example 8, Translation Is Not Linear, PDF p. 464](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=464)
 
 **Affine map**, also an affine mapping or affine transformation: $f(x) = L(x) + c$, a linear map $L$ followed by adding a fixed vector $c$. Mathematics for Machine Learning writes it $\varphi(x) = a + \Phi(x)$ and calls $a$ the translation vector. *Cited:* Definition 2.26.
 
@@ -83,7 +83,7 @@ $$
 
 ### The consequence: 0 goes to the offset
 
-$f(0) = L(0) + c = 0 + c = c$. So an affine map is linear only when $c = 0$, because a linear map must send 0 to 0 ([[Linear Map#The consequence: 0 goes to 0]]). *Derived* here, and worked in the linear algebra textbook's [Example 8](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=464) for $T(x) = x + x_0$. The 1-D picture of an offset is the algebra handbook's vertical translation $f(x) + k$ ([PDF p. 33](../references/textbooks/algebra/algebra-handbook.pdf#page=33)).
+$f(0) = L(0) + c = 0 + c = c$. So an affine map is linear only when $c = 0$, because a linear map must send 0 to 0 ([[Linear Map#The consequence: 0 goes to 0]]). *Derived* here, and worked in the linear algebra textbook's [Example 8](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=464) for $T(x) = x + x_0$. The 1-D picture of an offset is the algebra handbook's vertical translation $f(x) + k$ ([PDF p. 33](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=33)).
 
 *🖼️ Diagram wanted: the form, an input arrow going through the linear part and then shifted by the offset arrow c, with 0 landing on c. Prompt 1 in the vault's `.prompts/Affine Map.md`.*
 
@@ -167,7 +167,7 @@ fig.tight_layout(); fig.savefig("assets/affine-map-sum-one-and-sum-zero.svg")
 
 Navigation: ⬅️ [[#Affine combination]] | 📋 [[#Table of contents|TOC]] | [[#Try an affine map yourself]] ➡️
 
-Textbook: [Mathematics for machine learning, Definition 2.25, PDF p. 67](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=67) · [Linear algebra textbook, a line through x₀ as a translation, PDF p. 179](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=179)
+Textbook: [Mathematics for machine learning, Definition 2.25, PDF p. 67](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=67) · [Linear algebra textbook, a line through x₀ as a translation, PDF p. 179](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=179)
 
 **An affine subspace is a subspace slid away from the origin by one point, its support point.**
 
@@ -179,7 +179,7 @@ $$
 
 **What the equation says.** Take every vector of a subspace, which always contains 0, and add the same point $x_0$ to each. The line through the origin in direction $(1, 2)$ becomes the line through $x_0$ in the same direction.
 
-**Why the support point is there.** It is the subspace's 0, moved. The linear algebra textbook's remark on [PDF p. 179](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=179) says the same in its words: the line through $x_0$ is the translation by $x_0$ of the line through the origin. With $x_0 = (0, 2)$ and direction $(1, 3)$, the line $\{(t, 3t + 2)\}$ is the graph of $f(x) = 3x + 2$, the line $y = 3x$ lifted by its support point.
+**Why the support point is there.** It is the subspace's 0, moved. The linear algebra textbook's remark on [PDF p. 179](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=179) says the same in its words: the line through $x_0$ is the translation by $x_0$ of the line through the origin. With $x_0 = (0, 2)$ and direction $(1, 3)$, the line $\{(t, 3t + 2)\}$ is the graph of $f(x) = 3x + 2$, the line $y = 3x$ lifted by its support point.
 
 **The link to affine combinations.** The difference of two points on the lifted line, $(1, 5) - (3, 11) = (-2, -6)$, lies on the unlifted line $y = 3x$: subtracting removed the support point. A sum of points with weights adding to 1, such as $0.5\,(1, 5) + 0.5\,(3, 11) = (2, 8)$, stays on the lifted line. *Derived* here.
 
@@ -308,8 +308,8 @@ Line 3 is the only place linearity is used. Line 4 reads the whole result: the m
 
 Navigation: ⬅️ [[#How an affine map works]] | 📋 [[#Table of contents|TOC]] | [[#Why affine maps matter]] ➡️
 
-- **One bigger matrix.** Append a 1 to every input and the offset becomes one more column: $\begin{pmatrix} A & c \\ 0 & 1 \end{pmatrix}\begin{pmatrix} x \\ 1 \end{pmatrix} = \begin{pmatrix} Ax + c \\ 1 \end{pmatrix}$. This is how computer graphics moves points by a translation vector, in the linear algebra textbook's section 10.9 ([PDF p. 612](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=612)). *Derived* here by multiplying out.
-- **A composition.** Mathematics for Machine Learning writes it as a linear map followed by a translation, $\varphi = \tau \circ \Phi$, both uniquely determined ([PDF p. 69](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=69)).
+- **One bigger matrix.** Append a 1 to every input and the offset becomes one more column: $\begin{pmatrix} A & c \\ 0 & 1 \end{pmatrix}\begin{pmatrix} x \\ 1 \end{pmatrix} = \begin{pmatrix} Ax + c \\ 1 \end{pmatrix}$. This is how computer graphics moves points by a translation vector, in the linear algebra textbook's section 10.9 ([PDF p. 612](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=612)). *Derived* here by multiplying out.
+- **A composition.** Mathematics for Machine Learning writes it as a linear map followed by a translation, $\varphi = \tau \circ \Phi$, both uniquely determined ([PDF p. 69](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=69)).
 - **For a random variable**, $Y = aX + b$ is the one-number case, and [[Scaling And Shifting A Random Variable]] works out what it does to a mean and a variance.
 
 ## Why affine maps matter
@@ -338,12 +338,12 @@ Navigation: ⬅️ [[#Affine map taught in, applied in]] | 📋 [[#Table of cont
 
 **Textbooks**
 
-- Mathematics for machine learning, section 2.8, Definition 2.26: [pages 68 to 69](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=68). The affine mapping φ(x) = a + Φ(x), the translation vector a, and that every affine mapping is a linear mapping followed by a translation.
-- Mathematics for machine learning, section 2.8.1, Definition 2.25: [page 67](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=67). The affine subspace L = x₀ + U with its support point x₀ and direction space U; lines, planes and hyperplanes follow on page 68.
-- Linear algebra textbook, section 8.1, Example 8: [page 464](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=464). Translation is not linear, because a linear transformation sends 0 to 0 and T(x) = x + x₀ does not.
-- Linear algebra textbook, section 3.4: [page 179](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=179). The line through x₀ is the translation by x₀ of the line through the origin, and the same for planes.
-- Linear algebra textbook, section 10.9: [page 612](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=612). The translation vector that moves every point of a drawing by the same amount.
-- Algebra handbook, transformations: [page 33](../references/textbooks/algebra/algebra-handbook.pdf#page=33). Vertical translation f(x) + k, the one-number picture of an offset, among the graph transformations.
+- Mathematics for machine learning, section 2.8, Definition 2.26: [pages 68 to 69](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=68). The affine mapping φ(x) = a + Φ(x), the translation vector a, and that every affine mapping is a linear mapping followed by a translation.
+- Mathematics for machine learning, section 2.8.1, Definition 2.25: [page 67](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=67). The affine subspace L = x₀ + U with its support point x₀ and direction space U; lines, planes and hyperplanes follow on page 68.
+- Linear algebra textbook, section 8.1, Example 8: [page 464](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=464). Translation is not linear, because a linear transformation sends 0 to 0 and T(x) = x + x₀ does not.
+- Linear algebra textbook, section 3.4: [page 179](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=179). The line through x₀ is the translation by x₀ of the line through the origin, and the same for planes.
+- Linear algebra textbook, section 10.9: [page 612](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=612). The translation vector that moves every point of a drawing by the same amount.
+- Algebra handbook, transformations: [page 33](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=33). Vertical translation f(x) + k, the one-number picture of an offset, among the graph transformations.
 
 **Our plans and chapters**
 

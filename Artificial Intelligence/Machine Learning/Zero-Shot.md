@@ -29,8 +29,8 @@ Artificial Intelligence, Machine Learning. Needs: [[Classifier]]. Used by [[Cont
 
 **Papers**
 
-- [CLIP paper, pages 18 and 19](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=18): the zero-shot results and limits.
-- [GenEval paper, page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=5): the colour step.
+- [CLIP paper, pages 18 and 19](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=18): the zero-shot results and limits.
+- [GenEval paper, page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=5): the colour step.
 
 **Our plans and chapters**
 

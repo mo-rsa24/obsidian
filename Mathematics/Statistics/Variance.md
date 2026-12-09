@@ -10,7 +10,7 @@ standard: vault-note v2
 
 Up: [[Statistics]] · [[The Scaling Rule For Variance]] ➡️
 
-Mathematics, Statistics. Needs: the mean of a random variable, its [expectation](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=141), read as a long-run average.
+Mathematics, Statistics. Needs: the mean of a random variable, its [expectation](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=141), read as a long-run average.
 
 **Variance is the average squared miss of a draw from its mean.**
 
@@ -40,7 +40,7 @@ Claims marked stated: 1.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#The name standard deviation]] ➡️
 
-Textbook: [Introduction to probability for data science, Definition 3.7, PDF p. 150](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=150) · [the continuous case, Definition 4.6, PDF p. 200](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=200). The book prints page numbers 16 lower (PDF page 150 prints 134).
+Textbook: [Introduction to probability for data science, Definition 3.7, PDF p. 150](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=150) · [the continuous case, Definition 4.6, PDF p. 200](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=200). The book prints page numbers 16 lower (PDF page 150 prints 134).
 
 **Variance**, also $\operatorname{Var}(X)$ or $\sigma^2$, is how far a random draw $X$ lands from its mean $\mu = \mathbb{E}[X]$ on average, measured as the average of the squared miss. *Cited:* Definition 3.7.
 
@@ -150,7 +150,7 @@ fig.savefig("variance-the-coin-squared-misses.svg", format="svg", bbox_inches="t
 
 Navigation: ⬅️ [[#What variance measures]] | 📋 [[#Table of contents|TOC]] | [[#Scaling a draw scales its variance by the square]] ➡️
 
-**Standard deviation**, also $\operatorname{sd}(X)$ or $\sigma$, is the square root of the variance, and is in the same units as $X$. *Cited:* [Definition 3.7, PDF p. 150](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=150).
+**Standard deviation**, also $\operatorname{sd}(X)$ or $\sigma$, is the square root of the variance, and is in the same units as $X$. *Cited:* [Definition 3.7, PDF p. 150](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=150).
 
 ### The base word: deviation
 
@@ -254,13 +254,13 @@ Navigation: ⬅️ [[#Scaling a draw scales its variance by the square]] | 📋 
 
 **Textbooks**
 
-- Introduction to probability for data science, section 3.4.4: [pages 150 to 153](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=150). Defines variance as E[(X − µ)²] and the standard deviation as its root (Definition 3.7), proves Var[X] = E[X²] − E[X]² with the scaling and shift rules (Theorem 3.5), and works the Bernoulli variance p(1 − p); page 200 gives the continuous case.
-- Mathematics for machine learning, section 6.4.1: [pages 196 to 198](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=196). Variance as the covariance of a variable with itself (Definition 6.7), then the empirical mean and variance of a data set (Definition 6.9).
-- Deep learning textbook, section 3.8: [pages 76 to 77](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=76). A short definition of variance and standard deviation beside expectation and covariance.
-- Pattern recognition and machine learning, section 1.2.2: [page 39](../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=39). Defines var[f] and expands it to E[f²] − E[f]² (equations 1.38 to 1.40).
-- Introduction to probability for data science, section 4.2.3, Moment and variance: [page 200](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=200). Defines the kth moment and the variance of a continuous random variable, Var[X] = E[(X − μ)²] = ∫ (x − μ)² f_X(x) dx, as the discrete sums turned into integrals.
-- Introduction to statistics, section 2.6.3, Variance s²: [page 51](../references/textbooks/statistics/introduction-to-statistics.pdf#page=51). The sample variance as the most used measure of spread, zero when every value is equal, beside the range and the interquartile range.
-- Introduction to statistics, section 4.2.4, Variance of a Discrete Random Variable: [page 82](../references/textbooks/statistics/introduction-to-statistics.pdf#page=82). Defines Var[X] as the probability-weighted squared distance from E[X], gives the E[X²] − E[X]² form and the standard deviation as its root, then works both on a four-outcome example (Example 4.2).
+- Introduction to probability for data science, section 3.4.4: [pages 150 to 153](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=150). Defines variance as E[(X − µ)²] and the standard deviation as its root (Definition 3.7), proves Var[X] = E[X²] − E[X]² with the scaling and shift rules (Theorem 3.5), and works the Bernoulli variance p(1 − p); page 200 gives the continuous case.
+- Mathematics for machine learning, section 6.4.1: [pages 196 to 198](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=196). Variance as the covariance of a variable with itself (Definition 6.7), then the empirical mean and variance of a data set (Definition 6.9).
+- Deep learning textbook, section 3.8: [pages 76 to 77](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=76). A short definition of variance and standard deviation beside expectation and covariance.
+- Pattern recognition and machine learning, section 1.2.2: [page 39](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=39). Defines var[f] and expands it to E[f²] − E[f]² (equations 1.38 to 1.40).
+- Introduction to probability for data science, section 4.2.3, Moment and variance: [page 200](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=200). Defines the kth moment and the variance of a continuous random variable, Var[X] = E[(X − μ)²] = ∫ (x − μ)² f_X(x) dx, as the discrete sums turned into integrals.
+- Introduction to statistics, section 2.6.3, Variance s²: [page 51](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=51). The sample variance as the most used measure of spread, zero when every value is equal, beside the range and the interquartile range.
+- Introduction to statistics, section 4.2.4, Variance of a Discrete Random Variable: [page 82](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=82). Defines Var[X] as the probability-weighted squared distance from E[X], gives the E[X²] − E[X]² form and the standard deviation as its root, then works both on a four-outcome example (Example 4.2).
 
 **Videos**
 

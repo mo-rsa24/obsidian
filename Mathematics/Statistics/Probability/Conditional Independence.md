@@ -20,10 +20,10 @@ Mathematics, Statistics, Probability. It is [[Statistical Independence]] inside 
 
 **Textbooks**
 
-- Computer vision textbook, section 10.1: [pages 219 to 221](../../references/textbooks/computer-vision/computer-vision-textbook.pdf#page=219). Works it on a joint table of three discrete variables taking 4, 3 and 2 values, 24 probabilities in all, where x₁ and x₃ are dependent yet conditionally independent given x₂ (Figure 10.1, page 220).
-- Mathematics for machine learning, section 6.4.5: [page 201](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=201). Definition 6.11, p(x, y | z) = p(x | z) p(y | z) for every z, read as "given knowledge about z, the distribution of x and y factorizes".
-- Pattern recognition and machine learning, section 8.2: [pages 389 to 393](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=389). The definition p(a | b, c) = p(a | c), then three-node graphs where observing c makes a and b independent, and the head-to-head case where observing c makes them dependent.
-- Deep learning textbook, section 3.7: [page 76](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=76). Conditional independence given z beside plain independence, with the notation x ⊥ y | z.
+- Computer vision textbook, section 10.1: [pages 219 to 221](http://127.0.0.1:8765/computer-vision/computer-vision-textbook.pdf#page=219). Works it on a joint table of three discrete variables taking 4, 3 and 2 values, 24 probabilities in all, where x₁ and x₃ are dependent yet conditionally independent given x₂ (Figure 10.1, page 220).
+- Mathematics for machine learning, section 6.4.5: [page 201](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=201). Definition 6.11, p(x, y | z) = p(x | z) p(y | z) for every z, read as "given knowledge about z, the distribution of x and y factorizes".
+- Pattern recognition and machine learning, section 8.2: [pages 389 to 393](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=389). The definition p(a | b, c) = p(a | c), then three-node graphs where observing c makes a and b independent, and the head-to-head case where observing c makes them dependent.
+- Deep learning textbook, section 3.7: [page 76](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=76). Conditional independence given z beside plain independence, with the notation x ⊥ y | z.
 
 **Videos**
 

@@ -21,10 +21,10 @@ Mathematics, Calculus. [[Derivative]] is the one-input case, and [[Score Functio
 
 **Textbooks**
 
-- Mathematics for machine learning, section 5.2: [pages 152 to 154](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=152). Varies one input at a time to get partial derivatives, stacks them into the gradient, and computes one (Example 5.7).
-- Calculus textbook, section 13.6: [pages 984 to 991](../references/textbooks/calculus/calculus-textbook.pdf#page=984). Directional derivatives, then the gradient (Definition 13.6.4, page 987) and why it points the way of fastest increase.
-- Deep learning textbook, section 4.3: [pages 99 to 102](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=99). The gradient as the vector of partial derivatives, the directional derivative, and steepest descent.
-- Calculus handbook, chapter 11: [page 136](../references/textbooks/calculus/calculus-handbook.pdf#page=136). Scalar and vector fields, the del operator, and the gradient of a scalar field.
+- Mathematics for machine learning, section 5.2: [pages 152 to 154](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=152). Varies one input at a time to get partial derivatives, stacks them into the gradient, and computes one (Example 5.7).
+- Calculus textbook, section 13.6: [pages 984 to 991](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=984). Directional derivatives, then the gradient (Definition 13.6.4, page 987) and why it points the way of fastest increase.
+- Deep learning textbook, section 4.3: [pages 99 to 102](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=99). The gradient as the vector of partial derivatives, the directional derivative, and steepest descent.
+- Calculus handbook, chapter 11: [page 136](http://127.0.0.1:8765/calculus/calculus-handbook.pdf#page=136). Scalar and vector fields, the del operator, and the gradient of a scalar field.
 
 **Videos**
 

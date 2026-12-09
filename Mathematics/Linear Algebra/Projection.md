@@ -22,8 +22,8 @@ Mathematics, Linear Algebra. [[Dot Product]] computes the shadow's length, and [
 
 **Textbooks**
 
-- Linear algebra textbook, section 3.3: [pages 172 to 174](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=172). Drops a perpendicular from u to the line through a, proves the projection theorem (Theorem 3.3.2), and gives proj_a u as the orthogonal projection of u on a.
-- Mathematics for machine learning, section 3.8: [pages 87 to 94](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=87). Projection onto a line through the origin (page 88), then onto a general subspace (page 91), each with its projection matrix, and a 2-dimensional dataset projected onto a line (Figure 3.9).
+- Linear algebra textbook, section 3.3: [pages 172 to 174](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=172). Drops a perpendicular from u to the line through a, proves the projection theorem (Theorem 3.3.2), and gives proj_a u as the orthogonal projection of u on a.
+- Mathematics for machine learning, section 3.8: [pages 87 to 94](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=87). Projection onto a line through the origin (page 88), then onto a general subspace (page 91), each with its projection matrix, and a 2-dimensional dataset projected onto a line (Figure 3.9).
 
 **Videos**
 

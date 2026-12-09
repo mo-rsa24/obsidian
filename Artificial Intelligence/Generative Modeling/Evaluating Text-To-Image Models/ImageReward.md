@@ -56,7 +56,7 @@ Navigation: ⬅️ [What ImageReward is](#what-imagereward-is) | 📋 [TOC](#tab
 
 ![A render and a prompt go through BLIP image and text encoders, cross attention and a small network to give one number, plus the training loss as an equation|800](assets/imagereward-how-the-number-is-made.svg)
 
-**How to read this.** The picture reads left to right: a render and a prompt in, one number out. The render goes through BLIP's image [[Encoder-Decoder|encoder]], so the image features can look at the prompt's words by [[Cross-Attention]], and a small network, an [[Multilayer Perceptron|MLP]], turns the result into one number *(cited: ImageReward paper pages 4 and 7)*. The figure is drawn by `make_ir.py` in the journey's `artifacts/figures/metric-sheets/imagereward/` folder. The paper's own overview is [page 3, Figure 2](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=3).
+**How to read this.** The picture reads left to right: a render and a prompt in, one number out. The render goes through BLIP's image [[Encoder-Decoder|encoder]], so the image features can look at the prompt's words by [[Cross-Attention]], and a small network, an [[Multilayer Perceptron|MLP]], turns the result into one number *(cited: ImageReward paper pages 4 and 7)*. The figure is drawn by `make_ir.py` in the journey's `artifacts/figures/metric-sheets/imagereward/` folder. The paper's own overview is [page 3, Figure 2](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=3).
 
 **Conditioning.** Yes, and this separates it from [[CLIP Score]]. The prompt steers how the image is read, because the two are combined by cross-attention before the number is produced. CLIP score lets them meet only at the end *(cited: paper page 4)*.
 
@@ -84,7 +84,7 @@ $$
 
 **At scoring time none of the training is run.** The number is just f(T, x).
 
-Textbook: [Probabilistic machine learning: an introduction, the logistic function, p. 76](../../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=76)
+Textbook: [Probabilistic machine learning: an introduction, the logistic function, p. 76](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=76)
 
 ## A good and a bad render
 
@@ -129,7 +129,7 @@ Navigation: ⬅️ [A good and a bad render](#a-good-and-a-bad-render) | 📋 [T
 
 - [Journey chapter 2, ImageReward](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/textbook/02-imagereward.md#how-it-was-taught), deep-learning/diffusion-models, plan folder 12: the number, the ranked-pairs loss, the probe pair and the ruler.
 - [Journey plan 2, run ImageReward and say what its number prefers](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/plans/02-imagereward-the-preference-number.md): the sitting that runs it.
-- The ImageReward paper, [page 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=3) and [page 4](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=4).
+- The ImageReward paper, [page 3](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=3) and [page 4](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=4).
 
 **Applied in.** The research project's paper-review tables R1 and R5 carry this column with no verdict, so the table can sit beside CO3's own, whose numbers come from its own seeds and settings. In words only.
 

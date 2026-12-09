@@ -21,9 +21,9 @@ Mathematics, Statistics, Hypothesis Testing. [[Bootstrap]] already holds the per
 
 **Textbooks**
 
-- Introduction to statistics (Wits lecture notes), section 5.3: [pages 99 to 103](../../references/textbooks/statistics/introduction-to-statistics.pdf#page=99). Works with numbers: three cases for an interval on a population mean (σ known, a large sample, a small sample with the t table), ending with a 95% interval for a container's mean from n = 7, a mean of 283.5 and s = 8.0186.
-- Introduction to probability for data science, section 9.1: [pages 559 to 574](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=559). The estimator as a random variable, the definition with a confidence level of 1 − α (page 563), why the 95% belongs to the random interval and not to the parameter (page 564), then the construction from the sample average, the standard error and Student's t.
-- Probabilistic machine learning: an introduction, sections 4.7.4 and 4.7.5: [pages 177 to 179](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=177). The frequentist definition over hypothetical repeated datasets, and why a 95% confidence interval is not a 95% Bayesian credible interval.
+- Introduction to statistics (Wits lecture notes), section 5.3: [pages 99 to 103](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=99). Works with numbers: three cases for an interval on a population mean (σ known, a large sample, a small sample with the t table), ending with a 95% interval for a container's mean from n = 7, a mean of 283.5 and s = 8.0186.
+- Introduction to probability for data science, section 9.1: [pages 559 to 574](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=559). The estimator as a random variable, the definition with a confidence level of 1 − α (page 563), why the 95% belongs to the random interval and not to the parameter (page 564), then the construction from the sample average, the standard error and Student's t.
+- Probabilistic machine learning: an introduction, sections 4.7.4 and 4.7.5: [pages 177 to 179](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=177). The frequentist definition over hypothetical repeated datasets, and why a 95% confidence interval is not a 95% Bayesian credible interval.
 
 **Videos**
 

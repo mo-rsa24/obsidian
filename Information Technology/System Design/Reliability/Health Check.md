@@ -20,8 +20,8 @@ Information Technology, System Design. A [[Load Balancer]] runs health checks to
 
 **Textbooks**
 
-- Grokking the system design interview, section 12.2, Load balancing algorithms: [page 14](../../../Mathematics/references/textbooks/system-design/grokking-the-system-design-interview.pdf#page=14). Health checks that regularly try to connect to each backend, remove a server that fails from the pool, and send it traffic again only once it passes.
-- System design interview, chapter 6, Design a key-value store, failure detection: [pages 100 to 101](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=100). The push form of a health check: each node increments a heartbeat counter and gossips it to random peers, and node s0 marks node s2 offline when s2's counter stops rising.
+- Grokking the system design interview, section 12.2, Load balancing algorithms: [page 14](http://127.0.0.1:8765/system-design/grokking-the-system-design-interview.pdf#page=14). Health checks that regularly try to connect to each backend, remove a server that fails from the pool, and send it traffic again only once it passes.
+- System design interview, chapter 6, Design a key-value store, failure detection: [pages 100 to 101](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=100). The push form of a health check: each node increments a heartbeat counter and gossips it to random peers, and node s0 marks node s2 offline when s2's counter stops rising.
 
 **Videos**
 

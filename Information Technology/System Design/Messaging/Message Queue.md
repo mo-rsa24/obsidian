@@ -20,8 +20,8 @@ Information Technology, System Design. [[Publish-Subscribe]] is the one-to-many 
 
 **Textbooks**
 
-- System design interview, chapter 1, Message queue: [page 25](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=25). Works one case: web servers publish photo-processing jobs to a queue, workers pick them up, and the worker count grows when the queue gets long and shrinks when it is empty.
-- System design interview, chapter 10, Design a notification system, high-level design and reliability: [pages 159 to 161](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=159). One queue per notification type so an outage at one provider stops only its own queue, workers that pull from each queue, and a failed send put back on the queue for a retry.
+- System design interview, chapter 1, Message queue: [page 25](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=25). Works one case: web servers publish photo-processing jobs to a queue, workers pick them up, and the worker count grows when the queue gets long and shrinks when it is empty.
+- System design interview, chapter 10, Design a notification system, high-level design and reliability: [pages 159 to 161](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=159). One queue per notification type so an outage at one provider stops only its own queue, workers that pull from each queue, and a failed send put back on the queue for a retry.
 - System design big archive, How RabbitMQ Works?: [pages 206 to 207](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=206). A broker from the inside: producer, exchange, bindings, the direct, topic and fanout exchange types, and the consumer pulling from its queue.
 - System design big archive, SQS vs SNS vs EventBridge vs Kinesis: [pages 69 to 70](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=69). Four AWS messaging services side by side, with SQS chosen when one consumer should process each job, such as an image-processing job.
 

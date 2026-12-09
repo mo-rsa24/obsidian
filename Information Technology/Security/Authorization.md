@@ -21,7 +21,7 @@ Information Technology, Security. It runs after [[Authentication]] has said who 
 
 **Textbooks**
 
-- Systems analysis and design, chapter 8, Access control requirements: [pages 322 to 323](../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=322). Works example requirements: only department managers may change inventory in their own department, and customer service may read and create customer records but not change or delete them, each a choice of create, read, update and delete per role.
+- Systems analysis and design, chapter 8, Access control requirements: [pages 322 to 323](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=322). Works example requirements: only department managers may change inventory in their own department, and customer service may read and create customer records but not change or delete them, each a choice of create, read, update and delete per role.
 - System design big archive, Access Control Clearly Explained: [pages 324 to 325](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=324). Role-based access control, attribute-based access control and access control lists, with what each is good and bad at.
 - System design big archive, Tokens vs API Keys: [pages 236 to 237](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=236). An API gateway checking a user's JWT claims, or a developer's API key against a key store, before it forwards the request.
 

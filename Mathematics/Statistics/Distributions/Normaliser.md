@@ -20,11 +20,11 @@ Mathematics, Statistics, Distributions. Needs: [[Probability Density Function]].
 
 **Textbooks**
 
-- Deep learning textbook, section 16.2.3: [pages 584 to 585](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=584). Works the normaliser on one scalar: φ(x) = x² has a divergent Z and defines no distribution, while exp(−βx²) normalises to a Gaussian only for positive β.
-- Probabilistic machine learning: an introduction, section 2.6: [page 82](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=82). The Gaussian density's factor 1/√(2πσ²) is "the normalization constant needed to ensure the density integrates to 1", with Exercise 2.12 on page 99 asking for its derivation.
-- Probabilistic machine learning: an introduction, section 3.2: [page 105](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=105). The multivariate Gaussian's Z = (2π)^(D/2) |Σ|^(1/2) "just ensures that the pdf integrates to 1".
-- Pattern recognition and machine learning, section 4.2: [page 216](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=216). The softmax, called the normalized exponential, divides each exponential by their sum so K positive numbers add to 1. This is the same division as dividing a bump by its area, with a sum in place of an integral.
-- Pattern recognition and machine learning, section 11.6: [page 570](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=570). Writes p(z) = exp(−E(z))/Z_E and says a sampler needs the form only up to the constant, which is needed afterwards only to compare models.
+- Deep learning textbook, section 16.2.3: [pages 584 to 585](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=584). Works the normaliser on one scalar: φ(x) = x² has a divergent Z and defines no distribution, while exp(−βx²) normalises to a Gaussian only for positive β.
+- Probabilistic machine learning: an introduction, section 2.6: [page 82](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=82). The Gaussian density's factor 1/√(2πσ²) is "the normalization constant needed to ensure the density integrates to 1", with Exercise 2.12 on page 99 asking for its derivation.
+- Probabilistic machine learning: an introduction, section 3.2: [page 105](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=105). The multivariate Gaussian's Z = (2π)^(D/2) |Σ|^(1/2) "just ensures that the pdf integrates to 1".
+- Pattern recognition and machine learning, section 4.2: [page 216](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=216). The softmax, called the normalized exponential, divides each exponential by their sum so K positive numbers add to 1. This is the same division as dividing a bump by its area, with a sum in place of an integral.
+- Pattern recognition and machine learning, section 11.6: [page 570](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=570). Writes p(z) = exp(−E(z))/Z_E and says a sampler needs the form only up to the constant, which is needed afterwards only to compare models.
 
 **Videos**
 

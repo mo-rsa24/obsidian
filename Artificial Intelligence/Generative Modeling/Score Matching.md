@@ -21,9 +21,9 @@ Artificial Intelligence, Generative Modeling. What it learns is the [[Score Func
 
 **Textbooks**
 
-- The little book of generative AI foundations, sections 6.2 to 6.3: [pages 119 to 127](../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=119). Works the one-dimensional case first, removing the unknown data score from the Fisher divergence by integration by parts, then the d-dimensional loss, then denoising score matching as least-squares regression with a figure of individual denoising targets averaging to the noisy score.
-- Probabilistic machine learning: advanced topics, section 24.3: [pages 879 to 882](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=879). Score matching as minimising the Fisher divergence for an energy model, then denoising score matching (Vincent's identity) and why a small noise level makes it high-variance, then sliced score matching at a cost linear in the dimension.
-- Deep learning textbook, sections 18.4 to 18.5: [pages 633 to 636](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=633). Score matching as a way to train a model without its partition function, its per-example loss (equation 18.25), why it cannot handle discrete data, and denoising score matching.
+- The little book of generative AI foundations, sections 6.2 to 6.3: [pages 119 to 127](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=119). Works the one-dimensional case first, removing the unknown data score from the Fisher divergence by integration by parts, then the d-dimensional loss, then denoising score matching as least-squares regression with a figure of individual denoising targets averaging to the noisy score.
+- Probabilistic machine learning: advanced topics, section 24.3: [pages 879 to 882](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=879). Score matching as minimising the Fisher divergence for an energy model, then denoising score matching (Vincent's identity) and why a small noise level makes it high-variance, then sliced score matching at a cost linear in the dimension.
+- Deep learning textbook, sections 18.4 to 18.5: [pages 633 to 636](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=633). Score matching as a way to train a model without its partition function, its per-example loss (equation 18.25), why it cannot handle discrete data, and denoising score matching.
 
 **Videos**
 
@@ -34,7 +34,7 @@ Artificial Intelligence, Generative Modeling. What it learns is the [[Score Func
 
 **Papers**
 
-- Chan 2024, Tutorial on diffusion models for imaging and vision, section 3.3: [pages 49 to 53](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=49). Explicit score matching against a kernel density estimate, implicit score matching, then denoising score matching, where s_θ(x + σz) is trained toward −z/σ, and its multi-noise-level loss.
+- Chan 2024, Tutorial on diffusion models for imaging and vision, section 3.3: [pages 49 to 53](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=49). Explicit score matching against a kernel density estimate, implicit score matching, then denoising score matching, where s_θ(x + σz) is trained toward −z/σ, and its multi-noise-level loss.
 
 **Our plans and chapters**
 

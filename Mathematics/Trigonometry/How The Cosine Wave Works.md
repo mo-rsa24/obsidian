@@ -39,9 +39,9 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#The wave]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, the Pythagorean identities, PDF p. 9](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=9)
+Textbook: [Whitney, Trigonometry handbook, the Pythagorean identities, PDF p. 9](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=9)
 
-**The identity.** A point $(x, y)$ at distance $r$ satisfies [Pythagoras](../references/textbooks/geometry/geometry-handbook.pdf#page=80). Divide by $r^2$ and use $x / r = \cos\theta$, $y / r = \sin\theta$:
+**The identity.** A point $(x, y)$ at distance $r$ satisfies [Pythagoras](http://127.0.0.1:8765/geometry/geometry-handbook.pdf#page=80). Divide by $r^2$ and use $x / r = \cos\theta$, $y / r = \sin\theta$:
 
 $$
 \begin{aligned}
@@ -61,7 +61,7 @@ $$
 
 Navigation: ⬅️ [[#The identity]] | 📋 [[#Table of contents|TOC]] | [[#The slope]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, period 2π for cosine, PDF p. 17](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=17)
+Textbook: [Whitney, Trigonometry handbook, period 2π for cosine, PDF p. 17](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=17)
 
 **The wave.** As θ grows past π/2 the point moves into the left half of the circle, so $\cos\theta$ goes negative. Past $2\pi$ it is back where it started, so the curve repeats.
 
@@ -69,9 +69,9 @@ Textbook: [Whitney, Trigonometry handbook, period 2π for cosine, PDF p. 17](../
 
 Navigation: ⬅️ [[#The wave]] | 📋 [[#Table of contents|TOC]] | [[#The drops]] ➡️
 
-Textbook: [Anton, Bivens, Davis, Calculus, section 2.6, the chain rule, PDF p. 198](../references/textbooks/calculus/calculus-textbook.pdf#page=198)
+Textbook: [Anton, Bivens, Davis, Calculus, section 2.6, the chain rule, PDF p. 198](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=198)
 
-**The slope.** The [derivative of the cosine](../references/textbooks/calculus/calculus-textbook.pdf#page=193) is $-\sin\theta$ when θ is in radians, and the [chain rule](../references/textbooks/calculus/calculus-textbook.pdf#page=198) handles the square. The last line is the [double-angle rule](../references/textbooks/trigonometry/trigonometry-handbook.pdf#page=37):
+**The slope.** The [derivative of the cosine](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=193) is $-\sin\theta$ when θ is in radians, and the [chain rule](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=198) handles the square. The last line is the [double-angle rule](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=37):
 
 $$
 \begin{aligned}

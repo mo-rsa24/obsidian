@@ -21,10 +21,10 @@ Artificial Intelligence, Generative Modeling. Needs: [[Energy-Based Model]]. Com
 
 **Textbooks**
 
-- Probabilistic machine learning: advanced topics, section 24.1.1, Example: products of experts (PoE): [page 873](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=873). Multiplies a model of thermally stable proteins by a model of proteins that bind, so the product favours only proteins both experts like, and does it by summing their energies (Figure 24.1).
-- Deep learning, section 16.2.4, Energy-based models: [page 587](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=587). Reads each term of an energy function as an expert enforcing one soft constraint, so multiplying their probabilities enforces a complicated high-dimensional one (Hinton, 1999).
-- Probabilistic machine learning: advanced topics, section 4.3.3, MRFs with latent variables: [page 206](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=206). Shows a restricted Boltzmann machine's p(x|z) as a product over its active hidden units, a distributed representation set against a mixture's single prototype.
-- Computer vision textbook, section 10.3, Undirected graphical models: [page 225](../../Mathematics/references/textbooks/computer-vision/computer-vision-textbook.pdf#page=225). Names an undirected model whose every potential addresses all the variables a product of experts, before turning to cliques.
+- Probabilistic machine learning: advanced topics, section 24.1.1, Example: products of experts (PoE): [page 873](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=873). Multiplies a model of thermally stable proteins by a model of proteins that bind, so the product favours only proteins both experts like, and does it by summing their energies (Figure 24.1).
+- Deep learning, section 16.2.4, Energy-based models: [page 587](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=587). Reads each term of an energy function as an expert enforcing one soft constraint, so multiplying their probabilities enforces a complicated high-dimensional one (Hinton, 1999).
+- Probabilistic machine learning: advanced topics, section 4.3.3, MRFs with latent variables: [page 206](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=206). Shows a restricted Boltzmann machine's p(x|z) as a product over its active hidden units, a distributed representation set against a mixture's single prototype.
+- Computer vision textbook, section 10.3, Undirected graphical models: [page 225](http://127.0.0.1:8765/computer-vision/computer-vision-textbook.pdf#page=225). Names an undirected model whose every potential addresses all the variables a product of experts, before turning to cliques.
 
 **Videos**
 
@@ -32,9 +32,9 @@ Artificial Intelligence, Generative Modeling. Needs: [[Energy-Based Model]]. Com
 
 **Papers**
 
-- Liu and others 2022, Compositional visual generation with composable diffusion models, section 4.2: [page 7](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/compositional-visual-generation-with-composable-diffusion-models.pdf#page=7). Concept conjunction (AND) as the product p(x) ∏ p(c_i|x) over diffusion models, one per concept.
-- Skreta and others 2025, Feynman-Kac correctors in diffusion, Proposition 3.3: [page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/feynman-kac-correctors-in-diffusion.pdf#page=5). The weighted SDE that samples the product of two diffusion models' marginals, with the correction that adding their scores alone misses.
-- Zhang and others 2025, Product of experts for visual generation, sections 2 and 3: [pages 2 to 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/product-of-experts-for-visual-generation.pdf#page=2). Treats image and video generators, vision-language models and simulators as experts over parts of a scene and samples their product.
+- Liu and others 2022, Compositional visual generation with composable diffusion models, section 4.2: [page 7](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/compositional-visual-generation-with-composable-diffusion-models.pdf#page=7). Concept conjunction (AND) as the product p(x) ∏ p(c_i|x) over diffusion models, one per concept.
+- Skreta and others 2025, Feynman-Kac correctors in diffusion, Proposition 3.3: [page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/feynman-kac-correctors-in-diffusion.pdf#page=5). The weighted SDE that samples the product of two diffusion models' marginals, with the correction that adding their scores alone misses.
+- Zhang and others 2025, Product of experts for visual generation, sections 2 and 3: [pages 2 to 3](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/product-of-experts-for-visual-generation.pdf#page=2). Treats image and video generators, vision-language models and simulators as experts over parts of a scene and samples their product.
 
 **Our plans and chapters**
 

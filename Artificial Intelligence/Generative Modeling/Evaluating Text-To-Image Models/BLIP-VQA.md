@@ -58,7 +58,7 @@ Navigation: ⬅️ [What BLIP-VQA is](#what-blip-vqa-is) | 📋 [TOC](#table-of-
 
 ![A render and the prompt a cat and a dog: the prompt is cut into noun phrases, each is asked of BLIP as a question, and the two chances of yes 0.9566 and 0.6428 are multiplied to 0.6149|800](assets/blip-vqa-how-the-number-is-made.svg)
 
-**How to read this.** The picture reads left to right. A language tool, spaCy, cuts the prompt into [[Noun Phrase|noun phrases]]. Each phrase becomes a question and the same render goes to BLIP's question-answering model for every question. The two chances of yes, 0.9566 and 0.6428, multiply to 0.6149. The figure is drawn by `make_blip.py` in the journey's `artifacts/figures/metric-sheets/blip-vqa/` folder. The paper's own sketch is [page 6, Figure 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6), which asks "a green bench?" and "a red car?" of one image.
+**How to read this.** The picture reads left to right. A language tool, spaCy, cuts the prompt into [[Noun Phrase|noun phrases]]. Each phrase becomes a question and the same render goes to BLIP's question-answering model for every question. The two chances of yes, 0.9566 and 0.6428, multiply to 0.6149. The figure is drawn by `make_blip.py` in the journey's `artifacts/figures/metric-sheets/blip-vqa/` folder. The paper's own sketch is [page 6, Figure 3](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6), which asks "a green bench?" and "a red car?" of one image.
 
 **Colour key.** Orange is each question, blue the render.
 
@@ -129,7 +129,7 @@ Navigation: ⬅️ [What goes in and how to read the number](#what-goes-in-and-h
 
 - [Journey chapter 3, BLIP-VQA with T2I-CompBench colour and shape](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/textbook/03-blip-vqa.md#how-the-number-is-made), deep-learning/diffusion-models, plan folder 12: the questions, the product, the toy pair and the ruler.
 - [Journey plan 3, run BLIP-VQA and read its yes score](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/plans/03-blip-vqa-asking-a-question-per-phrase.md): the sitting that runs it.
-- The T2I-CompBench++ paper, [page 6](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6).
+- The T2I-CompBench++ paper, [page 6](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6).
 
 **Applied in.** The research project's tables R1, R3 and R5 carry this column, and it carries R1's verdict: the paired difference of ours minus plain PoE on this score, with a 95% interval. In words only; the verdict is written to its own file.
 

@@ -21,7 +21,7 @@ Information Technology, Security. It is how a password login's [[Authentication]
 
 **Textbooks**
 
-- Computer networking, chapter 8, 8.3.1 Cryptographic Hash Functions: [pages 641 to 643](../../Mathematics/references/textbooks/system-design/computer-networking-a-top-down-approach.pdf#page=641). The one-way, collision-resistant property a password hash rests on, worked with an IOU message whose simple checksum a forger can match, then MD5 and SHA-1; it hashes messages, not passwords.
+- Computer networking, chapter 8, 8.3.1 Cryptographic Hash Functions: [pages 641 to 643](http://127.0.0.1:8765/system-design/computer-networking-a-top-down-approach.pdf#page=641). The one-way, collision-resistant property a password hash rests on, worked with an IOU message whose simple checksum a forger can match, then MD5 and SHA-1; it hashes messages, not passwords.
 
 **Videos**
 

@@ -33,7 +33,7 @@ Stated claims: 0.
 
 Navigation: [[#The broken runs and the mechanism]] ➡️
 
-Textbook: [Whitney, Trigonometry handbook, radians and degrees, PDF p. 7](../../../Mathematics/references/textbooks/trigonometry/trigonometry-handbook.pdf#page=7)
+Textbook: [Whitney, Trigonometry handbook, radians and degrees, PDF p. 7](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=7)
 
 Write $p_k$ for [the position](../../../../PhD/reduce-reuse-recycle/artifacts/drips/simple-distributions-rebuild/01-one-expert-from-scratch.md#step4-where-the-position-goes) and read the formula from the inside out, one move per line:
 

@@ -20,8 +20,8 @@ Information Technology, Concurrency. A race condition is the failure [[Concurren
 
 **Textbooks**
 
-- System design interview, chapter 4, Design a rate limiter, Race condition: [page 66](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=66). Works it with numbers: the counter in Redis is 3, two requests both read 3 before either writes, both write 4, and the right answer was 5; locks fix it but slow the system, so a Lua script or a sorted set is used instead.
-- Grokking the system design interview, section 11.3, Concurrency: [page 13](../../Mathematics/references/textbooks/system-design/grokking-the-system-design-interview.pdf#page=13). Keeps two users from booking the same seat with a serializable transaction that reads the seats and locks them before updating them, with the SQL written out.
+- System design interview, chapter 4, Design a rate limiter, Race condition: [page 66](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=66). Works it with numbers: the counter in Redis is 3, two requests both read 3 before either writes, both write 4, and the right answer was 5; locks fix it but slow the system, so a Lua script or a sorted set is used instead.
+- Grokking the system design interview, section 11.3, Concurrency: [page 13](http://127.0.0.1:8765/system-design/grokking-the-system-design-interview.pdf#page=13). Keeps two users from booking the same seat with a serializable transaction that reads the seats and locks them before updating them, with the SQL written out.
 
 **Videos**
 

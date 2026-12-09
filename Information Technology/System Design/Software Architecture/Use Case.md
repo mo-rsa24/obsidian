@@ -22,7 +22,7 @@ Information Technology, System Design, Software Architecture. It sits in the app
 **Textbooks**
 
 - System design big archive, How Clean Architecture Works?: [page 264](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=264). Use cases as the second layer: the specific operations the application performs, moving data between entities and the outside without caring how it is shown or stored.
-- Systems analysis and design, chapter 4, Use case analysis: [page 175](../../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=175). The older requirements sense the clean architecture's word grew from: a use case as the activities a system performs when an outside user triggers an event, such as renting a DVD.
+- Systems analysis and design, chapter 4, Use case analysis: [page 175](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=175). The older requirements sense the clean architecture's word grew from: a use case as the activities a system performs when an outside user triggers an event, such as renting a DVD.
 
 **Videos**
 

@@ -22,11 +22,11 @@ Mathematics, Statistics, Probability. Two of its consequences already have notes
 
 **Textbooks**
 
-- Introduction to statistics (Wits lecture notes), section 3.7.4: [pages 70 to 71](../../references/textbooks/statistics/introduction-to-statistics.pdf#page=70). Works with numbers: the product rule for independent events, with a man promoted with probability 0.3 and his wife, at another firm, with 0.7, so both are promoted with probability 0.21.
-- Introduction to probability for data science, section 2.4.2: [pages 101 to 104](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=101). Independence of two events as P[A ∩ B] = P[A] P[B] (Definition 2.23) and as P[A | B] = P[A] (Definition 2.24), and why independent and disjoint are different ideas.
-- Introduction to probability for data science, section 5.1.6: [pages 267 to 269](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=267). Independent random variables, whose joint PDF is the product of the marginals, checked on two joint PDFs (Examples 5.8 and 5.9), then independent and identically distributed sequences.
-- Mathematics for machine learning, section 6.4.5: [pages 200 to 201](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=200). Statistical independence of two random variables (Definition 6.10), why zero covariance does not imply it, and i.i.d. data.
-- Deep learning textbook, section 3.7: [page 76](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=76). Independence as p(x, y) = p(x) p(y) for every pair of values, with the notation x ⊥ y.
+- Introduction to statistics (Wits lecture notes), section 3.7.4: [pages 70 to 71](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=70). Works with numbers: the product rule for independent events, with a man promoted with probability 0.3 and his wife, at another firm, with 0.7, so both are promoted with probability 0.21.
+- Introduction to probability for data science, section 2.4.2: [pages 101 to 104](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=101). Independence of two events as P[A ∩ B] = P[A] P[B] (Definition 2.23) and as P[A | B] = P[A] (Definition 2.24), and why independent and disjoint are different ideas.
+- Introduction to probability for data science, section 5.1.6: [pages 267 to 269](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=267). Independent random variables, whose joint PDF is the product of the marginals, checked on two joint PDFs (Examples 5.8 and 5.9), then independent and identically distributed sequences.
+- Mathematics for machine learning, section 6.4.5: [pages 200 to 201](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=200). Statistical independence of two random variables (Definition 6.10), why zero covariance does not imply it, and i.i.d. data.
+- Deep learning textbook, section 3.7: [page 76](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=76). Independence as p(x, y) = p(x) p(y) for every pair of values, with the notation x ⊥ y.
 
 **Videos**
 

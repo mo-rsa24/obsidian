@@ -20,8 +20,8 @@ Software, Python. Its counterpart for data arriving from outside is [[Pydantic]]
 
 **Textbooks**
 
-- Fluent Python, chapter 5, Overview of Data Class Builders: [page 278](../../Mathematics/references/textbooks/software-engineering/fluent-python.pdf#page=278). Writes one coordinate class by hand and then with each of the three class builders, `@dataclass` among them.
-- Fluent Python, chapter 5, More About @dataclass: [page 302](../../Mathematics/references/textbooks/software-engineering/fluent-python.pdf#page=302). The decorator's keyword arguments, such as `frozen` and `order`, and what each one adds to the class.
+- Fluent Python, chapter 5, Overview of Data Class Builders: [page 278](http://127.0.0.1:8765/software-engineering/fluent-python.pdf#page=278). Writes one coordinate class by hand and then with each of the three class builders, `@dataclass` among them.
+- Fluent Python, chapter 5, More About @dataclass: [page 302](http://127.0.0.1:8765/software-engineering/fluent-python.pdf#page=302). The decorator's keyword arguments, such as `frozen` and `order`, and what each one adds to the class.
 
 **Videos**
 

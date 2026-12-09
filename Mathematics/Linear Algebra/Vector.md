@@ -21,10 +21,10 @@ Mathematics, Linear Algebra.
 
 **Textbooks**
 
-- Linear algebra textbook, section 3.1: [pages 145 to 155](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=145). Vectors drawn as arrows in 2-space and 3-space, then written as ordered n-tuples in Rⁿ (Definition 1, page 150).
-- Mathematics for machine learning, chapter 2 opening: [pages 23 to 24](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=23). What counts as a vector: anything that adds and scales, with geometric arrows and polynomials as the first examples.
-- Deep learning textbook, section 2.1: [pages 47 to 49](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=47). Scalars, vectors, matrices and tensors in the notation the rest of deep learning uses.
-- Understanding deep learning, appendix B.3: [page 456](../references/textbooks/machine-learning/understanding-deep-learning.pdf#page=456). A vector as a column of D numbers, beside matrices and tensors as PyTorch and TensorFlow store them.
+- Linear algebra textbook, section 3.1: [pages 145 to 155](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=145). Vectors drawn as arrows in 2-space and 3-space, then written as ordered n-tuples in Rⁿ (Definition 1, page 150).
+- Mathematics for machine learning, chapter 2 opening: [pages 23 to 24](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=23). What counts as a vector: anything that adds and scales, with geometric arrows and polynomials as the first examples.
+- Deep learning textbook, section 2.1: [pages 47 to 49](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=47). Scalars, vectors, matrices and tensors in the notation the rest of deep learning uses.
+- Understanding deep learning, appendix B.3: [page 456](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=456). A vector as a column of D numbers, beside matrices and tensors as PyTorch and TensorFlow store them.
 
 **Videos**
 

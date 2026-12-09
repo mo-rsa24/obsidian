@@ -21,8 +21,8 @@ Artificial Intelligence, Large Language Models. It is the exponential of [[Cross
 
 **Textbooks**
 
-- AI engineering, chapter 3, Perplexity: [pages 246 to 251](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=246). Works it with numbers: a model whose cross-entropy over 4 position tokens is 2 bits has perplexity 2² = 4, then nats against bits, why longer context and more structured data lower it, and why post-training raises it.
-- Probabilistic machine learning: an introduction, section 6.1.5: [pages 241 to 242](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=241). Defines perplexity as 2^H(p), shows a uniform distribution over K states has perplexity K, and reads a language model's perplexity as its weighted average branching factor.
+- AI engineering, chapter 3, Perplexity: [pages 246 to 251](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=246). Works it with numbers: a model whose cross-entropy over 4 position tokens is 2 bits has perplexity 2² = 4, then nats against bits, why longer context and more structured data lower it, and why post-training raises it.
+- Probabilistic machine learning: an introduction, section 6.1.5: [pages 241 to 242](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=241). Defines perplexity as 2^H(p), shows a uniform distribution over K states has perplexity K, and reads a language model's perplexity as its weighted average branching factor.
 
 **Videos**
 

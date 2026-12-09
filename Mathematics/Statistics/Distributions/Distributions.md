@@ -19,9 +19,9 @@ Mathematics, Statistics, Distributions. One note per family of distributions, an
 
 **Textbooks**
 
-- Introduction to probability for data science, section 3.2: [pages 126 to 129](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=126). Works the PMF of the number of heads in two coin flips (Example 3.5), defines the PMF (Definition 3.2), and reads it as the ideal histogram a data set approaches.
-- Mathematics for machine learning, section 6.2: [pages 184 to 188](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=184). Discrete probabilities from a table of counts (Example 6.2), continuous probabilities with the density and the CDF (Definitions 6.1 and 6.2), and the two kinds side by side.
-- Deep learning textbook, section 3.3: [pages 72 to 74](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=72). A probability distribution as a description of how likely each state is, with probability mass functions for discrete variables and density functions for continuous ones.
+- Introduction to probability for data science, section 3.2: [pages 126 to 129](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=126). Works the PMF of the number of heads in two coin flips (Example 3.5), defines the PMF (Definition 3.2), and reads it as the ideal histogram a data set approaches.
+- Mathematics for machine learning, section 6.2: [pages 184 to 188](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=184). Discrete probabilities from a table of counts (Example 6.2), continuous probabilities with the density and the CDF (Definitions 6.1 and 6.2), and the two kinds side by side.
+- Deep learning textbook, section 3.3: [pages 72 to 74](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=72). A probability distribution as a description of how likely each state is, with probability mass functions for discrete variables and density functions for continuous ones.
 
 **Videos**
 

@@ -20,10 +20,10 @@ Mathematics, Calculus. [[Gradient]] is the one-output case, and [[Chain Rule]] m
 
 **Textbooks**
 
-- Mathematics for machine learning, section 5.3: [pages 155 to 160](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=155). Gradients of vector-valued functions as the Jacobian, then the Jacobian determinant as an area scale worked to |det J| = 3 (page 158).
-- Calculus textbook, section 14.7: [pages 1082 to 1091](../references/textbooks/calculus/calculus-textbook.pdf#page=1082). The Jacobian of a change of variables in two variables (Definition 14.7.1, page 1086) and three (Definition 14.7.3, page 1090), and why it scales area in a double integral.
-- Deep learning textbook, section 4.3.1: [pages 102 to 103](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=102). The Jacobian matrix J with entries ∂fᵢ/∂xⱼ, and the Hessian as the Jacobian of the gradient.
-- Probabilistic machine learning: an introduction, section 7.8.5: [page 299](../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=299). The Jacobian inside a short chapter on matrix calculus, after directional and total derivatives.
+- Mathematics for machine learning, section 5.3: [pages 155 to 160](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=155). Gradients of vector-valued functions as the Jacobian, then the Jacobian determinant as an area scale worked to |det J| = 3 (page 158).
+- Calculus textbook, section 14.7: [pages 1082 to 1091](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=1082). The Jacobian of a change of variables in two variables (Definition 14.7.1, page 1086) and three (Definition 14.7.3, page 1090), and why it scales area in a double integral.
+- Deep learning textbook, section 4.3.1: [pages 102 to 103](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=102). The Jacobian matrix J with entries ∂fᵢ/∂xⱼ, and the Hessian as the Jacobian of the gradient.
+- Probabilistic machine learning: an introduction, section 7.8.5: [page 299](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=299). The Jacobian inside a short chapter on matrix calculus, after directional and total derivatives.
 
 **Videos**
 

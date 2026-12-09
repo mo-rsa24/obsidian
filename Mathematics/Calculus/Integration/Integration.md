@@ -17,12 +17,12 @@ Mathematics, Calculus, Integration. One note per integral or technique that earn
 
 **Textbooks**
 
-- Calculus textbook, section 5.5: [pages 377 to 385](../../references/textbooks/calculus/calculus-textbook.pdf#page=377). Defines the definite integral as a limit of Riemann sums (Definition 5.5.1) and when a function is integrable.
-- Calculus textbook, section 5.2: [pages 346 to 355](../../references/textbooks/calculus/calculus-textbook.pdf#page=346). Antiderivatives (Definition 5.2.1), the indefinite integral, its notation and the constant of integration.
-- Calculus textbook, section 5.6: [pages 386 to 399](../../references/textbooks/calculus/calculus-textbook.pdf#page=386). The fundamental theorem of calculus, which evaluates a definite integral with an antiderivative and makes integration undo differentiation.
-- Calculus handbook, chapter 7: [pages 87 to 94](../../references/textbooks/calculus/calculus-handbook.pdf#page=87). Definite integrals as Riemann sums drawn on an interval, the rules of definite integration, both fundamental theorems (page 92) and the properties of definite integrals.
-- Calculus handbook, chapter 4: [page 56](../../references/textbooks/calculus/calculus-handbook.pdf#page=56). The rules of indefinite integration, power rule first, on one page.
-- Calculus textbook, section 7.8, Improper integrals: [page 571](../../references/textbooks/calculus/calculus-textbook.pdf#page=571). Where the section on integrals over an infinite range or with an infinite integrand begins, each defined as a limit.
+- Calculus textbook, section 5.5: [pages 377 to 385](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=377). Defines the definite integral as a limit of Riemann sums (Definition 5.5.1) and when a function is integrable.
+- Calculus textbook, section 5.2: [pages 346 to 355](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=346). Antiderivatives (Definition 5.2.1), the indefinite integral, its notation and the constant of integration.
+- Calculus textbook, section 5.6: [pages 386 to 399](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=386). The fundamental theorem of calculus, which evaluates a definite integral with an antiderivative and makes integration undo differentiation.
+- Calculus handbook, chapter 7: [pages 87 to 94](http://127.0.0.1:8765/calculus/calculus-handbook.pdf#page=87). Definite integrals as Riemann sums drawn on an interval, the rules of definite integration, both fundamental theorems (page 92) and the properties of definite integrals.
+- Calculus handbook, chapter 4: [page 56](http://127.0.0.1:8765/calculus/calculus-handbook.pdf#page=56). The rules of indefinite integration, power rule first, on one page.
+- Calculus textbook, section 7.8, Improper integrals: [page 571](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=571). Where the section on integrals over an infinite range or with an infinite integrand begins, each defined as a limit.
 
 **Videos**
 

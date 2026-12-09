@@ -21,9 +21,9 @@ Artificial Intelligence, Large Language Models. It is one way of doing [[Fine-Tu
 
 **Textbooks**
 
-- AI engineering, chapter 7, LoRA: [pages 649 to 663](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=649). Works the parameter saving with numbers (a 9 × 9 matrix of 81 parameters against a 9 × 1 and a 1 × 9 factor of 18), gives the merged weight W′ = W + (α/r)W_AB, then configurations, serving many adapters, and QLoRA.
-- Hands-on large language models, chapter 12, LoRA: [pages 497 to 499](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=497). Rebuilds a 10 × 10 matrix from two smaller ones, 20 weights in place of 100, and why language models' low intrinsic dimension lets a small rank work.
-- Hands-on large language models, chapter 12, Instruction tuning with QLoRA: [pages 503 to 511](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=503). Fine-tunes TinyLlama in code with a 4-bit base and LoRA adapters, explains the rank r, lora_alpha and target_modules settings on page 507, and merges the adapter back on page 511.
+- AI engineering, chapter 7, LoRA: [pages 649 to 663](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=649). Works the parameter saving with numbers (a 9 × 9 matrix of 81 parameters against a 9 × 1 and a 1 × 9 factor of 18), gives the merged weight W′ = W + (α/r)W_AB, then configurations, serving many adapters, and QLoRA.
+- Hands-on large language models, chapter 12, LoRA: [pages 497 to 499](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=497). Rebuilds a 10 × 10 matrix from two smaller ones, 20 weights in place of 100, and why language models' low intrinsic dimension lets a small rank work.
+- Hands-on large language models, chapter 12, Instruction tuning with QLoRA: [pages 503 to 511](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=503). Fine-tunes TinyLlama in code with a 4-bit base and LoRA adapters, explains the rank r, lora_alpha and target_modules settings on page 507, and merges the adapter back on page 511.
 
 **Videos**
 

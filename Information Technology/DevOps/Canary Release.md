@@ -22,7 +22,7 @@ Information Technology, DevOps. A failed canary ends in a [[Rollback]], usually 
 **Textbooks**
 
 - System design big archive, How to Deploy Services: [pages 160 to 161](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=160). Services upgraded for a growing subset of users, cheaper than blue-green and easy to roll back, at the price of testing in production and watching the canary throughout.
-- Systems analysis and design, chapter 13, Selecting the Conversion Strategy: [pages 501 to 503](../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=501). Pilot conversion, the older organisational form: one location converted first as a test, the rest only if it succeeds, rated lower risk because a bug stays in the pilot.
+- Systems analysis and design, chapter 13, Selecting the Conversion Strategy: [pages 501 to 503](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=501). Pilot conversion, the older organisational form: one location converted first as a test, the rest only if it succeeds, rated lower risk because a bug stays in the pilot.
 
 **Videos**
 

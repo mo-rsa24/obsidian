@@ -21,8 +21,8 @@ Mathematics, Statistics. [[Probability Density Function]] is the curve a density
 
 **Textbooks**
 
-- Introduction to probability for data science, sections 3.2.4 to 3.2.5: [pages 129 to 136](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=129). Works a histogram of English letter frequencies and of N die throws approaching the PMF, then shows bins too wide and too narrow on 1,000 exponential draws, four bin-width rules (square root, Sturges, Rice, Scott) and a cross-validation score, with MATLAB and Python code.
-- Pattern recognition and machine learning, section 2.5: [pages 139 to 141](../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=139). The histogram as a density estimate, p_i = n_i / (N Δ_i), drawn for three bin widths on 50 points from a two-Gaussian mixture, and why it scales badly as the dimension grows.
+- Introduction to probability for data science, sections 3.2.4 to 3.2.5: [pages 129 to 136](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=129). Works a histogram of English letter frequencies and of N die throws approaching the PMF, then shows bins too wide and too narrow on 1,000 exponential draws, four bin-width rules (square root, Sturges, Rice, Scott) and a cross-validation score, with MATLAB and Python code.
+- Pattern recognition and machine learning, section 2.5: [pages 139 to 141](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=139). The histogram as a density estimate, p_i = n_i / (N Δ_i), drawn for three bin widths on 50 points from a two-Gaussian mixture, and why it scales badly as the dimension grows.
 
 **Videos**
 

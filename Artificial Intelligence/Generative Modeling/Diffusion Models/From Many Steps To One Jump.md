@@ -51,7 +51,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#One step, written as a recursion]] ➡️
 
-Textbook: [Understanding deep learning, section 18.2.1, the first two steps and the closed form, PDF p. 366](../../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=366)
+Textbook: [Understanding deep learning, section 18.2.1, the first two steps and the closed form, PDF p. 366](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=366)
 
 **The one jump**, also many steps to one jump: the state after steps $0$ to $t$ is drawn straight from the clean point as $\sqrt{\bar\alpha_t}\,x_0$ plus one Gaussian noise of variance $1 - \bar\alpha_t$, with no step in between. *Derived* in [[#How two steps become every step]].
 
@@ -208,7 +208,7 @@ Navigation: ⬅️ [[#One step, written as a recursion]] | 📋 [[#Table of cont
 
 Navigation: ⬅️ [[#Try the two steps yourself]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to see it]] ➡️
 
-Textbook: [Chan, Introduction to Probability for Data Science, an induction proof worked in full, PDF p. 25](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=25) · [Understanding deep learning, the same two steps as equations 18.4 to 18.6, PDF p. 366](../../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=366)
+Textbook: [Chan, Introduction to Probability for Data Science, an induction proof worked in full, PDF p. 25](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=25) · [Understanding deep learning, the same two steps as equations 18.4 to 18.6, PDF p. 366](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=366)
 
 **Two steps from any state $z$.** Put one step inside the next:
 
@@ -375,7 +375,7 @@ fig.savefig("forward-induction-shares-at-every-step.svg", format="svg", bbox_inc
 
 **How to read this.** Both x-axes are the code step $t$ of the 100-step cosine schedule. On the left the green area is the signal share $\bar\alpha_t$ and the orange area above it the noise share $1 - \bar\alpha_t$, so every vertical slice is exactly 1 tall; the dots are the six steps the table and the old drawn prompt used. On the right the y-axis is signal share plus noise variance: the orange line stays at 1 with the shrink, and the grey dashed line, with the old noise never shrunk, reaches 1.2085 at $t = 50$ and 7.8789 at $t = 99$.
 
-**The stack is one draw.** The induction leaves the noise as a stack of independent pieces whose variance totals $1 - \bar\alpha_t$. [[Sums Of Independent Gaussians#How the rule works|A sum of independent Gaussians]] is itself a Gaussian ([Chan's Theorem 5.12, PDF p. 299](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=299), and [Mathematics for machine learning, equation 6.78, PDF p. 207](../../../Mathematics/references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=207)), so the scaling rule run backwards writes the stack as one standard normal draw times its standard deviation:
+**The stack is one draw.** The induction leaves the noise as a stack of independent pieces whose variance totals $1 - \bar\alpha_t$. [[Sums Of Independent Gaussians#How the rule works|A sum of independent Gaussians]] is itself a Gaussian ([Chan's Theorem 5.12, PDF p. 299](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=299), and [Mathematics for machine learning, equation 6.78, PDF p. 207](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=207)), so the scaling rule run backwards writes the stack as one standard normal draw times its standard deviation:
 
 $$
 \boxed{

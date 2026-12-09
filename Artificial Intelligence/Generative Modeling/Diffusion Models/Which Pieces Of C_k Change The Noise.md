@@ -37,7 +37,7 @@ Stated claims: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#Removing each piece, drawn]] ➡️
 
-Textbook: [Whitney, Pre-Algebra handbook, multiplying and dividing fractions, PDF p. 25](../../../Mathematics/references/textbooks/general/pre-algebra-handbook.pdf#page=25)
+Textbook: [Whitney, Pre-Algebra handbook, multiplying and dividing fractions, PDF p. 25](http://127.0.0.1:8765/general/pre-algebra-handbook.pdf#page=25)
 
 Write $f(k) = \cos^2\theta_k$, so $C_k = f(k)/f(0)$:
 
@@ -55,7 +55,7 @@ $$
 1 - \underbrace{\frac{\textcolor{#2e7d32}{f(t+1)}}{\textcolor{#2e7d32}{f(t)}}}_{\text{numerators only}}
 $$
 
-**What the equation says.** $f(0)$ appears once on top and once underneath, and [dividing one fraction by another](../../../Mathematics/references/textbooks/general/pre-algebra-handbook.pdf#page=25) reduces a factor the two share, so it leaves every $\beta_t$ unchanged. Its one effect is $C_0 = f(0)/f(0) = 1$, and through $\bar\alpha_t = C_{t+1}$ the kept shares start from exactly 1. The scene [strikes the two 0.99984s out of β₅₀](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-normaliser-cancels) one step at a time.
+**What the equation says.** $f(0)$ appears once on top and once underneath, and [dividing one fraction by another](http://127.0.0.1:8765/general/pre-algebra-handbook.pdf#page=25) reduces a factor the two share, so it leaves every $\beta_t$ unchanged. Its one effect is $C_0 = f(0)/f(0) = 1$, and through $\bar\alpha_t = C_{t+1}$ the kept shares start from exactly 1. The scene [strikes the two 0.99984s out of β₅₀](https://claude.ai/artifact/X7QGLTxssbz41G7iTiRxC9#timetable-normaliser-cancels) one step at a time.
 
 **Why the ratio is there.** A ratio of two boundary values cancels the shared $f(0)$, and a difference would keep it. At step 50, $C_{50} - C_{51} = 0.0155790$ against $f(50) - f(51) = 0.0155765$, apart by the factor 1.00016, while $1 - C_{51}/C_{50}$ and $1 - f(51)/f(50)$ both give 0.031546.
 

@@ -25,7 +25,7 @@ Stated claims in this note: 2, each marked *stated* where it sits.
 
 **The rule in one line.** If $e_1$ and $e_2$ are independent draws from $\mathcal{N}(0, 1)$ and $a$, $b$ are fixed numbers, then $Z = a\,e_1 + b\,e_2$ is Gaussian with mean 0 and variance $a^2 + b^2$. So it can be replaced by one draw, $\sqrt{a^2 + b^2}\;\varepsilon$ with $\varepsilon \sim \mathcal{N}(0, 1)$. *Derived* in [[#How the rule works]].
 
-**Variances add, standard deviations do not.** $a = 3$, $b = 4$ gives variance 25 and [standard deviation](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=150) 5, where adding the standard deviations would give 7.
+**Variances add, standard deviations do not.** $a = 3$, $b = 4$ gives variance 25 and [standard deviation](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=150) 5, where adding the standard deviations would give 7.
 
 **Colours in this note.** <span style="color:#6a1b9a">**Purple is a unit draw, $e_1$, $e_2$ or $\varepsilon$**</span>, <span style="color:#ef6c00">**orange is a noise scale, $a$, $b$ or $\sqrt{a^2 + b^2}$**</span>, <span style="color:#2e7d32">**green is a kept signal share, $\alpha_t$ or $\bar\alpha_t$**</span>, and <span style="color:#c62828">**red is the cross term $2ab\,e_1 e_2$**</span>. The first three mean the same as in [[The Scaling Rule For Variance]] and on the one-expert rebuild's step 4 page.
 
@@ -77,7 +77,7 @@ $$
 
 ### The qualifier: independent
 
-**What the word means.** $e_2$ is drawn knowing nothing of $e_1$, so [the average of their product is the product of their averages](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=280), worked on dice in [[The Average Of A Product Of Independent Variables#What independence does to the average of a product]].
+**What the word means.** $e_2$ is drawn knowing nothing of $e_1$, so [the average of their product is the product of their averages](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=280), worked on dice in [[The Average Of A Product Of Independent Variables#What independence does to the average of a product]].
 
 $$
 \underbrace{\mathbb{E}[\textcolor{#6a1b9a}{e_1}\,\textcolor{#6a1b9a}{e_2}]}_{\text{average of the product}}
@@ -200,9 +200,9 @@ Navigation: ⬅️ [[#The form of the rule]] | 📋 [[#Table of contents|TOC]] |
 
 Navigation: ⬅️ [[#Try the rule yourself]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to combine noises]] ➡️
 
-Textbook: [mathematics for machine learning, section 6.4.5, p. 200](../../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=200) for $V[x + y] = V[x] + V[y]$ when $x$ and $y$ are independent, and [probability for data science, Theorem 5.12, p. 299](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=299) for the sum of two Gaussians being Gaussian.
+Textbook: [mathematics for machine learning, section 6.4.5, p. 200](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=200) for $V[x + y] = V[x] + V[y]$ when $x$ and $y$ are independent, and [probability for data science, Theorem 5.12, p. 299](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=299) for the sum of two Gaussians being Gaussian.
 
-**The mean first.** Set up $Z = a\,e_1 + b\,e_2$ with $a$, $b$ fixed and $e_1$, $e_2$ independent standard normals. By [linearity of expectation](../../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=66), and each $e_k$ having mean 0, $\mathbb{E}[Z] = a\,\mathbb{E}[e_1] + b\,\mathbb{E}[e_2] = 0$.
+**The mean first.** Set up $Z = a\,e_1 + b\,e_2$ with $a$, $b$ fixed and $e_1$, $e_2$ independent standard normals. By [linearity of expectation](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=66), and each $e_k$ having mean 0, $\mathbb{E}[Z] = a\,\mathbb{E}[e_1] + b\,\mathbb{E}[e_2] = 0$.
 
 **Then the variance, in one line.** $\operatorname{Var}(Z) = \mathbb{E}[Z^2] - (\mathbb{E}[Z])^2 = a^2 + b^2$. Taken apart, one move per brace:
 
@@ -224,7 +224,7 @@ $$
 \end{aligned}
 $$
 
-**The rules each brace uses.** [The variance is the second moment minus the squared mean](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=200). The multiplying out is the [perfect square](../../../references/textbooks/algebra/algebra-handbook.pdf#page=66) $(x + y)^2 = x^2 + 2xy + y^2$. A standard normal has mean 0 and variance 1, so its second moment is $\mathbb{E}[e_k^2] = 1$, and for independent draws [the expectation of a product is the product of the expectations](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=280).
+**The rules each brace uses.** [The variance is the second moment minus the squared mean](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=200). The multiplying out is the [perfect square](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=66) $(x + y)^2 = x^2 + 2xy + y^2$. A standard normal has mean 0 and variance 1, so its second moment is $\mathbb{E}[e_k^2] = 1$, and for independent draws [the expectation of a product is the product of the expectations](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=280).
 
 $$
 \boxed{\operatorname{Var}(\textcolor{#ef6c00}{a}\,\textcolor{#6a1b9a}{e_1} + \textcolor{#ef6c00}{b}\,\textcolor{#6a1b9a}{e_2}) = \textcolor{#ef6c00}{a}^2 + \textcolor{#ef6c00}{b}^2}
@@ -246,7 +246,7 @@ $$
 
 **The shape is a separate step.** The moves above give the variance of any sum of independent zero-mean, unit-variance draws, Gaussian or not. That the sum is still a bell, so one draw $\sqrt{a^2 + b^2}\,\varepsilon$ can replace it, needs Gaussian inputs.
 
-**How the shape is shown.** The [chapter 9.1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/09-the-forward-process-by-hand.md#91-independent-gaussian-noises-add-their-variances) derivation does it in steps 5 to 7 with the [[Moment Generating Function#What the fingerprint is|moment generating function]], $\mathbb{E}[e^{\lambda e_1}] = e^{\lambda^2/2}$ by [completing the square](../../../references/textbooks/algebra/algebra-handbook.pdf#page=74) in the exponent. The textbook's Theorem 5.12 does it by convolution. *Derived* in [[Moment Generating Function#The fingerprint of a sum is the product]]; *cited:* Theorem 5.12, in the textbook line above.
+**How the shape is shown.** The [chapter 9.1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/09-the-forward-process-by-hand.md#91-independent-gaussian-noises-add-their-variances) derivation does it in steps 5 to 7 with the [[Moment Generating Function#What the fingerprint is|moment generating function]], $\mathbb{E}[e^{\lambda e_1}] = e^{\lambda^2/2}$ by [completing the square](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=74) in the exponent. The textbook's Theorem 5.12 does it by convolution. *Derived* in [[Moment Generating Function#The fingerprint of a sum is the product]]; *cited:* Theorem 5.12, in the textbook line above.
 
 **Two coins show where the two rules part.** Their sum has variance $1 + 1 = 2$, as the moves say, but it only takes the values $-2$, 0 and 2, so it is not $\mathcal{N}(0, 2)$. Its moment generating function at $\lambda = 1$ is $\cosh(1)^2 = 2.381098$, against $e^{1} = 2.718282$ for $\mathcal{N}(0, 2)$, run in [[Moment Generating Function#Where variance cannot tell two shapes apart]].
 
@@ -359,7 +359,7 @@ $$
 
 **What changes.** Reuse the draw and $\rho = 1$, so the cross term adds $2ab$ and the standard deviations add like lengths laid end to end. With fresh draws $\rho = 0$, and they add like the legs of a right triangle.
 
-**Why the triangle is exact.** The variance $a^2 + b^2 + 2ab\rho$ of [[#Other ways to combine noises|correlated noises]] has the form of the law of cosines with $\rho$ as the cosine of the angle between the two noises. Independence makes that angle 90°, and the length of the long side is then the [Pythagorean theorem's](../../../references/textbooks/geometry/geometry-handbook.pdf#page=80) $\sqrt{a^2 + b^2}$. *Derived.*
+**Why the triangle is exact.** The variance $a^2 + b^2 + 2ab\rho$ of [[#Other ways to combine noises|correlated noises]] has the form of the law of cosines with $\rho$ as the cosine of the angle between the two noises. Independence makes that angle 90°, and the length of the long side is then the [Pythagorean theorem's](http://127.0.0.1:8765/geometry/geometry-handbook.pdf#page=80) $\sqrt{a^2 + b^2}$. *Derived.*
 
 **The picture.** Both triangles, fresh and reused, are drawn on the schedule's weights in [[Running Sums Of Independent Gaussians#Standard deviations add like legs]]: a right angle gives 0.8283, the legs laid end to end give 1.1277.
 
@@ -367,7 +367,7 @@ $$
 
 Navigation: ⬅️ [[#How the rule works]] | 📋 [[#Table of contents|TOC]] | [[#Why the rule matters]] ➡️
 
-**Correlated noises.** When the draws are not independent, the expectation step keeps $\mathbb{E}[e_1 e_2]$, which for unit-variance, zero-mean draws is their [covariance](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=278) $\rho$, and the variance is $a^2 + b^2 + 2ab\rho$. Independence is $\rho = 0$, and the reused draw is $\rho = 1$. *Derived* from the expectation and independence moves of [[#How the rule works]]; the textbook's Theorem 5.4 on that page states $\operatorname{Var}[X + Y] = \operatorname{Var}[X] + 2\operatorname{Cov}(X, Y) + \operatorname{Var}[Y]$.
+**Correlated noises.** When the draws are not independent, the expectation step keeps $\mathbb{E}[e_1 e_2]$, which for unit-variance, zero-mean draws is their [covariance](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=278) $\rho$, and the variance is $a^2 + b^2 + 2ab\rho$. Independence is $\rho = 0$, and the reused draw is $\rho = 1$. *Derived* from the expectation and independence moves of [[#How the rule works]]; the textbook's Theorem 5.4 on that page states $\operatorname{Var}[X + Y] = \operatorname{Var}[X] + 2\operatorname{Cov}(X, Y) + \operatorname{Var}[Y]$.
 
 **Many noises at once.** For $n$ independent unit draws, $\operatorname{Var}\big(\sum_k c_k e_k\big) = \sum_k c_k^2$, by the same moves with every cross term zero. *Derived.* This is the step the forward process repeats when it collapses $t$ steps into one.
 

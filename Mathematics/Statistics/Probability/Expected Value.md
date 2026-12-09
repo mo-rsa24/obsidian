@@ -23,11 +23,11 @@ Mathematics, Statistics, Probability. Two of its rules already have notes: [[Sca
 
 **Textbooks**
 
-- Introduction to probability for data science, section 3.4: [pages 141 to 151](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=141). Works with numbers: E[X] = Σ x p(x) and why it equals a dataset's average once repeated values are binned (pages 141 to 142), then its properties, worked on coins and dice, and the variance shortcut (page 151).
-- Introduction to statistics (Wits lecture notes), section 4.2.3: [pages 81 to 82](../../references/textbooks/statistics/introduction-to-statistics.pdf#page=81). The expected value of a discrete random variable as the mean over many trials, with E[X] and Var[X] worked for the chapter's example (Example 4.2).
-- Introduction to probability for data science, section 4.2: [pages 196 to 200](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=196). The integral definition for a continuous variable, with uniform and exponential worked examples (pages 196 to 197), then moments and variance.
-- Mathematics for machine learning, section 6.4.1: [pages 193 to 194](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=193). The expected value of a function of a random variable (Definition 6.3), and the mean as the expected value of the variable itself.
-- Understanding deep learning, appendix C.2: [pages 466 to 469](../../references/textbooks/machine-learning/understanding-deep-learning.pdf#page=466). The expectation of a function under a distribution (equation C.8), the rules for manipulating expectations, the mean, the variance identity and standardisation.
+- Introduction to probability for data science, section 3.4: [pages 141 to 151](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=141). Works with numbers: E[X] = Σ x p(x) and why it equals a dataset's average once repeated values are binned (pages 141 to 142), then its properties, worked on coins and dice, and the variance shortcut (page 151).
+- Introduction to statistics (Wits lecture notes), section 4.2.3: [pages 81 to 82](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=81). The expected value of a discrete random variable as the mean over many trials, with E[X] and Var[X] worked for the chapter's example (Example 4.2).
+- Introduction to probability for data science, section 4.2: [pages 196 to 200](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=196). The integral definition for a continuous variable, with uniform and exponential worked examples (pages 196 to 197), then moments and variance.
+- Mathematics for machine learning, section 6.4.1: [pages 193 to 194](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=193). The expected value of a function of a random variable (Definition 6.3), and the mean as the expected value of the variable itself.
+- Understanding deep learning, appendix C.2: [pages 466 to 469](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=466). The expectation of a function under a distribution (equation C.8), the rules for manipulating expectations, the mean, the variance identity and standardisation.
 
 **Videos**
 

@@ -77,7 +77,7 @@ Colour and shape each have 1,000 prompts: 800 follow the template "a {adj} {noun
 
 - [Journey chapter 3, the T2I-CompBench section](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/textbook/03-blip-vqa.md#t2i-compbench-colour-and-shape), deep-learning/diffusion-models, plan folder 12: the eight sub-categories and which use BLIP-VQA.
 - [Journey plan 4, run one T2I-CompBench++ category and place our pairs](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/plans/04-t2i-compbench-a-fixed-prompt-set-per-category.md): the sitting that runs it.
-- The T2I-CompBench++ paper, [page 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=3) for the prompt counts and [page 6](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6) for the scorers.
+- The T2I-CompBench++ paper, [page 3](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=3) for the prompt counts and [page 6](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6) for the scorers.
 
 **Applied in.** The research project's colour and shape columns in its main tables use BLIP-VQA, and its table R14 names two T2I-CompBench columns (spatial and complex) that use other scorers. In words only.
 

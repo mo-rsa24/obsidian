@@ -22,7 +22,7 @@ Information Technology, System Design. A worker acknowledges each message it tak
 
 **Textbooks**
 
-- System design interview, chapter 10, Design a notification system, reliability: [page 160](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=160). Works the consequence of redelivery: a notification can arrive twice, so each event's ID is checked against those already seen and a repeat is discarded.
+- System design interview, chapter 10, Design a notification system, reliability: [page 160](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=160). Works the consequence of redelivery: a notification can arrive twice, so each event's ID is checked against those already seen and a repeat is discarded.
 - System design big archive, Apache Kafka vs. RabbitMQ: [pages 419 to 420](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=419). RabbitMQ deletes a message once it is acknowledged, while Kafka keeps it until retention expires and each consumer tracks its own offset.
 
 **Videos**

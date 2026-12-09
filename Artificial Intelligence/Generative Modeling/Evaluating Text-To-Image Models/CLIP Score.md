@@ -55,7 +55,7 @@ Navigation: 📋 [TOC](#table-of-contents) | [How the number is made](#how-the-n
 
 **The consequence.** Because the two arrows come from separate encoders, the prompt cannot tell the model where to look in the picture. They meet only at the end *(cited: journey chapter 1)*.
 
-Textbook: [Linear algebra textbook, the cosine, p. 159](../../../Mathematics/references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=159)
+Textbook: [Linear algebra textbook, the cosine, p. 159](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=159)
 
 ## How the number is made
 
@@ -141,7 +141,7 @@ Navigation: ⬅️ [What goes in and how to read the number](#what-goes-in-and-h
 - [Journey chapter 1, CLIP score](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/textbook/01-clip-score.md#how-the-number-is-made), deep-learning/diffusion-models, plan folder 12: the arrow picture, the equation, the probe pair and the reading ruler.
 - [Journey plan 1, run CLIP score and say what it cannot tell apart](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/plans/01-clip-score-and-what-it-cannot-tell-apart.md): the sitting that runs it.
 - [Chapter 5, the four side by side](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/textbook/05-the-four-side-by-side.md#side-by-side): where the number sits against the other three.
-- The CLIP paper, [page 2](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=2) and [page 19](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=19).
+- The CLIP paper, [page 2](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=2) and [page 19](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=19).
 
 **Applied in.** The research project's paper-review tables R1, R3 and R5 carry this column, reported with no verdict because the verdict rests on [[BLIP-VQA]]. Where: the review protocol's "The scorers" section, in words only.
 

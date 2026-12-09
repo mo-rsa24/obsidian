@@ -10,7 +10,7 @@ sources:
 
 Up: [[Sequences And Series]] · [[The Limit That Defines E]] ➡️
 
-Mathematics, Calculus, Sequences And Series. Needs: [[The Exponent Rules]], what a [factorial](../../references/textbooks/calculus/calculus-textbook.pdf#page=627) is ($4! = 1 \cdot 2 \cdot 3 \cdot 4 = 24$, and $0! = 1$), and the [natural log](../../references/textbooks/algebra/algebra-handbook.pdf#page=111) as the power you raise e to.
+Mathematics, Calculus, Sequences And Series. Needs: [[The Exponent Rules]], what a [factorial](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=627) is ($4! = 1 \cdot 2 \cdot 3 \cdot 4 = 24$, and $0! = 1$), and the [natural log](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=111) as the power you raise e to.
 
 > [!warning] Unfinished
 > - The three drawn pictures (the form, the mechanism, the deep-dive sheet) are waiting: prompts 1 to 3 in the vault's `.prompts/Maclaurin Series.md`, for `render-diagrams` to draw.
@@ -39,9 +39,9 @@ Claims marked stated: 1.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#The series for e^x]] ➡️
 
-Textbook: [calculus textbook, Definition 9.8.1, p. 684](../../references/textbooks/calculus/calculus-textbook.pdf#page=684).
+Textbook: [calculus textbook, Definition 9.8.1, p. 684](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=684).
 
-**Maclaurin series**, also the Taylor series about 0: the polynomial whose value, slope, bend and every higher rate of change at $x = 0$ all match the function's. Its $k$-th term is the function's $k$-th [derivative](../../references/textbooks/calculus/calculus-textbook.pdf#page=217) at 0, divided by $k!$, times $x^k$. Stopping after the $x^n$ term gives the **partial sum through $n$**, the Maclaurin polynomial of degree $n$.
+**Maclaurin series**, also the Taylor series about 0: the polynomial whose value, slope, bend and every higher rate of change at $x = 0$ all match the function's. Its $k$-th term is the function's $k$-th [derivative](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=217) at 0, divided by $k!$, times $x^k$. Stopping after the $x^n$ term gives the **partial sum through $n$**, the Maclaurin polynomial of degree $n$.
 
 ```text
 f(x) = f(0) + f'(0) x + f''(0)/2! x^2 + f'''(0)/3! x^3 + ... + f^(k)(0)/k! x^k + ...
@@ -57,7 +57,7 @@ partial sum through n: stop after the x^n term
 
 Navigation: ⬅️ [[#The form of a Maclaurin series]] | 📋 [[#Table of contents|TOC]] | [[#The series for cosh x]] ➡️
 
-Textbook: [calculus textbook, Example 2 of section 9.7, p. 675](../../references/textbooks/calculus/calculus-textbook.pdf#page=675), where the coefficients are found, and [Example 1(a), p. 684](../../references/textbooks/calculus/calculus-textbook.pdf#page=684), where the series is named.
+Textbook: [calculus textbook, Example 2 of section 9.7, p. 675](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=675), where the coefficients are found, and [Example 1(a), p. 684](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=684), where the series is named.
 
 ### What the e^x series is and why it is here
 
@@ -67,7 +67,7 @@ The number e raised to any power is a sum: 1, plus the power, plus the power squ
 
 $$e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \frac{x^4}{4!} + \cdots = \sum_{k=0}^{\infty} \frac{x^k}{k!}$$
 
-Every derivative of $e^x$ is $e^x$, and $e^0 = 1$, so $f^{(k)}(0) = 1$ for every $k$ and the form gives the coefficient $1/k!$. *Derived*, and *cited* on p. 675. The sum equals $e^x$ for every real $x$, not only small ones. *Cited:* [Example 3 of section 9.9, p. 696](../../references/textbooks/calculus/calculus-textbook.pdf#page=696).
+Every derivative of $e^x$ is $e^x$, and $e^0 = 1$, so $f^{(k)}(0) = 1$ for every $k$ and the form gives the coefficient $1/k!$. *Derived*, and *cited* on p. 675. The sum equals $e^x$ for every real $x$, not only small ones. *Cited:* [Example 3 of section 9.9, p. 696](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=696).
 
 ### e^x worked at x = 0.5
 
@@ -82,7 +82,7 @@ Each term is the previous one times $x/k$, so nothing past a multiplication and 
 | 4 | 0.0625 | 24 | $0.020833 \times 0.5/4 = 0.002604$ | 1.648438 |
 | 5 | 0.03125 | 120 | $0.002604 \times 0.5/5 = 0.000260$ | 1.648698 |
 
-Against $e^{0.5} = 1.648721$, the partial sum through $k = 5$ is short by 0.000023. The next term, $0.5^6/6! = 0.015625/720 = 0.0000217$, is about that size. The [Remainder Estimation Theorem](../../references/textbooks/calculus/calculus-textbook.pdf#page=679), applied to $e^x$ on [p. 696](../../references/textbooks/calculus/calculus-textbook.pdf#page=696), bounds the shortfall by $e^{0.5} \times 0.0000217 = 0.0000358$. *Shown* by markers 1 and 2 of the run, and *cited* for the bound.
+Against $e^{0.5} = 1.648721$, the partial sum through $k = 5$ is short by 0.000023. The next term, $0.5^6/6! = 0.015625/720 = 0.0000217$, is about that size. The [Remainder Estimation Theorem](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=679), applied to $e^x$ on [p. 696](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=696), bounds the shortfall by $e^{0.5} \times 0.0000217 = 0.0000358$. *Shown* by markers 1 and 2 of the run, and *cited* for the bound.
 
 ### The method for e^x, step by step
 
@@ -95,24 +95,24 @@ Against $e^{0.5} = 1.648721$, the partial sum through $k = 5$ is short by 0.0000
 **Redo it on new numbers.** Find $e^1$ through $k = 9$, and $e^{-0.5}$ through $k = 5$.
 
 > [!example]- Answers, with every value
-> - $e^1$: partial sums 1.000000, 2.000000, 2.500000, 2.666667, 2.708333, 2.716667, 2.718056, 2.718254, 2.718279, 2.718282. The last one is e to six places, the textbook's ten-term value on [p. 697](../../references/textbooks/calculus/calculus-textbook.pdf#page=697).
+> - $e^1$: partial sums 1.000000, 2.000000, 2.500000, 2.666667, 2.708333, 2.716667, 2.718056, 2.718254, 2.718279, 2.718282. The last one is e to six places, the textbook's ten-term value on [p. 697](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=697).
 > - $e^{-0.5}$: the terms alternate in sign, $1, -0.5, 0.125, -0.020833, 0.002604, -0.000260$, so the partial sums 1.000000, 0.500000, 0.625000, 0.604167, 0.606771, 0.606510 land either side of $e^{-0.5} = 0.606531$.
 
 ### Where the e^x series goes wrong: leaving off the factorials
 
 Dividing by $k$ in place of $k!$ gives $1 + 0.5 + \frac{0.25}{2} + \frac{0.125}{3} + \frac{0.0625}{4} + \frac{0.03125}{5} = 1 + 0.5 + 0.125 + 0.041667 + 0.015625 + 0.00625 = 1.688542$, which is 0.039821 above $e^{0.5} = 1.648721$. *Shown* by marker 3.
 
-More terms do not rescue it. The terms $\frac{x^k}{k}$ for $k \ge 1$ are the series of $-\log(1 - x)$ ([equation (11) on p. 697](../../references/textbooks/calculus/calculus-textbook.pdf#page=697) with its signs flipped), so the slip adds up toward $1 - \log 0.5 = 1.693147$, a different number. The tell is how slowly the terms shrink: the fifth is 0.00625, 24 times the right 0.000260, because $5! = 120$ is 24 times 5.
+More terms do not rescue it. The terms $\frac{x^k}{k}$ for $k \ge 1$ are the series of $-\log(1 - x)$ ([equation (11) on p. 697](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=697) with its signs flipped), so the slip adds up toward $1 - \log 0.5 = 1.693147$, a different number. The tell is how slowly the terms shrink: the fifth is 0.00625, 24 times the right 0.000260, because $5! = 120$ is 24 times 5.
 
 ### Check the e^x series
 
-Two routes. The run puts the partial sum beside `math.exp(0.5)` (markers 1 and 2). The second script adds ten terms at $x = 1$ and prints 2.718282, equal to `math.e` (marker 1 of the second run) and to the textbook's 2.71828 on [p. 697](../../references/textbooks/calculus/calculus-textbook.pdf#page=697). *Shown* and *cited*.
+Two routes. The run puts the partial sum beside `math.exp(0.5)` (markers 1 and 2). The second script adds ten terms at $x = 1$ and prints 2.718282, equal to `math.e` (marker 1 of the second run) and to the textbook's 2.71828 on [p. 697](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=697). *Shown* and *cited*.
 
 ## The series for cosh x
 
 Navigation: ⬅️ [[#The series for e^x]] | 📋 [[#Table of contents|TOC]] | [[#The series for log(1 + y), and log cosh composed from it]] ➡️
 
-Textbook: [calculus textbook, Definition 6.9.1 of the hyperbolic functions, p. 498](../../references/textbooks/calculus/calculus-textbook.pdf#page=498).
+Textbook: [calculus textbook, Definition 6.9.1 of the hyperbolic functions, p. 498](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=498).
 
 ### What the cosh series is and why it is here
 
@@ -153,7 +153,7 @@ The surviving terms are $\frac{0.25}{2} = 0.125$, $\frac{0.0625}{24} = 0.0026041
 
 ### Where the cosh series goes wrong: the cosine's signs
 
-The cosine has a series with the same powers and alternating signs, $1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots$ ([p. 684, Example 1(c)](../../references/textbooks/calculus/calculus-textbook.pdf#page=684)). Borrowing those signs gives $1 - 0.125 + 0.002604 = 0.87760417$ at $x = 0.5$, which is $\cos 0.5 = 0.877583$ to four places and nowhere near $\cosh 0.5 = 1.12762597$. *Shown* by marker 6.
+The cosine has a series with the same powers and alternating signs, $1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots$ ([p. 684, Example 1(c)](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=684)). Borrowing those signs gives $1 - 0.125 + 0.002604 = 0.87760417$ at $x = 0.5$, which is $\cos 0.5 = 0.877583$ to four places and nowhere near $\cosh 0.5 = 1.12762597$. *Shown* by marker 6.
 
 The tell is the value below 1. The average of $e^{x}$ and $e^{-x}$ is the average of a positive number and its reciprocal, and that is never below their [[Arithmetic And Geometric Mean#What it is and why it is here|geometric mean]], $\sqrt{e^x e^{-x}} = 1$. So $\cosh x \ge 1$ for every $x$, and any partial sum that drops below 1 has a wrong sign in it. *Derived.*
 
@@ -165,7 +165,7 @@ The second script prints the term-by-term table above (markers 2 and 3 there): e
 
 Navigation: ⬅️ [[#The series for cosh x]] | 📋 [[#Table of contents|TOC]] | [[#Check the series with the scripts]] ➡️
 
-Textbook: [calculus textbook, equation (10), p. 697](../../references/textbooks/calculus/calculus-textbook.pdf#page=697), and the same step to two terms inside [Chan's proof of the central limit theorem, p. 390](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=390).
+Textbook: [calculus textbook, equation (10), p. 697](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=697), and the same step to two terms inside [Chan's proof of the central limit theorem, p. 390](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=390).
 
 ### What the log series is and why it is here
 
@@ -361,7 +361,7 @@ Navigation: ⬅️ [[#Reading the series output]] | 📋 [[#Table of contents|TO
 
 **Substitute into a known series.** Putting $-x$ into $e^x$ gave $e^{-x}$, and putting $\frac{\lambda^2}{2}$ into $e^x$ gives the standard normal's fingerprint as a series ([[Moment Generating Function#Why it is called moment generating]]). It wins whenever the function is a known one evaluated at something else.
 
-**Expand about another point.** A Taylor series about $x_0 \ne 0$ ([p. 684, formula (1)](../../references/textbooks/calculus/calculus-textbook.pdf#page=684)) is the route when $x$ is far from 0, for example $\log(1 + y)$ at $y = 2$, where the series about 0 does not converge.
+**Expand about another point.** A Taylor series about $x_0 \ne 0$ ([p. 684, formula (1)](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=684)) is the route when $x$ is far from 0, for example $\log(1 + y)$ at $y = 2$, where the series about 0 does not converge.
 
 ## Why the series matter
 

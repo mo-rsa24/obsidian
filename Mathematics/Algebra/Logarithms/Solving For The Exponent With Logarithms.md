@@ -51,7 +51,7 @@ where $\delta$ is the chance you accept of the bound being wrong. This note take
 1. Start from the requirement: $1 - \delta^{1/n} \le \alpha$.
 2. Add $\delta^{1/n}$ to both sides and subtract $\alpha$ from both sides: $1 - \alpha \le \delta^{1/n}$.
 3. Raise both sides to the power $n$. Both sides are positive, and a positive power keeps the order (stated; see the check below for numbers), so $(1-\alpha)^n \le \left(\delta^{1/n}\right)^n$.
-4. The right side is $\delta^{(1/n)\cdot n} = \delta^1$ by the power-of-a-power rule ([exponent rules, handbook p. 109](../../references/textbooks/algebra/algebra-handbook.pdf#page=109)).
+4. The right side is $\delta^{(1/n)\cdot n} = \delta^1$ by the power-of-a-power rule ([exponent rules, handbook p. 109](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109)).
 
 $$
 (1-\alpha)^n \le \delta
@@ -65,7 +65,7 @@ Read it in words: the chance that $n$ rows all agree, when the true disagreement
 
 Navigation: ⬅️ [[#The question: how many clean rows]] | 📋 [[#Table of contents]] | [[#The other route: the power one over n]] ➡️
 
-Textbook: [Algebra handbook, ch. 15, p. 125, solving exponential equations](../../references/textbooks/algebra/algebra-handbook.pdf#page=125), with [log rules, p. 110](../../references/textbooks/algebra/algebra-handbook.pdf#page=110), [e and the natural log, p. 111](../../references/textbooks/algebra/algebra-handbook.pdf#page=111) and [multiplying or dividing an inequality by a negative number, ch. 7, p. 42](../../references/textbooks/algebra/algebra-handbook.pdf#page=42).
+Textbook: [Algebra handbook, ch. 15, p. 125, solving exponential equations](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=125), with [log rules, p. 110](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110), [e and the natural log, p. 111](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=111) and [multiplying or dividing an inequality by a negative number, ch. 7, p. 42](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=42).
 
 **To solve $(1-\alpha)^n \le \delta$ for $n$, take the natural log of both sides, bring $n$ down with the power rule, and divide by $\ln(1-\alpha)$, flipping the sign because that number is negative.** The handbook's page 125 shows the same method (isolate the exponential term, take logs, solve what remains) on equations whose answers are whole numbers. It does not cover an inequality, a negative log, a fractional answer or rounding, which the steps below add.
 
@@ -268,7 +268,7 @@ failure 2: rounding to the nearest whole row (alpha 0.20)
 
 Navigation: ⬅️ [[#Check: loop n upward]] | 📋 [[#Table of contents]] | [[#Taught in, applied in]] ➡️
 
-**Take the log in the base of the exponent.** The handbook's page 125 says to use the base that appears in the exponential. Here that is base 0.9, written $\log_{0.9}$. A log with a base below 1 is a decreasing function, so taking it flips the inequality at that step: $0.9^n \le 0.1$ becomes $n \ge \log_{0.9} 0.1$ (stated). Converting form ([handbook p. 113](../../references/textbooks/algebra/algebra-handbook.pdf#page=113)) and the change of base ([p. 110](../../references/textbooks/algebra/algebra-handbook.pdf#page=110)) give $\log_{0.9} 0.1 = \ln 0.1 / \ln 0.9 = 21.854$, the same number. The flip moved from the division to the log, and still happens once.
+**Take the log in the base of the exponent.** The handbook's page 125 says to use the base that appears in the exponential. Here that is base 0.9, written $\log_{0.9}$. A log with a base below 1 is a decreasing function, so taking it flips the inequality at that step: $0.9^n \le 0.1$ becomes $n \ge \log_{0.9} 0.1$ (stated). Converting form ([handbook p. 113](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=113)) and the change of base ([p. 110](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110)) give $\log_{0.9} 0.1 = \ln 0.1 / \ln 0.9 = 21.854$, the same number. The flip moved from the division to the log, and still happens once.
 
 **Try values.** The loop above. It needs no logs and scales badly only when $n$ is in the millions.
 

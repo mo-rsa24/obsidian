@@ -23,10 +23,10 @@ Artificial Intelligence, Generative Modeling. The composition notes use the word
 
 **Textbooks**
 
-- The little book of generative AI foundations, section 6.1.1: [pages 114 to 115](../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=114). Defines s(x) = ∇ₓ log p(x) as a drift field, works the Gaussian's −(x − µ)/σ² and −Σ⁻¹(x − µ), and draws the field of a two-component mixture (Figure 6.1).
-- Deep learning textbook, section 18.4: [pages 633 to 635](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=633). Names the score and the score-matching loss that compares model and data scores without ever estimating the normalising constant Z.
-- Probabilistic machine learning: advanced topics, section 24.3: [pages 879 to 882](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=879). Separates the Stein score ∇ₓ log p from the Fisher score ∇_θ log p, shows an energy model's score is −∇ₓE_θ(x), and builds score matching on it.
-- The little book of generative AI foundations, section 8.4: [pages 177 to 180](../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=177). Why the score ignores the partition function, since ∇ₓ log Z_θ = 0, and score matching as learning an energy's gradient.
+- The little book of generative AI foundations, section 6.1.1: [pages 114 to 115](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=114). Defines s(x) = ∇ₓ log p(x) as a drift field, works the Gaussian's −(x − µ)/σ² and −Σ⁻¹(x − µ), and draws the field of a two-component mixture (Figure 6.1).
+- Deep learning textbook, section 18.4: [pages 633 to 635](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=633). Names the score and the score-matching loss that compares model and data scores without ever estimating the normalising constant Z.
+- Probabilistic machine learning: advanced topics, section 24.3: [pages 879 to 882](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=879). Separates the Stein score ∇ₓ log p from the Fisher score ∇_θ log p, shows an energy model's score is −∇ₓE_θ(x), and builds score matching on it.
+- The little book of generative AI foundations, section 8.4: [pages 177 to 180](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=177). Why the score ignores the partition function, since ∇ₓ log Z_θ = 0, and score matching as learning an energy's gradient.
 - Principles and practice of deep representation learning, section 3.2.1, Tweedie's formula: [pages 126 to 127](../../Mathematics/references/textbooks/machine-learning/deep-representation-learning.pdf#page=126). Proves E[x | x_t] = x_t + t²∇log p_t(x_t) by differentiating the noised density under the integral, so the score is the denoiser's residual divided by t², and figure 3.4 draws that residual pointing at the modes of a Gaussian mixture.
 
 **Videos**
@@ -38,8 +38,8 @@ Artificial Intelligence, Generative Modeling. The composition notes use the word
 
 **Papers**
 
-- Chan 2024, Tutorial on diffusion models for imaging and vision: [pages 48 to 49](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=48). Defines the Stein score, separates it from the score in θ, works Gaussian and mixture examples, and reads the arrows on a contour plot as the drift.
-- Chan 2024, the same tutorial: [page 51](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=51). Denoising score matching: s_θ(x + σz) is trained to equal −z/σ, so estimating the score is denoising (Theorem 3.3).
+- Chan 2024, Tutorial on diffusion models for imaging and vision: [pages 48 to 49](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=48). Defines the Stein score, separates it from the score in θ, works Gaussian and mixture examples, and reads the arrows on a contour plot as the drift.
+- Chan 2024, the same tutorial: [page 51](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=51). Denoising score matching: s_θ(x + σz) is trained to equal −z/σ, so estimating the score is denoising (Theorem 3.3).
 
 **Our plans and chapters**
 

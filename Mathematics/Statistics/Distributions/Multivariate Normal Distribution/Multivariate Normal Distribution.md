@@ -22,7 +22,7 @@ Mathematics, Statistics, Distributions. Needs: the one-dimensional normal densit
 > [!warning] Unfinished
 > - Only the diagonal case has a note yet. A full covariance, with the coordinates correlated, waits for a walk that uses one.
 
-**A multivariate normal is a bell over many coordinates at once, set by a mean vector $\mu$ and [a covariance matrix](../../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=196) $\Sigma$.** In $d$ dimensions its density at a point $x$ is
+**A multivariate normal is a bell over many coordinates at once, set by a mean vector $\mu$ and [a covariance matrix](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=196) $\Sigma$.** In $d$ dimensions its density at a point $x$ is
 
 $$
 \mathcal{N}(x; \mu, \Sigma) = \frac{1}{(2\pi)^{d/2} \det(\Sigma)^{1/2}} \exp\!\left( -\tfrac{1}{2} (x - \mu)^\top \Sigma^{-1} (x - \mu) \right).
@@ -64,13 +64,13 @@ Read them in this order.
 
 **Textbooks**
 
-- Introduction to probability for data science, section 4.6: [pages 227 to 238](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=227). The one-dimensional Gaussian random variable: its density with plots of μ and σ moving and widening the curve (page 228), the standard CDF Φ (page 230), and any Gaussian's probabilities through Φ, in Python.
-- Introduction to probability for data science, section 5.6: [pages 306 to 307](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=306). The d-dimensional Gaussian density with Σ⁻¹, its mean vector and covariance, and the diagonal covariance that independent coordinates give.
-- Mathematics for machine learning, section 6.5: [pages 203 to 210](../../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=203). The univariate and multivariate densities (equations 6.62 and 6.63, page 204) drawn with 100 samples, then marginals and conditionals, products, sums and linear maps, and sampling.
-- Understanding deep learning, appendix C.3: [pages 470 to 471](../../../references/textbooks/machine-learning/understanding-deep-learning.pdf#page=470). The univariate density (equation C.21) and bivariate contours for spherical, diagonal and full covariance.
-- Deep learning textbook, section 3.9.3: [pages 79 to 80](../../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=79). The density with its two parameters, the bell curve drawn with its peak and inflection points, and why the normal is the default choice.
-- Computer vision textbook, sections 5 and 5.1, Types of covariance matrix: [pages 71 to 72](../../../references/textbooks/computer-vision/computer-vision-textbook.pdf#page=71). Spherical, diagonal and full covariances side by side (equation 5.3, figure 5.1): a spherical covariance is a multiple of the identity, its coordinates are independent, and its contours are circles.
-- Probabilistic machine learning: an introduction, section 3.2.1: [pages 106 to 107](../../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=106). Surface and contour plots of full, diagonal and spherical 2d Gaussians (figures 3.5 and 3.6), and the isotropic covariance Σ = σ²I with its one free parameter σ².
+- Introduction to probability for data science, section 4.6: [pages 227 to 238](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=227). The one-dimensional Gaussian random variable: its density with plots of μ and σ moving and widening the curve (page 228), the standard CDF Φ (page 230), and any Gaussian's probabilities through Φ, in Python.
+- Introduction to probability for data science, section 5.6: [pages 306 to 307](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=306). The d-dimensional Gaussian density with Σ⁻¹, its mean vector and covariance, and the diagonal covariance that independent coordinates give.
+- Mathematics for machine learning, section 6.5: [pages 203 to 210](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=203). The univariate and multivariate densities (equations 6.62 and 6.63, page 204) drawn with 100 samples, then marginals and conditionals, products, sums and linear maps, and sampling.
+- Understanding deep learning, appendix C.3: [pages 470 to 471](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=470). The univariate density (equation C.21) and bivariate contours for spherical, diagonal and full covariance.
+- Deep learning textbook, section 3.9.3: [pages 79 to 80](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=79). The density with its two parameters, the bell curve drawn with its peak and inflection points, and why the normal is the default choice.
+- Computer vision textbook, sections 5 and 5.1, Types of covariance matrix: [pages 71 to 72](http://127.0.0.1:8765/computer-vision/computer-vision-textbook.pdf#page=71). Spherical, diagonal and full covariances side by side (equation 5.3, figure 5.1): a spherical covariance is a multiple of the identity, its coordinates are independent, and its contours are circles.
+- Probabilistic machine learning: an introduction, section 3.2.1: [pages 106 to 107](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=106). Surface and contour plots of full, diagonal and spherical 2d Gaussians (figures 3.5 and 3.6), and the isotropic covariance Σ = σ²I with its one free parameter σ².
 
 **Videos**
 

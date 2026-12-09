@@ -20,11 +20,11 @@ Mathematics, Statistics, Information Theory. [[Entropy]] and [[Cross-Entropy]] a
 
 **Textbooks**
 
-- Probabilistic machine learning: an introduction, section 6.2: [pages 243 to 246](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=243). The definition and its reading as extra bits, the closed form between two Gaussians (section 6.2.3), the proof that it is never negative, why maximum likelihood minimises it, and forward against reverse KL.
-- Pattern recognition and machine learning, section 1.6.1: [pages 74 to 76](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=74). Relative entropy as the extra information needed to code with the wrong distribution (equation 1.113), then convexity and Jensen's inequality to prove KL(p‖q) ≥ 0.
-- Probabilistic machine learning: advanced topics, section 5.1: [pages 250 to 256](../../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=250). Why KL is the divergence that meets a list of desired properties, its chain rule, units and asymmetry, and minimising forwards against reverse KL.
-- Understanding deep learning, appendix C.5: [pages 474 to 475](../../references/textbooks/machine-learning/understanding-deep-learning.pdf#page=474). The KL divergence defined for densities, why it is infinite where q is zero but p is not, and distances between two normal distributions.
-- Deep learning textbook, section 3.13: [pages 90 to 92](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=90). The KL divergence after Shannon entropy, and how its asymmetry changes what minimising it in each direction gives (Figure 3.6).
+- Probabilistic machine learning: an introduction, section 6.2: [pages 243 to 246](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=243). The definition and its reading as extra bits, the closed form between two Gaussians (section 6.2.3), the proof that it is never negative, why maximum likelihood minimises it, and forward against reverse KL.
+- Pattern recognition and machine learning, section 1.6.1: [pages 74 to 76](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=74). Relative entropy as the extra information needed to code with the wrong distribution (equation 1.113), then convexity and Jensen's inequality to prove KL(p‖q) ≥ 0.
+- Probabilistic machine learning: advanced topics, section 5.1: [pages 250 to 256](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=250). Why KL is the divergence that meets a list of desired properties, its chain rule, units and asymmetry, and minimising forwards against reverse KL.
+- Understanding deep learning, appendix C.5: [pages 474 to 475](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=474). The KL divergence defined for densities, why it is infinite where q is zero but p is not, and distances between two normal distributions.
+- Deep learning textbook, section 3.13: [pages 90 to 92](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=90). The KL divergence after Shannon entropy, and how its asymmetry changes what minimising it in each direction gives (Figure 3.6).
 
 **Videos**
 

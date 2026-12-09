@@ -168,7 +168,7 @@ Navigation: ⬅️ [[#Try the quarter circle yourself]]
 | 4 | post 0, `p` | `0.0079`, `0.714 deg` | $0.8 / 100.8$: the offset alone | derived in step 1 |
 | 4 | post 100, `p` | `1.0000` both ways | dividing by $1 + \delta$ lands both schedules on the last post | derived in step 1 |
 | 4 | `no division` | `0.720 deg` to `90.720 deg` | $(k/T + 0.008) \times 90^\circ$: post 100 passes the quarter turn | derived in step 1 |
-| 6 | `point` | `(0.6915, 0.7224)` | $\cos 46.25^\circ$ and $\sin 46.25^\circ$ | cited, [trigonometry handbook p. 10](../../../Mathematics/references/textbooks/trigonometry/trigonometry-handbook.pdf#page=10) |
+| 6 | `point` | `(0.6915, 0.7224)` | $\cos 46.25^\circ$ and $\sin 46.25^\circ$ | cited, [trigonometry handbook p. 10](http://127.0.0.1:8765/trigonometry/trigonometry-handbook.pdf#page=10) |
 | 6 | `multipliers` | `0.6916`, `0.7223` | $\sqrt{C_{51}} = \sqrt{\bar\alpha_{50}}$ and $\sqrt{1 - C_{51}}$ | derived in the multipliers note |
 | 6 | `string` | `0.8072 rad`, `8.07 cm` | $46.25 \times \pi/180$, and 10 times that on a 10 cm radius | derived in [[Radians]] |
 | 7, line 1 | `x^2 + y^2` | `1.0000` | the point is on the circle of radius 1 | derived in [[The Cosine Wave]] |

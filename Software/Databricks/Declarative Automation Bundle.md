@@ -20,7 +20,7 @@ Software, Databricks. It is how a [[Python Wheel]] and the job that runs it reac
 
 **Textbooks**
 
-- The big book of MLOps, chapter 5, Implementing MLOps on Databricks: [page 50](../../Mathematics/references/textbooks/ai-engineering/big-book-of-mlops.pdf#page=50). One paragraph, from October 2023 under the old name: the MLOps Stacks template deploys its CI/CD and ML pipelines as jobs through the CLI with asset bundles, which validate, deploy and run jobs and pipelines and manage MLflow experiments and models.
+- The big book of MLOps, chapter 5, Implementing MLOps on Databricks: [page 50](http://127.0.0.1:8765/ai-engineering/big-book-of-mlops.pdf#page=50). One paragraph, from October 2023 under the old name: the MLOps Stacks template deploys its CI/CD and ML pipelines as jobs through the CLI with asset bundles, which validate, deploy and run jobs and pipelines and manage MLflow experiments and models.
 
 **Official docs**
 

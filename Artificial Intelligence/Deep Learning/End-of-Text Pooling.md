@@ -34,8 +34,8 @@ Left, the end token's attention row over the seven tokens of "a cat and a dog", 
 
 **Textbooks**
 
-- Hands-on large language models, chapter 9: [page 372](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=372). Tokenizes "a puppy playing in the snow" for CLIP and prints ids 49406 to 49407 with the `<|startoftext|>` and `<|endoftext|>` pieces, then takes the 512-number text embedding.
-- Understanding deep learning, section 12.6: [page 235](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=235). BERT's other choice: a `<cls>` token placed at the start of each string, whose vector alone is mapped to the class for text classification. CLIP's image tower pools the same way, from the token in front.
+- Hands-on large language models, chapter 9: [page 372](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=372). Tokenizes "a puppy playing in the snow" for CLIP and prints ids 49406 to 49407 with the `<|startoftext|>` and `<|endoftext|>` pieces, then takes the 512-number text embedding.
+- Understanding deep learning, section 12.6: [page 235](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=235). BERT's other choice: a `<cls>` token placed at the start of each string, whose vector alone is mapped to the class for text classification. CLIP's image tower pools the same way, from the token in front.
 
 **Videos**
 
@@ -44,7 +44,7 @@ Left, the end token's attention row over the seven tokens of "a cat and a dog", 
 
 **Papers**
 
-- [CLIP paper, page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=5): the text is bracketed with [SOS] and [EOS], and the top layer's activations at the [EOS] token, layer normalized and linearly projected, are the text's feature.
+- [CLIP paper, page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=5): the text is bracketed with [SOS] and [EOS], and the top layer's activations at the [EOS] token, layer normalized and linearly projected, are the text's feature.
 
 **Our plans and chapters**
 

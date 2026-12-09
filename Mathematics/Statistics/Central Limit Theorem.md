@@ -36,17 +36,17 @@ Claims marked stated: 1.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#The fourth moment of a sum]] ➡️
 
-Textbook: [probability for data science, Theorem 6.19, p. 388](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=388), and the proof by fingerprints on [pp. 390 to 391](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=390).
+Textbook: [probability for data science, Theorem 6.19, p. 388](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=388), and the proof by fingerprints on [pp. 390 to 391](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=390).
 
 ### What the theorem says and why it is here
 
-A single draw can have any shape: lopsided, lumpy, two spikes. Add $n$ independent draws and the total drifts and spreads, its spread growing like $\sqrt n$. Shift the total so its average is 0 and divide by its spread, so that it has mean 0 and variance 1 at every $n$. As $n$ grows, the shape of that standardised total becomes the standard bell, and the single draw's own shape is forgotten. That is why a sum of many small independent noises can be replaced by one Gaussian draw, and why an interval for a sample average can be read off the bell ([Corollary 6.3, p. 389](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=389)).
+A single draw can have any shape: lopsided, lumpy, two spikes. Add $n$ independent draws and the total drifts and spreads, its spread growing like $\sqrt n$. Shift the total so its average is 0 and divide by its spread, so that it has mean 0 and variance 1 at every $n$. As $n$ grows, the shape of that standardised total becomes the standard bell, and the single draw's own shape is forgotten. That is why a sum of many small independent noises can be replaced by one Gaussian draw, and why an interval for a sample average can be read off the bell ([Corollary 6.3, p. 389](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=389)).
 
 **Central limit theorem**, also the CLT: let $X_1, \ldots, X_n$ be independent draws of one variable with mean $\mu$, variance $\sigma^2$ and $\mathbb{E}|X^3| < \infty$. The standardised sum $Z_n = \frac{1}{\sigma\sqrt n}\sum_{i=1}^{n}(X_i - \mu)$ has a cumulative distribution function that tends to the standard normal's, $\Phi(z)$, at every $z$. *Cited:* Theorem 6.19. For a variable already shifted and scaled to mean 0 and variance 1, the standardised sum is
 
 $$Y_n = \frac{1}{\sqrt n}\left(X_1 + X_2 + \cdots + X_n\right)$$
 
-**Its mean is 0 and its variance is 1 at every $n$.** The [average of a sum](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=147) is the sum of the averages, so $\mathbb{E}[Y_n] = \frac{1}{\sqrt n}(0 + \cdots + 0) = 0$. Variances of independent draws add ([[Sums Of Independent Gaussians#Why independence kills the cross term|why independence kills the cross term]]), so $X_1 + \cdots + X_n$ has variance $n$, and scaling by $\frac{1}{\sqrt n}$ multiplies that by $\frac{1}{n}$, giving 1. *Derived.*
+**Its mean is 0 and its variance is 1 at every $n$.** The [average of a sum](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=147) is the sum of the averages, so $\mathbb{E}[Y_n] = \frac{1}{\sqrt n}(0 + \cdots + 0) = 0$. Variances of independent draws add ([[Sums Of Independent Gaussians#Why independence kills the cross term|why independence kills the cross term]]), so $X_1 + \cdots + X_n$ has variance $n$, and scaling by $\frac{1}{\sqrt n}$ multiplies that by $\frac{1}{n}$, giving 1. *Derived.*
 
 > 🖼️ **Picture on its way**: the form, $n$ lopsided draws feeding a sum, the scale $\frac{1}{\sqrt n}$ on it, and the fingerprint $M_X(\lambda/\sqrt n)^n$ climbing to the bell's $e^{1/2}$ at $\lambda = 1$. <!-- slot: assets/clt-the-form.webp · prompt: .prompts/Central Limit Theorem.md#prompt-1-subject-the-central-limit-theorem-the-form -->
 
@@ -95,7 +95,7 @@ Each $M_X(t)$ is $0.2 \times$ the third column $+ 0.8 \times$ the fourth. The lo
 5. **Put $t = \lambda/\sqrt n$ and multiply by $n$.** $t^2 = \frac{\lambda^2}{n}$ and $t^3 = \frac{\lambda^3}{n^{3/2}}$, so
    $$n\log M_X\!\left(\frac{\lambda}{\sqrt n}\right) = \frac{\lambda^2}{2} + \frac{\mathbb{E}[X^3]\,\lambda^3}{6\sqrt n} + \cdots$$
 6. **Let $n$ grow.** The $\lambda^3$ term has $\sqrt n$ below it and every later term a higher power of $n$, so the sum tends to $\frac{\lambda^2}{2}$. This is step 7 of [[The Limit That Defines E#The method through logs, step by step|the limit for e]], with the extra terms of size $n^{-3/2}$.
-7. **Exponentiate.** $e^u$ is continuous, so $M_{Y_n}(\lambda) \to e^{\lambda^2/2}$, the [[Moment Generating Function#The standard normal's fingerprint|standard normal's fingerprint]]. *Derived*, and *cited*: Chan runs steps 3 to 7 to second order on [p. 390](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=390).
+7. **Exponentiate.** $e^u$ is continuous, so $M_{Y_n}(\lambda) \to e^{\lambda^2/2}$, the [[Moment Generating Function#The standard normal's fingerprint|standard normal's fingerprint]]. *Derived*, and *cited*: Chan runs steps 3 to 7 to second order on [p. 390](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=390).
 8. **Read the gap at finite $n$.** The exponent is short of $\frac{\lambda^2}{2}$ by about $\frac{\mathbb{E}[X^3]\lambda^3}{6\sqrt n}$. At $\lambda = 1$, $n = 100$: $0.5 + \frac{-1.5}{60} = 0.475$, and $e^{0.475} = 1.608014$ against the exact 1.608291 (markers 7 and 8 show the same pair at $n = 10000$).
 
 ### Where it goes wrong: the wrong scaling
@@ -104,15 +104,15 @@ Only $\frac{1}{\sqrt n}$ keeps the variance at 1, and the fingerprint shows what
 
 **No scaling.** The plain sum $X_1 + \cdots + X_n$ has fingerprint $M_X(\lambda)^n$. At $\lambda = 1$ that is $1.346044^n$: $3.282745$ at $n = 4$ and $116.131085$ at $n = 16$ (marker 9). Its log is $n \times 0.297170$, which grows without bound, because the base sits a fixed 0.346044 above 1 while the power grows ([[The Limit That Defines E#Where it goes wrong: the base tends to 1|the base held fixed]]). The sum's variance is $n$, so there is no single shape to settle on.
 
-**Scaling by $\frac1n$.** The average $\frac1n(X_1 + \cdots + X_n)$ has fingerprint $M_X(\lambda/n)^n$. At $\lambda = 1$: 1.030740 at $n = 16$, 1.004987 at $n = 100$ and 1.000050 at $n = 10000$ (marker 10). By steps 4 and 5 with $t = \frac{1}{n}$, the log is $n \cdot \frac{1}{2n^2} + \cdots = \frac{1}{2n} + \cdots$, which goes to 0: the fingerprint goes to $e^0 = 1$, the fingerprint of the constant 0. The average settles on the mean, which is the [weak law of large numbers](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=370), and its bell shape has shrunk to a point. Chan's Bernoulli remark on [pp. 391 to 392](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=391) works the same average and keeps the $\frac{1}{N}$ term to recover a narrow Gaussian around $p$.
+**Scaling by $\frac1n$.** The average $\frac1n(X_1 + \cdots + X_n)$ has fingerprint $M_X(\lambda/n)^n$. At $\lambda = 1$: 1.030740 at $n = 16$, 1.004987 at $n = 100$ and 1.000050 at $n = 10000$ (marker 10). By steps 4 and 5 with $t = \frac{1}{n}$, the log is $n \cdot \frac{1}{2n^2} + \cdots = \frac{1}{2n} + \cdots$, which goes to 0: the fingerprint goes to $e^0 = 1$, the fingerprint of the constant 0. The average settles on the mean, which is the [weak law of large numbers](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=370), and its bell shape has shrunk to a point. Chan's Bernoulli remark on [pp. 391 to 392](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=391) works the same average and keeps the $\frac{1}{N}$ term to recover a narrow Gaussian around $p$.
 
 Seen through [[The Limit That Defines E]]: the base's distance above 1, times the power $n$, is a fixed 0.346044 times $n$ with no scaling, $\frac{\lambda^2}{2n} \times n = \frac{\lambda^2}{2}$ with $\frac{1}{\sqrt n}$, and $\frac{\lambda^2}{2n^2} \times n \to 0$ with $\frac1n$.
 
 ### What the fingerprints prove, and what they do not
 
-The method proves that $M_{Y_n}(\lambda) \to e^{\lambda^2/2}$ for each $\lambda$: the fingerprints converge. The theorem claims more, that the cumulative distribution function of $Y_n$ tends to $\Phi$. Chan says plainly that the proof by fingerprints "does not prove the convergence of the CDF as the theorem claims; it only proves that the moment-generating function converges", and that the formal route is the Berry-Esseen theorem, $\sup_z |F_{Z_N}(z) - \Phi(z)| \le C\frac{\beta}{\sigma^3\sqrt N}$, which the book does not prove ([pp. 390 to 391](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=390)). This note does not prove it either: it is *cited*. Its $\frac{1}{\sqrt N}$ is the same rate as the $\frac{\mathbb{E}[X^3]\lambda^3}{6\sqrt n}$ gap in step 8.
+The method proves that $M_{Y_n}(\lambda) \to e^{\lambda^2/2}$ for each $\lambda$: the fingerprints converge. The theorem claims more, that the cumulative distribution function of $Y_n$ tends to $\Phi$. Chan says plainly that the proof by fingerprints "does not prove the convergence of the CDF as the theorem claims; it only proves that the moment-generating function converges", and that the formal route is the Berry-Esseen theorem, $\sup_z |F_{Z_N}(z) - \Phi(z)| \le C\frac{\beta}{\sigma^3\sqrt N}$, which the book does not prove ([pp. 390 to 391](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=390)). This note does not prove it either: it is *cited*. Its $\frac{1}{\sqrt N}$ is the same rate as the $\frac{\mathbb{E}[X^3]\lambda^3}{6\sqrt n}$ gap in step 8.
 
-Two more limits on what is shown. The lopsided $Y_n$ only ever takes $n + 1$ values (the second run lists the five values of $Y_4$), so it never has a bell-shaped density; what approaches the bell is the probability of every interval ([p. 388](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=388)). And the method needs the fingerprint to exist near 0, which a heavy-tailed variable can lack ([[Moment Generating Function#Other ways to pin down a distribution|the characteristic function]] is then the tool).
+Two more limits on what is shown. The lopsided $Y_n$ only ever takes $n + 1$ values (the second run lists the five values of $Y_4$), so it never has a bell-shaped density; what approaches the bell is the probability of every interval ([p. 388](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=388)). And the method needs the fingerprint to exist near 0, which a heavy-tailed variable can lack ([[Moment Generating Function#Other ways to pin down a distribution|the characteristic function]] is then the tool).
 
 ### Check the fingerprint by counting the sum directly
 
@@ -132,7 +132,7 @@ The last column adds to 1.468344, the same as $M_X(0.5)^4$ in the table above. *
 
 Navigation: ⬅️ [[#The central limit theorem through fingerprints]] | 📋 [[#Table of contents|TOC]] | [[#Check the theorem with the scripts]] ➡️
 
-Textbook: [probability for data science, Theorem 5.5, p. 279](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=279), the average of a product of independent variables.
+Textbook: [probability for data science, Theorem 5.5, p. 279](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=279), the average of a product of independent variables.
 
 ### What the fourth moment of a sum is and why it is here
 
@@ -315,7 +315,7 @@ Navigation: ⬅️ [[#Check the theorem with the scripts]] | 📋 [[#Table of co
 
 Navigation: ⬅️ [[#Reading the theorem output]] | 📋 [[#Table of contents|TOC]] | [[#Why the theorem matters]] ➡️
 
-**Simulate and histogram.** Draw many scaled sums and plot them over the bell, as Chan's Figure 6.20 does with a binomial ([p. 389](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=389)). It shows the shape directly and proves nothing at a finite $n$.
+**Simulate and histogram.** Draw many scaled sums and plot them over the bell, as Chan's Figure 6.20 does with a binomial ([p. 389](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=389)). It shows the shape directly and proves nothing at a finite $n$.
 
 **Compare distribution functions.** Work $F_{Y_n}(z)$ exactly from the outcome list, as the second script lists $Y_4$, and compare it with $\Phi(z)$. This is the convergence the theorem actually claims, and the Berry-Esseen bound sizes its worst gap.
 
@@ -325,7 +325,7 @@ Navigation: ⬅️ [[#Reading the theorem output]] | 📋 [[#Table of contents|T
 
 Navigation: ⬅️ [[#Other ways to see the bell arrive]] | 📋 [[#Table of contents|TOC]] | [[#The theorem taught in, applied in]] ➡️
 
-A total built from many small independent contributions is close to a bell whatever the contributions look like, so a noise model can use one Gaussian draw in place of the whole sum, and a sample average gets an interval from $\Phi$ alone ([Corollary 6.3](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=389)). The scaling is the part that is easy to get wrong: by $\frac{1}{\sqrt n}$ the shape converges, by $\frac1n$ it collapses to the mean, and unscaled it spreads without end. The fourth moment, $3 + \frac{\mathbb{E}[X^4] - 3}{n}$ after scaling, says how far from the bell's tails a sum of $n$ terms still is.
+A total built from many small independent contributions is close to a bell whatever the contributions look like, so a noise model can use one Gaussian draw in place of the whole sum, and a sample average gets an interval from $\Phi$ alone ([Corollary 6.3](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=389)). The scaling is the part that is easy to get wrong: by $\frac{1}{\sqrt n}$ the shape converges, by $\frac1n$ it collapses to the mean, and unscaled it spreads without end. The fourth moment, $3 + \frac{\mathbb{E}[X^4] - 3}{n}$ after scaling, says how far from the bell's tails a sum of $n$ terms still is.
 
 ## The theorem taught in, applied in
 

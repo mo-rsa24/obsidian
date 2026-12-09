@@ -20,9 +20,9 @@ Information Technology, Networking. A VPC is assembled from parts with notes of 
 
 **Textbooks**
 
-- Computer networking: a top-down approach, section 8.7.1, IPsec and virtual private networks (VPNs): [pages 668 to 669](../../Mathematics/references/textbooks/system-design/computer-networking-a-top-down-approach.pdf#page=668). The book predates the cloud VPC and teaches the idea under it: an institution's private network, costly to build as separate routers and links, provided instead over shared infrastructure with its traffic kept apart.
-- Computer networking: a top-down approach, section 4.3.3, IPv4 addressing: [pages 365 to 368](../../Mathematics/references/textbooks/system-design/computer-networking-a-top-down-approach.pdf#page=365). The subnets a VPC is cut into, worked as 223.1.1.0/24, 223.1.2.0/24 and 223.1.3.0/24 behind one router.
-- Computer networking: a top-down approach, section 4.3.4, Network address translation (NAT): [pages 375 to 377](../../Mathematics/references/textbooks/system-design/computer-networking-a-top-down-approach.pdf#page=375). The private address ranges reserved for networks like a VPC, 10.0.0.0/8 among them, and the translation a NAT gateway does for a private subnet.
+- Computer networking: a top-down approach, section 8.7.1, IPsec and virtual private networks (VPNs): [pages 668 to 669](http://127.0.0.1:8765/system-design/computer-networking-a-top-down-approach.pdf#page=668). The book predates the cloud VPC and teaches the idea under it: an institution's private network, costly to build as separate routers and links, provided instead over shared infrastructure with its traffic kept apart.
+- Computer networking: a top-down approach, section 4.3.3, IPv4 addressing: [pages 365 to 368](http://127.0.0.1:8765/system-design/computer-networking-a-top-down-approach.pdf#page=365). The subnets a VPC is cut into, worked as 223.1.1.0/24, 223.1.2.0/24 and 223.1.3.0/24 behind one router.
+- Computer networking: a top-down approach, section 4.3.4, Network address translation (NAT): [pages 375 to 377](http://127.0.0.1:8765/system-design/computer-networking-a-top-down-approach.pdf#page=375). The private address ranges reserved for networks like a VPC, 10.0.0.0/8 among them, and the translation a NAT gateway does for a private subnet.
 
 **Videos**
 

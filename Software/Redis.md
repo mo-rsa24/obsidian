@@ -20,7 +20,7 @@ Software. Redis is the store most of our plans use as a [[Cache]], and it holds 
 
 **Textbooks**
 
-- System design interview, chapter 4, Design a rate limiter, High-level architecture: [pages 62 to 63](../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=62). Works Redis as the counter store with its two commands: INCR adds one to a client's counter and EXPIRE sets a timeout that resets it, checked on every request.
+- System design interview, chapter 4, Design a rate limiter, High-level architecture: [pages 62 to 63](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=62). Works Redis as the counter store with its two commands: INCR adds one to a client's counter and EXPIRE sets a timeout that resets it, checked on every request.
 - System design big archive, The life of a Redis query: [pages 318 to 319](../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=318). Why an in-memory store can lose data on a restart, and Redis's two ways to persist it: the append-only file of every command and periodic RDB snapshots.
 - System design big archive, Redis vs Memcached: [page 97](../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=97). What Redis's data structures are good for: a hash to count clicks, a sorted set to rank and dedupe users, a bitmap for yes-or-no facts about millions of users.
 

@@ -20,7 +20,7 @@ Information Technology, System Design. [[GraphQL]] and [[gRPC]] are the two styl
 
 **Textbooks**
 
-- System design interview, chapter 8, Design a URL shortener: [pages 121 to 122](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=121). Works two REST-style endpoints for one service, `POST api/v1/data/shorten` taking the long URL and `GET api/v1/shortUrl` answering with a redirect, then weighs a 301 against a 302 response.
+- System design interview, chapter 8, Design a URL shortener: [pages 121 to 122](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=121). Works two REST-style endpoints for one service, `POST api/v1/data/shorten` taking the long URL and `GET api/v1/shortUrl` answering with a redirect, then weighs a 301 against a 302 response.
 - System design big archive, What is a REST API?: [pages 411 to 412](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=411). The six constraints an API must follow to be RESTful: client-server, stateless, uniform interface, cacheable, layered system and the optional code on demand.
 - System design big archive, REST API Vs. GraphQL: [pages 234 to 235](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=234). REST's HTTP methods for CRUD and its easy caching, against the several round trips it may need to assemble related data.
 - System design big archive, A Cheatsheet on REST API Design Best Practices: [pages 143 to 144](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=143). Resource-oriented paths, versioning, standard error codes, idempotency keys, pagination and security, as a checklist.

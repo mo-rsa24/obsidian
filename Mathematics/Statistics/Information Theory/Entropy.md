@@ -21,10 +21,10 @@ Mathematics, Statistics, Information Theory. [[Cross-Entropy]] is its own card a
 
 **Textbooks**
 
-- Pattern recognition and machine learning, section 1.6: [pages 67 to 73](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=67). Works the entropy of an eight-state variable, 3 bits when uniform and 2 bits for an uneven one, links it to the shortest average code length, then differential entropy and why the Gaussian maximises it.
-- Probabilistic machine learning: an introduction, section 6.1: [pages 237 to 242](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=237). Entropy of discrete variables with the Bernoulli curve and DNA sequence logos, then joint and conditional entropy, perplexity and differential entropy.
-- Deep learning textbook, section 3.13: [pages 89 to 90](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=89). Self-information I(x) = −log P(x) in nats and bits, then the Shannon entropy as its expectation.
-- Natural language processing with Python, chapter 6, Entropy and information gain: [pages 265 to 266](../../references/textbooks/natural-language-processing/natural-language-processing-with-python.pdf#page=265). Entropy of the labels in a name-gender task, and information gain for choosing a decision stump's feature.
+- Pattern recognition and machine learning, section 1.6: [pages 67 to 73](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=67). Works the entropy of an eight-state variable, 3 bits when uniform and 2 bits for an uneven one, links it to the shortest average code length, then differential entropy and why the Gaussian maximises it.
+- Probabilistic machine learning: an introduction, section 6.1: [pages 237 to 242](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=237). Entropy of discrete variables with the Bernoulli curve and DNA sequence logos, then joint and conditional entropy, perplexity and differential entropy.
+- Deep learning textbook, section 3.13: [pages 89 to 90](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=89). Self-information I(x) = −log P(x) in nats and bits, then the Shannon entropy as its expectation.
+- Natural language processing with Python, chapter 6, Entropy and information gain: [pages 265 to 266](http://127.0.0.1:8765/natural-language-processing/natural-language-processing-with-python.pdf#page=265). Entropy of the labels in a name-gender task, and information gain for choosing a decision stump's feature.
 
 **Videos**
 

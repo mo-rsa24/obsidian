@@ -20,11 +20,11 @@ Mathematics, Statistics, Probability. [[Distributions]] says how likely each of 
 
 **Textbooks**
 
-- Introduction to probability for data science, section 3.1: [pages 121 to 125](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=121). Works it on four outcomes ♣, ♢, ♡, ♠ mapped to the numbers 1 to 4, explains why a function is called a variable, then a die thrown twice (Example 3.4, page 125).
-- Introduction to statistics (Wits lecture notes), section 4.2: [pages 80 to 81](../../references/textbooks/statistics/introduction-to-statistics.pdf#page=80). A discrete random variable and its probability distribution, with a worked example (Example 4.1) and its cumulative distribution.
-- Mathematics for machine learning, section 6.1.2: [pages 180 to 181](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=180). A random variable as a function from outcomes to a target space of states, discrete or continuous.
-- Deep learning textbook, section 3.2: [page 72](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=72). A random variable as a description of possible states that needs a probability distribution beside it, and the discrete and continuous kinds.
-- Understanding deep learning, appendix C.1: [page 462](../../references/textbooks/machine-learning/understanding-deep-learning.pdf#page=462). A random variable as an uncertain quantity, discrete or continuous, with its probability distribution.
+- Introduction to probability for data science, section 3.1: [pages 121 to 125](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=121). Works it on four outcomes ♣, ♢, ♡, ♠ mapped to the numbers 1 to 4, explains why a function is called a variable, then a die thrown twice (Example 3.4, page 125).
+- Introduction to statistics (Wits lecture notes), section 4.2: [pages 80 to 81](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=80). A discrete random variable and its probability distribution, with a worked example (Example 4.1) and its cumulative distribution.
+- Mathematics for machine learning, section 6.1.2: [pages 180 to 181](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=180). A random variable as a function from outcomes to a target space of states, discrete or continuous.
+- Deep learning textbook, section 3.2: [page 72](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=72). A random variable as a description of possible states that needs a probability distribution beside it, and the discrete and continuous kinds.
+- Understanding deep learning, appendix C.1: [page 462](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=462). A random variable as an uncertain quantity, discrete or continuous, with its probability distribution.
 
 **Videos**
 

@@ -21,7 +21,7 @@ Software, Python. A `Protocol` is how a port in [[Ports And Adapters]] is writte
 
 **Textbooks**
 
-- Fluent Python, chapter 13, Static Protocols: [page 673](../../Mathematics/references/textbooks/software-engineering/fluent-python.pdf#page=673). Types a `double` function with `typing.Protocol`, so any class with the needed method passes the type checker without inheriting.
+- Fluent Python, chapter 13, Static Protocols: [page 673](http://127.0.0.1:8765/software-engineering/fluent-python.pdf#page=673). Types a `double` function with `typing.Protocol`, so any class with the needed method passes the type checker without inheriting.
 
 **Videos**
 

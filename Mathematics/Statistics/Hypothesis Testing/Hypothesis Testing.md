@@ -23,9 +23,9 @@ Mathematics, Statistics. [[Confidence Interval]] sits in this folder, and [[Boot
 
 **Textbooks**
 
-- Introduction to probability for data science, section 9.3: [pages 582 to 592](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=582). Works with numbers: null and alternative hypotheses for a coin (page 583), the critical-value test, then the p-value computed for z = −1.92 in Python (page 588), and the Z-test and T-test.
-- Introduction to statistics (Wits lecture notes), section 5.5: [pages 105 to 115](../../references/textbooks/statistics/introduction-to-statistics.pdf#page=105). What a statistical hypothesis is, type I and type II errors with α as the level of significance (page 106), worked tests on a single population mean, two-sided and one-sided, and the p-value (page 113).
-- Probabilistic machine learning: an introduction, section 5.7: [pages 229 to 231](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=229). The Neyman-Pearson setup of a null against an alternative, simple and compound hypotheses, and the p-value as the probability under the null of a test statistic at least as large as the one observed (page 231).
+- Introduction to probability for data science, section 9.3: [pages 582 to 592](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=582). Works with numbers: null and alternative hypotheses for a coin (page 583), the critical-value test, then the p-value computed for z = −1.92 in Python (page 588), and the Z-test and T-test.
+- Introduction to statistics (Wits lecture notes), section 5.5: [pages 105 to 115](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=105). What a statistical hypothesis is, type I and type II errors with α as the level of significance (page 106), worked tests on a single population mean, two-sided and one-sided, and the p-value (page 113).
+- Probabilistic machine learning: an introduction, section 5.7: [pages 229 to 231](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=229). The Neyman-Pearson setup of a null against an alternative, simple and compound hypotheses, and the p-value as the probability under the null of a test statistic at least as large as the one observed (page 231).
 
 **Videos**
 

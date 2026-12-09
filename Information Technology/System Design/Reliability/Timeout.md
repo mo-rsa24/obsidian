@@ -20,7 +20,7 @@ Information Technology, System Design. What follows a timeout is usually [[Retry
 
 **Textbooks**
 
-- System design interview, chapter 9, Design a web crawler, Short timeout: [page 146](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=146). A crawler gives each web server a maximal wait time and, when a host does not answer within it, stops that job and crawls other pages.
+- System design interview, chapter 9, Design a web crawler, Short timeout: [page 146](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=146). A crawler gives each web server a maximal wait time and, when a host does not answer within it, stops that job and crawls other pages.
 - System design big archive, How to Debug a Slow API?: [pages 362 to 363](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=362). Set aggressive timeouts and retries on third-party calls such as Stripe or Google Maps, so one slow provider cannot slow the whole response.
 
 **Videos**

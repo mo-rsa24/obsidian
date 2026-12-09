@@ -20,11 +20,11 @@ Artificial Intelligence, Machine Learning. It is one [[Loss Function]], [[Mean A
 
 **Textbooks**
 
-- Understanding deep learning, section 2.2.2: [pages 33 to 35](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=33). Works the least squares loss with numbers: twelve data points and three candidate lines scoring L = 7.07, 10.28 and 0.20, then the loss drawn as a surface over intercept and slope.
-- Deep learning textbook, section 5.1.4: [pages 124 to 125](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=124). Defines MSE on a test set, then minimises it on the training set for linear regression by setting its gradient to zero, drawn on ten points.
-- Understanding deep learning, section 5.3.1: [page 76](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=76). Derives the least squares loss as the negative log-likelihood of a normal distribution whose mean the network predicts.
-- Probabilistic machine learning: an introduction, section 1.2.2: [page 36](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=36). Names (y − ŷ)² the quadratic or ℓ2 loss, calls its average over the training set the MSE, and ties it to a Gaussian output.
-- Deep learning textbook, section 5.4.4: [pages 145 to 146](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=145). The MSE of an estimator split into squared bias plus variance, and the U-shaped generalisation curve that split explains.
+- Understanding deep learning, section 2.2.2: [pages 33 to 35](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=33). Works the least squares loss with numbers: twelve data points and three candidate lines scoring L = 7.07, 10.28 and 0.20, then the loss drawn as a surface over intercept and slope.
+- Deep learning textbook, section 5.1.4: [pages 124 to 125](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=124). Defines MSE on a test set, then minimises it on the training set for linear regression by setting its gradient to zero, drawn on ten points.
+- Understanding deep learning, section 5.3.1: [page 76](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=76). Derives the least squares loss as the negative log-likelihood of a normal distribution whose mean the network predicts.
+- Probabilistic machine learning: an introduction, section 1.2.2: [page 36](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=36). Names (y − ŷ)² the quadratic or ℓ2 loss, calls its average over the training set the MSE, and ties it to a Gaussian output.
+- Deep learning textbook, section 5.4.4: [pages 145 to 146](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=145). The MSE of an estimator split into squared bias plus variance, and the U-shaped generalisation curve that split explains.
 
 **Videos**
 

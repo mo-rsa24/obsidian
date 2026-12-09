@@ -17,7 +17,7 @@ Mathematics, Statistics, Distributions, Multivariate Normal Distribution. Needs:
 > [!warning] Unfinished
 > - Prompt 9, the concept picture, is waiting to be drawn, in the vault's `.prompts/Multivariate Normal Distribution.md`.
 
-Textbook: [Matrix Cookbook, section 8.1.8, p. 42](../../../references/textbooks/linear-algebra/matrix-cookbook.pdf#page=42)
+Textbook: [Matrix Cookbook, section 8.1.8, p. 42](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=42)
 
 **Two densities multiplied point by point no longer have area 1. The area left is $\mathcal{N}(m_1; m_2, v_1 + v_2)$, and averaging the two instead keeps area 1. Dividing the product by its area moves its log by a constant, so the slope of the log, the score, does not change.** For expert a, $\mathcal{N}(-1, 0.5)$, and expert b, $\mathcal{N}(1, 0.8)$, the product's area is 0.075126 and the mixture's is 1.000000.
 

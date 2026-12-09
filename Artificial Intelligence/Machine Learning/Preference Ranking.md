@@ -39,8 +39,8 @@ $$
 
 **Papers**
 
-- [ImageReward paper, page 3](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=3): the annotation and the pair counts.
-- [ImageReward paper, page 4](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=4): the training loss and Table 1.
+- [ImageReward paper, page 3](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=3): the annotation and the pair counts.
+- [ImageReward paper, page 4](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=4): the training loss and Table 1.
 
 **Our plans and chapters**
 

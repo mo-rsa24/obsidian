@@ -65,7 +65,7 @@ $$
 
 Navigation: ⬅️ [[#The noise is one draw]] | 📋 [[#Table of contents|TOC]] | [[#The 2D Gaussian written out]] ➡️
 
-Textbook: [Chan, Theorem 5.19, a scaled and shifted standard normal is Gaussian, PDF p. 315](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=315)
+Textbook: [Chan, Theorem 5.19, a scaled and shifted standard normal is Gaussian, PDF p. 315](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=315)
 
 **The centre and the spread.** Hold $x_0$ fixed. Then $\sqrt{\bar\alpha_t}\,x_0$ is a constant, and [[Scaling And Shifting A Random Variable#What scaling and shifting do|adding a constant]] moves the centre without changing the spread; each coordinate of $\varepsilon$ is its own independent draw, so the covariance is $(1 - \bar\alpha_t)$ times the identity:
 
@@ -89,15 +89,15 @@ $$
 
 **What the equation says.** The mean of the noisy point is the shrunken clean point, because the noise averages to zero. The covariance is the noise multiplier squared on each axis, with no cross term.
 
-**The shape.** A standard normal draw scaled and shifted is still Gaussian, [Chan's Theorem 5.19](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=315), with $\Sigma^{1/2} = \sqrt{1 - \bar\alpha_t}\,I$ here. So $q(x_t \mid x_0) = \mathcal{N}(x_t;\ \sqrt{\bar\alpha_t}\,x_0,\ (1 - \bar\alpha_t) I)$, the formula of [[The Density Of The One Jump#All the words together: the formula]].
+**The shape.** A standard normal draw scaled and shifted is still Gaussian, [Chan's Theorem 5.19](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=315), with $\Sigma^{1/2} = \sqrt{1 - \bar\alpha_t}\,I$ here. So $q(x_t \mid x_0) = \mathcal{N}(x_t;\ \sqrt{\bar\alpha_t}\,x_0,\ (1 - \bar\alpha_t) I)$, the formula of [[The Density Of The One Jump#All the words together: the formula]].
 
 ## The 2D Gaussian written out
 
 Navigation: ⬅️ [[#The centre, the spread and the shape]] | 📋 [[#Table of contents|TOC]] | [[#The exponent on the toy]] ➡️
 
-Textbook: [Chan, Introduction to Probability for Data Science, Definition 5.22, the d-dimensional Gaussian density, PDF p. 306](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=306)
+Textbook: [Chan, Introduction to Probability for Data Science, Definition 5.22, the d-dimensional Gaussian density, PDF p. 306](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=306)
 
-**Write out the 2D Gaussian density.** With $\Sigma = \sigma^2 I$ in $d = 2$ dimensions, $\det\Sigma = \sigma^4$ and $\Sigma^{-1} = I/\sigma^2$, so [Chan's general formula](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=306) becomes
+**Write out the 2D Gaussian density.** With $\Sigma = \sigma^2 I$ in $d = 2$ dimensions, $\det\Sigma = \sigma^4$ and $\Sigma^{-1} = I/\sigma^2$, so [Chan's general formula](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=306) becomes
 
 $$
 \begin{aligned}
@@ -120,7 +120,7 @@ $$
 
 **What the equation says.** $|x - \mu|^2$ is the squared distance from the centre, dividing by $2\sigma^2$ measures it against the width, and $\exp(-\cdot)$ makes the height fall as the point moves away. Put $\mu = \sqrt{\bar\alpha_t}\,x_0$ and $\sigma^2 = 1 - \bar\alpha_t$ and it is the density of the one jump.
 
-**Why the power $d/2$ is there.** Each independent coordinate brings its own 1D front factor $1/\sqrt{2\pi\sigma^2}$, and the 2D front is [their product](../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=307). At $t = 50$ the 1D peak is 0.5523 and the 2D front is $0.5523^2 = 0.3050$; with the 1D front 0.5523 used in 2D, the volume would be $0.5523 \times 2\pi \times 0.5217 = 1.8105$.
+**Why the power $d/2$ is there.** Each independent coordinate brings its own 1D front factor $1/\sqrt{2\pi\sigma^2}$, and the 2D front is [their product](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=307). At $t = 50$ the 1D peak is 0.5523 and the 2D front is $0.5523^2 = 0.3050$; with the 1D front 0.5523 used in 2D, the volume would be $0.5523 \times 2\pi \times 0.5217 = 1.8105$.
 
 **In one dimension first.** A clean value 0.5 at $t = 50$:
 

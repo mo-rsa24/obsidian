@@ -21,8 +21,8 @@ Information Technology, DevOps. Alerts fire on the metrics that [[Observability]
 
 **Textbooks**
 
-- System design interview, chapter 10, Design a notification system, retry mechanism and monitoring: [page 161](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=161). Works one case: a failed send goes back on the queue for a retry, and an alert goes to developers if the failure persists; the number to watch is the count of queued notifications, which says when more workers are needed.
-- AI engineering, chapter 10, Monitoring and Observability: [page 878](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=878). The three numbers that grade how well failures are caught: mean time to detection, mean time to response and change failure rate.
+- System design interview, chapter 10, Design a notification system, retry mechanism and monitoring: [page 161](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=161). Works one case: a failed send goes back on the queue for a retry, and an alert goes to developers if the failure persists; the number to watch is the count of queued notifications, which says when more workers are needed.
+- AI engineering, chapter 10, Monitoring and Observability: [page 878](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=878). The three numbers that grade how well failures are caught: mean time to detection, mean time to response and change failure rate.
 - System design big archive, 10 Essential Components of a Production Web Application: [pages 34 to 35](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=34). Monitoring tools (Sentry, Grafana, Prometheus) as one component and alerting services that notify developers through Slack as the last one.
 
 **Videos**

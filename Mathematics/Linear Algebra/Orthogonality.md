@@ -20,11 +20,11 @@ Mathematics, Linear Algebra. [[Dot Product]] is the test, and [[Projection]] spl
 
 **Textbooks**
 
-- Mathematics for machine learning, sections 3.4 and 3.5: [pages 82 to 85](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=82). Works the angle between [1, 1] and [1, 2] as about 18 degrees (Example 3.6), then defines orthogonal vectors, orthogonal matrices and orthonormal bases.
-- Linear algebra textbook, section 3.3: [pages 169 to 171](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=169). Two vectors are orthogonal when u·v = 0 (Definition 1), with orthogonal sets such as the standard unit vectors.
-- Deep learning textbook, section 2.6: [pages 57 to 58](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=57). Unit vectors, orthogonal and orthonormal vectors, and orthogonal matrices, whose rows are fully orthonormal and whose inverse is cheap.
-- Linear algebra textbook, section 7.1: [pages 415 to 422](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=415). Orthogonal matrices, whose inverse is their transpose, and their properties.
-- Understanding deep learning, appendix B.4.3: [page 460](../references/textbooks/machine-learning/understanding-deep-learning.pdf#page=460). Orthogonal matrices as rotations and reflections, so their eigenvalues all have magnitude one.
+- Mathematics for machine learning, sections 3.4 and 3.5: [pages 82 to 85](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=82). Works the angle between [1, 1] and [1, 2] as about 18 degrees (Example 3.6), then defines orthogonal vectors, orthogonal matrices and orthonormal bases.
+- Linear algebra textbook, section 3.3: [pages 169 to 171](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=169). Two vectors are orthogonal when u·v = 0 (Definition 1), with orthogonal sets such as the standard unit vectors.
+- Deep learning textbook, section 2.6: [pages 57 to 58](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=57). Unit vectors, orthogonal and orthonormal vectors, and orthogonal matrices, whose rows are fully orthonormal and whose inverse is cheap.
+- Linear algebra textbook, section 7.1: [pages 415 to 422](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=415). Orthogonal matrices, whose inverse is their transpose, and their properties.
+- Understanding deep learning, appendix B.4.3: [page 460](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=460). Orthogonal matrices as rotations and reflections, so their eigenvalues all have magnitude one.
 
 **Videos**
 

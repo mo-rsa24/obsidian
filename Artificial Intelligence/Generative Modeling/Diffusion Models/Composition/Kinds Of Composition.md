@@ -22,7 +22,7 @@ Artificial Intelligence, Generative Modeling, Diffusion Models, Composition. Nee
 > - Prompt 33, the mechanism for [[#Mosaic, blend or two animals from one product]], is stuck after three revisions and waits for a word from the learner: its right number line is not drawn to scale, so the green dot reads about 0.68 where it must be 0.693 and the purple dot about 0.21 where it must be 0.233. The last attempt is `~/.cache/codex-drop/obsidian/parts-world-the-mechanism.png` on mscluster; the prompt is in the vault's `.prompts/Diffusion Models.md`.
 > - The overlap-dial idea in the reduce-reuse-recycle repository applies this note in words only.
 
-**"Composition" names at least three different operations, told apart by which variables each expert scores. Co-occurrence is a product over disjoint regions plus a layout. Intersection is a product over the same variables, which is what a product of experts computes. Interaction is the product plus a term that vanishes when the two labels are [conditionally independent](../../../../Mathematics/references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=201) given the image.** The operators are *derived* below. The three names are the walk's working names; the field's words for each are in the table.
+**"Composition" names at least three different operations, told apart by which variables each expert scores. Co-occurrence is a product over disjoint regions plus a layout. Intersection is a product over the same variables, which is what a product of experts computes. Interaction is the product plus a term that vanishes when the two labels are [conditionally independent](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=201) given the image.** The operators are *derived* below. The three names are the walk's working names; the field's words for each are in the table.
 
 **When to reach for it.** Before composing two concepts, ask which kind the pair is. A chest drain beside a pneumothorax edge is mostly different pixels, so it is co-occurrence. A shape that is both square-ish and circle-ish is one object scored by both experts, so it is intersection. A wet dog in the rain, or the lung pattern of tuberculosis with silicosis, is a change neither concept shows alone, so it is interaction. Each kind needs different training data and fails differently, and the plain product serves only intersection as written.
 
@@ -34,7 +34,7 @@ Artificial Intelligence, Generative Modeling, Diffusion Models, Composition. Nee
 
 The split and shared toy above is co-occurrence done two ways: split gives each expert its own pixel, which is the operator in the first row, and shared makes both experts score $x_0$, which is contention. The ring-times-bar of Du et al.'s Figure 2, under [[Product, Mixture And Negation]], is an intersection toy: both experts score both coordinates.
 
-**How the interaction term arises.** Write each conditional with [Bayes' rule](../../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=105), then divide:
+**How the interaction term arises.** Write each conditional with [Bayes' rule](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=105), then divide:
 
 $$
 \begin{aligned}
@@ -44,7 +44,7 @@ p(x \mid A, B) &= \frac{p(A, B \mid x)\,p(x)}{p(A, B)} \\
 \end{aligned}
 $$
 
-Taking [logs](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=110) turns the products into sums:
+Taking [logs](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110) turns the products into sums:
 
 $$
 \log p(x \mid A, B) = \log p(x \mid A) + \log p(x \mid B) - \log p(x) + \log \frac{p(A, B \mid x)}{p(A \mid x)\,p(B \mid x)} + \log \frac{p(A)\,p(B)}{p(A, B)}
@@ -94,7 +94,7 @@ Van Biezen works the product as a Kalman filter update and calls the two varianc
 |---|---|---|---|
 | (a) | mean $+1$; variance 0.01 on the head, 1 on the body | mean $-1$; variance 1 on the head, 0.01 on the body | cats whose heads all look alike and whose bodies vary; dogs the other way round |
 | (b) | mean $+1$, variance 0.01 on every pixel | mean $-1$, variance 0.01 on every pixel | every cat image alike, every dog image alike |
-| (c) | a [mixture](../../../../Mathematics/references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=355) with weight 0.5 each: $+1$ and sure on the left half with mean 0 and loose on the right, or the mirror image | the same with $-1$ | each animal photographed in either half of the frame |
+| (c) | a [mixture](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=355) with weight 0.5 each: $+1$ and sure on the left half with mean 0 and loose on the right, or the mirror image | the same with $-1$ | each animal photographed in either half of the frame |
 
 <!-- video-table: gaussian-mixture rev=1 -->
 ritvikmath on the Gaussian mixture model, in the order to watch:
@@ -299,7 +299,7 @@ $$
 \mu_\text{body} = \frac{1 \cdot (+1) + 100 \cdot (-1)}{1 + 100} = -0.980198
 $$
 
-with variance $1/101 = 0.0099$ on every pixel. Each pixel's overlap is $Z = \mathcal{N}(1; -1, 1.01)$, and [the log of a product](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=110) is the sum of the logs, so over 16 pixels
+with variance $1/101 = 0.0099$ on every pixel. Each pixel's overlap is $Z = \mathcal{N}(1; -1, 1.01)$, and [the log of a product](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110) is the sum of the logs, so over 16 pixels
 
 $$
 \log Z = 16 \left( -\tfrac12 \log(2\pi \cdot 1.01) - \frac{(1 - (-1))^2}{2 \cdot 1.01} \right) = 16\,(-0.923914 - 1.980198) = 16 \cdot (-2.904112) = -46.465787
@@ -331,7 +331,7 @@ $$
 
 The gap is $779.124$, so a same-half pair carries $e^{-779}$ of a side-by-side pair's weight, and normalising gives $0, 0.5, 0.5, 0$. A side-by-side component's mean is $100/101 = 0.990$ on its cat half and $-0.990$ on its dog half, the two animals in the tiles. *Derived.* The weights come from the same $Z$ that measured (b)'s blend. The operator did not change: the training data showed each animal in more than one place, which gave the product a pair of components where the two animals do not compete for pixels.
 
-Setting (d), setting (a) halfway through reverse diffusion. [[The Forward Process]] turns $\mathcal{N}(\mu, v)$ into $\mathcal{N}(\sqrt{\bar\alpha}\,\mu,\ \bar\alpha v + 1 - \bar\alpha)$, because [variances add](../../../../Mathematics/references/textbooks/linear-algebra/matrix-cookbook.pdf#page=41) when independent noise is added. At $\bar\alpha = 0.5$ a head pixel's cat becomes $\mathcal{N}(0.707107, 0.505)$ and its dog $\mathcal{N}(-0.707107, 1.0)$, so the cat's precision lead falls from $100 : 1$ to $1.980 : 1$. The product of the noised experts, which is what summed scores follow ([[The Order Of Multiplying And Noising]], equation 12), puts the head at
+Setting (d), setting (a) halfway through reverse diffusion. [[The Forward Process]] turns $\mathcal{N}(\mu, v)$ into $\mathcal{N}(\sqrt{\bar\alpha}\,\mu,\ \bar\alpha v + 1 - \bar\alpha)$, because [variances add](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=41) when independent noise is added. At $\bar\alpha = 0.5$ a head pixel's cat becomes $\mathcal{N}(0.707107, 0.505)$ and its dog $\mathcal{N}(-0.707107, 1.0)$, so the cat's precision lead falls from $100 : 1$ to $1.980 : 1$. The product of the noised experts, which is what summed scores follow ([[The Order Of Multiplying And Noising]], equation 12), puts the head at
 
 $$
 \frac{1.980198 \cdot 0.707107 + 1 \cdot (-0.707107)}{1.980198 + 1} = 0.232570,

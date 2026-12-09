@@ -42,7 +42,7 @@ The setup is in [[Diffusion Models#Where you work]]: any terminal with Python 3,
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#The one-dimensional pair]] ➡️
 
-**Score.** The slope of the log of a density, $\nabla_x \log q(x)$. A diffusion model's network estimates it at every noise level. For $\mathcal{N}(m, v)$ it is $-(x - m)/v$, because [the log](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=110) of the density is $-(x - m)^2 / (2v)$ plus a constant. *Derived.*
+**Score.** The slope of the log of a density, $\nabla_x \log q(x)$. A diffusion model's network estimates it at every noise level. For $\mathcal{N}(m, v)$ it is $-(x - m)/v$, because [the log](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110) of the density is $-(x - m)^2 / (2v)$ plus a constant. *Derived.*
 
 **Summed score.** Two models' scores added at the same point and the same level. The log of a product is the sum of the logs, so the summed score is the score of the product of the two *noised* experts. *Derived.* The product's missing area does not enter it: on this pair the clean product has area 0.075126, and dividing by that moves the log by a constant, which has slope 0. See [[The Area A Product Loses]].
 
@@ -185,7 +185,7 @@ You should see:
 
 ![The reverse process on the summed score ends at variance 0.2102, against the product's 0.3077|800](assets/two-orders-reverse-process-on-the-summed-score.png)
 
-The cloud ends 32% narrower than the product, and its centre sits 0.07 too far toward 0. The line `eps = ...` turns the score into the noise estimate<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/09-the-forward-process-by-hand.md#95-eps---sigma_t-grad-log-q "PoE derivation foundations, chapter 9.5, eps = -sigma_t grad log q"), [2](../../../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=134 "the little book of generative AI foundations p. 134")</sub> the reverse step of Du et al.'s equation 1 expects.
+The cloud ends 32% narrower than the product, and its centre sits 0.07 too far toward 0. The line `eps = ...` turns the score into the noise estimate<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/09-the-forward-process-by-hand.md#95-eps---sigma_t-grad-log-q "PoE derivation foundations, chapter 9.5, eps = -sigma_t grad log q"), [2](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=134 "the little book of generative AI foundations p. 134")</sub> the reverse step of Du et al.'s equation 1 expects.
 
 <!-- video-table: reverse-step-and-sampler rev=1 -->
 The reverse step and sampler loop, in lecture and in code, to compare against task 2.2:
@@ -199,7 +199,7 @@ The reverse step and sampler loop, in lecture and in code, to compare against ta
 Start and end times are chapter boundaries from each video; what is said inside was judged from the chapter titles and not read from captions.
 <!-- /video-table -->
 
-**6. The technique: build both orders on a grid.** Equations 11 and 12 are integrals<sub>[1](/home/molef/goal-setting/learning/mathematics/statistics/conditional-expectation/textbook/conditional-expectation.pdf#page=12 "conditional expectation from the ground up p. 12"), [2](../../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=266 "introduction to probability for data science p. 266")</sub> over $x_0$. On a grid of 1,601 points, the noising kernel becomes a matrix `K`, whose entry `K[i, j]` is the noising density at `x[i]` given a clean point at `x[j]`, and each integral becomes `K @ density * dx`. Save this as `two_orders.py`:
+**6. The technique: build both orders on a grid.** Equations 11 and 12 are integrals<sub>[1](http://127.0.0.1:8766/mathematics/statistics/conditional-expectation/textbook/conditional-expectation.pdf#page=12 "conditional expectation from the ground up p. 12"), [2](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=266 "introduction to probability for data science p. 266")</sub> over $x_0$. On a grid of 1,601 points, the noising kernel becomes a matrix `K`, whose entry `K[i, j]` is the noising density at `x[i]` given a clean point at `x[j]`, and each integral becomes `K @ density * dx`. Save this as `two_orders.py`:
 
 ```python
 import numpy as np
@@ -313,7 +313,7 @@ Navigation: ⬅️ [[#Try the two orders yourself]] | 📋 [[#Table of contents|
 
 Navigation: ⬅️ [[#Reading the two-orders output]] | 📋 [[#Table of contents|TOC]] | [[Annealed MCMC]] ➡️
 
-**Why a mixture survives the order and a product does not.** Noising a density is one integral<sub>[1](/home/molef/goal-setting/learning/mathematics/statistics/conditional-expectation/textbook/conditional-expectation.pdf#page=12 "conditional expectation from the ground up p. 12"), [2](../../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=266 "introduction to probability for data science p. 266")</sub> against the kernel:
+**Why a mixture survives the order and a product does not.** Noising a density is one integral<sub>[1](http://127.0.0.1:8766/mathematics/statistics/conditional-expectation/textbook/conditional-expectation.pdf#page=12 "conditional expectation from the ground up p. 12"), [2](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=266 "introduction to probability for data science p. 266")</sub> against the kernel:
 
 $$
 q_t(x_t) = \int q(x_0)\, q(x_t \mid x_0)\, dx_0
@@ -331,7 +331,7 @@ $$
 
 For a product there is no such step. $\int q^1 q^2\, K\, dx_0$ is one integral of a product, and $\left(\int q^1 K\, dx_0\right)\left(\int q^2 K\, dx_0\right)$ is a product of two integrals; an integral of a product is not in general the product of the integrals. *Derived.* [[More Runs Of The Two Orders#A mixture against a product]] shows it: $2.8 \times 10^{-16}$ for the mixture, $0.14$ for the product.
 
-**The worked numbers at $\bar\alpha = 0.5$.** The jump sends $\mathcal{N}(m, v)$ to $\mathcal{N}(\sqrt{\bar\alpha}\,m,\ \bar\alpha v + 1 - \bar\alpha)$ ([[The Forward Process#How the jump works]]), and a product of Gaussians adds precisions<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/10-completing-the-square.md#101-the-product-of-two-gaussians-precisions-add "PoE derivation foundations, chapter 10.1, the product of two Gaussians"), [2](../../../../Mathematics/references/textbooks/linear-algebra/matrix-cookbook.pdf#page=42 "matrix cookbook p. 42")</sub>.
+**The worked numbers at $\bar\alpha = 0.5$.** The jump sends $\mathcal{N}(m, v)$ to $\mathcal{N}(\sqrt{\bar\alpha}\,m,\ \bar\alpha v + 1 - \bar\alpha)$ ([[The Forward Process#How the jump works]]), and a product of Gaussians adds precisions<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/10-completing-the-square.md#101-the-product-of-two-gaussians-precisions-add "PoE derivation foundations, chapter 10.1, the product of two Gaussians"), [2](http://127.0.0.1:8765/linear-algebra/matrix-cookbook.pdf#page=42 "matrix cookbook p. 42")</sub>.
 
 Equation 11, multiply first:
 
@@ -387,7 +387,7 @@ The paper's Figure 2 shows the same two samplers on two-dimensional pairs:
 >
 > *Du, Durkan, Strudel, Tenenbaum, Dieleman, Fergus, Sohl-Dickstein, Doucet, Grathwohl, Reduce, Reuse, Recycle, ICML 2023, [arXiv 2302.11552](https://arxiv.org/abs/2302.11552), Figure 2. arXiv non-exclusive distribution licence; copied for study with citation.*
 
-The top row is this section's failure at full scale: the true product keeps the top and bottom blobs, reverse diffusion with summed scores leaves samples all round the ring, and HMC<sub>[1](/home/molef/goal-setting/learning/deep-learning/diffusion-models/00-from-scratch-to-sdxl/textbook/l3-stochastic-processes/l3-stochastic-processes.pdf#page=70 "volume L3, stochastic processes, p. 70"), [2](../../../../Mathematics/references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=568 "pattern recognition and machine learning p. 568")</sub>, another MCMC sampler, recovers the two blobs. *Shown* in the figure. The sampler kept the ring and lost the bar, one of the two experts.
+The top row is this section's failure at full scale: the true product keeps the top and bottom blobs, reverse diffusion with summed scores leaves samples all round the ring, and HMC<sub>[1](http://127.0.0.1:8766/deep-learning/diffusion-models/00-from-scratch-to-sdxl/textbook/l3-stochastic-processes/l3-stochastic-processes.pdf#page=70 "volume L3, stochastic processes, p. 70"), [2](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=568 "pattern recognition and machine learning p. 568")</sub>, another MCMC sampler, recovers the two blobs. *Shown* in the figure. The sampler kept the ring and lost the bar, one of the two experts.
 
 The walk redrew the top row with exact scores in place of trained networks, 5,000 samples per panel, counting a sample as on target when it lies within 0.1 of one of the two true blobs. The true product puts 96.8% there and reverse diffusion 55.6%. HMC with the settings the paper's appendix F prints reaches 69.0%, short of what the paper's panel shows; with 30 HMC steps per noise level it reaches 87.0%, and with 300 it reaches 91.5%, on 400 samples each. *Cited:* the journey's answer keys `checks/ring_times_bar.out` and `checks/ring_times_bar_more_steps.out`, three standard errors at most 2.1 points at 5,000 samples and 5.0 to 6.9 at 400. The same panels on the one-dimensional pair, 20,000 samples each: reverse diffusion ends at variance 0.2100 and annealed MCMC at 0.3076, against the product's 0.3077 (`checks/fig2_on_the_object.out`, tolerance 0.0092).
 
@@ -414,7 +414,7 @@ Navigation: ⬅️ [[Annealed MCMC]] | 📋 [[#Table of contents|TOC]] | [[#Why 
 - **Train one model on the product's own data.** Its score is equation 11's directly, and the plain reverse process works. It needs samples of the composition, which composing two models is meant to avoid. Nothing in the authors' 2D notebook computes equation 11: it would need a model trained on the product itself. *Cited:* the journey's read-ahead, `read-ahead/00-abstract.md`, sentence 5, which read all 47 cells of `notebooks/simple_distributions.ipynb`.
 - **Repeat the reverse step at the same level.** Running the reverse process several times at one noise level with the summed score is a form of the Langevin sampler. *Cited:* section 4.1, paragraph 2.
 - **Continuous-time samplers run across time** have the same problem as the reverse process, because they too move along the sequence of levels rather than sampling each level's curve. *Cited:* section 4.1, paragraph 3.
-- **Metropolis-corrected samplers**, MALA and HMC with an [accept-or-reject test](/home/molef/goal-setting/learning/deep-learning/diffusion-models/00-from-scratch-to-sdxl/textbook/l3-stochastic-processes/l3-stochastic-processes.pdf#page=21), which need each model's energy and not only its score. *Cited:* the abstract, sentence 7. Run on this pair in [[The Energy Parameterisation]].
+- **Metropolis-corrected samplers**, MALA and HMC with an [accept-or-reject test](http://127.0.0.1:8766/deep-learning/diffusion-models/00-from-scratch-to-sdxl/textbook/l3-stochastic-processes/l3-stochastic-processes.pdf#page=21), which need each model's energy and not only its score. *Cited:* the abstract, sentence 7. Run on this pair in [[The Energy Parameterisation]].
 
 ## Why the two orders matter
 

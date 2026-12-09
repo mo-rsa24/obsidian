@@ -20,7 +20,7 @@ Artificial Intelligence, Generative Modeling, Diffusion Models, Composition. Nee
 
 **Raising a density to a power $\beta$ and dividing by the new area gives the tempered density $\pi_\beta(x) = p(x)^\beta / Z_\beta$, and its score is $\beta$ times the score of $p$, so a sampler that follows scores never needs $Z_\beta$.** The normaliser $Z_\beta = \int p(x)^\beta\,dx$ is the area under the powered heights. $\beta$ is the inverse temperature, $T = 1/\beta$: a large $\beta$ is a cold, sharp target and a small one a hot, flat target. *Derived* below.
 
-**The log turns the power into a multiplier.** By the [log rules](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=110), $\log(a^b) = b \log a$ and $\log(a / b) = \log a - \log b$, so
+**The log turns the power into a multiplier.** By the [log rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110), $\log(a^b) = b \log a$ and $\log(a / b) = \log a - \log b$, so
 
 $$
 \begin{aligned}
@@ -32,7 +32,7 @@ $$
 
 The first term is the old log density scaled by $\beta$. The second is one number, the same at every $x$. *Derived.* [[The Log Of A Power And Of A Quotient]] says why both rules hold and checks them on numbers.
 
-**The score drops the normaliser.** The [score](../../../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=114) is the slope of the log density in $x$. $Z_\beta$ is an integral over $x$, so $x$ has been integrated out of it and its slope in $x$ is 0. This is the same reason [a model's score ignores its partition function](../../../../Mathematics/references/textbooks/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=179).
+**The score drops the normaliser.** The [score](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=114) is the slope of the log density in $x$. $Z_\beta$ is an integral over $x$, so $x$ has been integrated out of it and its slope in $x$ is 0. This is the same reason [a model's score ignores its partition function](http://127.0.0.1:8765/machine-learning/the-little-book-of-generative-ai-foundations.pdf#page=179).
 
 $$
 \begin{aligned}

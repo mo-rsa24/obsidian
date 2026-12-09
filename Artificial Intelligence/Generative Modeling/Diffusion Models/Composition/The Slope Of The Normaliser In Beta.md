@@ -36,9 +36,9 @@ Claims marked stated: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#Why the slope along beta matters]] ➡️
 
-Textbook: [algebra handbook, logarithm formulas, p. 110](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=110), and the derivative of $\ln x$ in the [calculus textbook, p. 216](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=216)
+Textbook: [algebra handbook, logarithm formulas, p. 110](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110), and the derivative of $\ln x$ in the [calculus textbook, p. 216](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=216)
 
-**Slope of the normaliser in beta**, also the normaliser along $\beta$ or $\frac{d}{d\beta} \log Z_\beta$: $Z_\beta$ has [[Why The Normaliser Has No Slope In X#The normaliser has no slope in x|no slope in x]], but it does move along $\beta$. For the $\mathcal{N}(3, 4)$ height, $Z_\beta = \sqrt{8\pi/\beta}$, so by the [log rules](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=110) and the [derivative of the log](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=216):
+**Slope of the normaliser in beta**, also the normaliser along $\beta$ or $\frac{d}{d\beta} \log Z_\beta$: $Z_\beta$ has [[Why The Normaliser Has No Slope In X#The normaliser has no slope in x|no slope in x]], but it does move along $\beta$. For the $\mathcal{N}(3, 4)$ height, $Z_\beta = \sqrt{8\pi/\beta}$, so by the [log rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=110) and the [derivative of the log](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=216):
 
 $$
 \begin{aligned}

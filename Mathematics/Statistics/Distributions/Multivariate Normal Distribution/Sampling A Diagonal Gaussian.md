@@ -259,7 +259,7 @@ From step 4, the difference that matters:
 
 Navigation: ⬅️ [[#Reading the sampled output]] | 📋 [[#Table of contents|TOC]] | [[#Other ways to sample]] ➡️
 
-One coordinate at a time, by [the scale and shift properties of variance](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=151), derived step by step in [[Scaling And Shifting A Random Variable#How scaling and shifting work]]. Take $\varepsilon \sim \mathcal{N}(0, 1)$ and set $x = m + s\,\varepsilon$:
+One coordinate at a time, by [the scale and shift properties of variance](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=151), derived step by step in [[Scaling And Shifting A Random Variable#How scaling and shifting work]]. Take $\varepsilon \sim \mathcal{N}(0, 1)$ and set $x = m + s\,\varepsilon$:
 
 $$
 \begin{aligned}
@@ -269,7 +269,7 @@ s = \sqrt{\sigma^2} \;&\Rightarrow\; \operatorname{Var}[x] = \sigma^2
 \end{aligned}
 $$
 
-A [shifted and scaled normal variable](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=241) is again normal, so $x \sim \mathcal{N}(m, \sigma^2)$. *Cited:* the Normal distribution page in the sources. The columns of `eps` are independent, so the columns of `x` are too, and the cloud is the diagonal Gaussian $\mathcal{N}(\mu, \operatorname{diag}(\sigma^2))$.
+A [shifted and scaled normal variable](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=241) is again normal, so $x \sim \mathcal{N}(m, \sigma^2)$. *Cited:* the Normal distribution page in the sources. The columns of `eps` are independent, so the columns of `x` are too, and the cloud is the diagonal Gaussian $\mathcal{N}(\mu, \operatorname{diag}(\sigma^2))$.
 
 The worked numbers for `p_1`, $\mu = (-2, 0)$ and $\sigma^2 = (1, 4)$:
 
@@ -280,7 +280,7 @@ $$
 \end{aligned}
 $$
 
-How far a measured value may sit from the truth: with $n$ points, [the standard error of a measured mean](../../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=368) is $\sqrt{\sigma^2/n}$, and of a measured variance $\sigma^2\sqrt{2/(n-1)}$ for normal data. *Cited:* the Variance page in the sources. For $\sigma^2 = 4$ and $n = 100{,}000$:
+How far a measured value may sit from the truth: with $n$ points, [the standard error of a measured mean](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=368) is $\sqrt{\sigma^2/n}$, and of a measured variance $\sigma^2\sqrt{2/(n-1)}$ for normal data. *Cited:* the Variance page in the sources. For $\sigma^2 = 4$ and $n = 100{,}000$:
 
 $$
 \begin{aligned}

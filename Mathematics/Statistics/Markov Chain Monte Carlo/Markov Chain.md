@@ -21,10 +21,10 @@ Mathematics, Statistics, Markov Chain Monte Carlo. [[Stationary Distribution]] i
 
 **Textbooks**
 
-- Linear algebra textbook, section 10.4: [pages 565 to 571](../../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=565). Works transition matrices of small chains with numbers (Examples 1 and 2), state vectors stepped forward by multiplying by the matrix, and their limiting behaviour.
-- Probabilistic machine learning: advanced topics, sections 2.6.1 to 2.6.2: [pages 79 to 82](../../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=79). The Markov assumption, transition kernels and transition matrices, higher-order chains, and an application.
-- Probabilistic machine learning: an introduction, section 3.5: [page 121](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=121). A first-order Markov model, its state transition matrix, and M'th-order models.
-- Pattern recognition and machine learning, section 11.2.1: [pages 555 to 556](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=555). First-order Markov chains, homogeneous chains and transition probabilities, as the ground for MCMC.
+- Linear algebra textbook, section 10.4: [pages 565 to 571](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=565). Works transition matrices of small chains with numbers (Examples 1 and 2), state vectors stepped forward by multiplying by the matrix, and their limiting behaviour.
+- Probabilistic machine learning: advanced topics, sections 2.6.1 to 2.6.2: [pages 79 to 82](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=79). The Markov assumption, transition kernels and transition matrices, higher-order chains, and an application.
+- Probabilistic machine learning: an introduction, section 3.5: [page 121](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=121). A first-order Markov model, its state transition matrix, and M'th-order models.
+- Pattern recognition and machine learning, section 11.2.1: [pages 555 to 556](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=555). First-order Markov chains, homogeneous chains and transition probabilities, as the ground for MCMC.
 
 **Videos**
 

@@ -21,7 +21,7 @@ Information Technology, System Design. Idempotency is what makes [[Retry With Ba
 
 **Textbooks**
 
-- System design interview, chapter 10, Design a notification system, Reliability: [page 160](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=160). Works the duplicate-notification case: delivery cannot be exactly once, so each arriving event's ID is checked and an event seen before is discarded.
+- System design interview, chapter 10, Design a notification system, Reliability: [page 160](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=160). Works the duplicate-notification case: delivery cannot be exactly once, so each arriving event's ID is checked and an event seen before is discarded.
 - System design big archive, How to Design Good APIs: [pages 380 to 381](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=380). Which HTTP methods are idempotent (GET, HEAD, PUT, DELETE) and which are not (POST, PATCH), then idempotency keys kept in Redis or the database so a retry gets the original response.
 - System design big archive, A Cheatsheet on REST API Design Best Practices: [page 143](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=143). Idempotent endpoints for safe retries, especially for POST, and idempotency keys to deduplicate operations with side effects.
 

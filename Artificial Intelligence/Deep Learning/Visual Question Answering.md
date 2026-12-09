@@ -31,7 +31,7 @@ Artificial Intelligence, Deep Learning. Used by [[BLIP-VQA]]. The questions are 
 
 **Papers**
 
-- [T2I-CompBench++ paper, page 6](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6): Figure 3, the question for each noun phrase and the product of the chances of yes.
+- [T2I-CompBench++ paper, page 6](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6): Figure 3, the question for each noun phrase and the product of the chances of yes.
 
 **Our plans and chapters**
 

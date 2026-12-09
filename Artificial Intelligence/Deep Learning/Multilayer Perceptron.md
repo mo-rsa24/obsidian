@@ -29,8 +29,8 @@ Artificial Intelligence, Deep Learning. Needs: [[Embedding]] for the vector it r
 
 **Papers**
 
-- [ImageReward paper, page 4](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=4): the BLIP backbone with cross attention and an MLP.
-- [ImageReward paper, page 7](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=7): the model details the chapter cites.
+- [ImageReward paper, page 4](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=4): the BLIP backbone with cross attention and an MLP.
+- [ImageReward paper, page 7](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=7): the model details the chapter cites.
 
 **Our plans and chapters**
 

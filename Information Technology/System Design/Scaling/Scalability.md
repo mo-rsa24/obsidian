@@ -20,11 +20,11 @@ Information Technology, System Design. Horizontal scaling needs a [[Load Balance
 
 **Textbooks**
 
-- System design interview, chapter 1, Database scaling: [page 28](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=28). Works vertical scaling with real figures (a 24 TB RAM server on Amazon RDS, Stack Overflow serving 10 million monthly visitors from one master database in 2013) and its limits, then turns to horizontal scaling.
-- System design interview, chapter 1, Vertical scaling vs horizontal scaling: [page 9](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=9). Scale up against scale out, and why the hard ceiling and missing failover of one big server make large applications scale out.
+- System design interview, chapter 1, Database scaling: [page 28](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=28). Works vertical scaling with real figures (a 24 TB RAM server on Amazon RDS, Stack Overflow serving 10 million monthly visitors from one master database in 2013) and its limits, then turns to horizontal scaling.
+- System design interview, chapter 1, Vertical scaling vs horizontal scaling: [page 9](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=9). Scale up against scale out, and why the hard ceiling and missing failover of one big server make large applications scale out.
 - System design big archive, A crash course on architectural scalability: [pages 22 to 23](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=22). Scalability as a cost-effective strategy applied again and again, its three bottlenecks, and four techniques: load balancing, caching, event-driven processing and sharding.
-- AI engineering, chapter 9, Parallelism: [page 841](../../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=841). Replica parallelism, scaling a model service out by running more copies, with the bin-packing of 8B to 70B models onto 24 to 80 GB GPUs.
-- Systems analysis and design, chapter 8, Architecture design: [pages 310 to 311](../../../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=310). Client-server and n-tiered architectures called scalable because an overloaded server can be joined by another.
+- AI engineering, chapter 9, Parallelism: [page 841](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=841). Replica parallelism, scaling a model service out by running more copies, with the bin-packing of 8B to 70B models onto 24 to 80 GB GPUs.
+- Systems analysis and design, chapter 8, Architecture design: [pages 310 to 311](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=310). Client-server and n-tiered architectures called scalable because an overloaded server can be joined by another.
 
 **Videos**
 

@@ -92,7 +92,7 @@ Mathematics, Statistics, Distributions, Multivariate Normal Distribution. Needs:
 
 Every other row's grid columns agree with the closed form to six places.
 
-**How powers work.** Raising to a power multiplies the log by it ([exponent rules](../../../references/textbooks/algebra/algebra-handbook.pdf#page=109): $(e^{u})^w = e^{wu}$):
+**How powers work.** Raising to a power multiplies the log by it ([exponent rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109): $(e^{u})^w = e^{wu}$):
 
 $$
 \begin{aligned}
@@ -101,7 +101,7 @@ $$
 \end{aligned}
 $$
 
-This is the shape of [[Products And Quotients Of Diagonal Gaussians#How the product works]] with each $1/v$ replaced by $w/v$, so [completing the square](../../../references/textbooks/algebra/algebra-handbook.pdf#page=74) gives precision $P = w_a/v_a + w_b/v_b$ and mean $B/P$, and the same rule that $P$ must be above 0. On the pair:
+This is the shape of [[Products And Quotients Of Diagonal Gaussians#How the product works]] with each $1/v$ replaced by $w/v$, so [completing the square](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=74) gives precision $P = w_a/v_a + w_b/v_b$ and mean $B/P$, and the same rule that $P$ must be above 0. On the pair:
 
 $$
 \begin{aligned}

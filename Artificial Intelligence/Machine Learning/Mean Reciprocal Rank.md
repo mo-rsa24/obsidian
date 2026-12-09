@@ -21,8 +21,8 @@ Artificial Intelligence, Machine Learning. Its sibling recall@k sits on [[Precis
 
 **Textbooks**
 
-- Hands-on large language models, chapter 8, Scoring a single query with average precision: [pages 345 to 347](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=345). Teaches the idea under another name: with one relevant document, a system that ranks it first scores 1 and one that ranks it third scores 0.3, which is 1/3, so average precision on a one-answer query is the reciprocal rank and mean average precision is MRR.
-- AI engineering, chapter 6, Retrieval algorithms: [page 514](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=514). Names MRR beside NDCG and mean average precision as the metrics to use when the order of the retrieved documents matters; it works no example.
+- Hands-on large language models, chapter 8, Scoring a single query with average precision: [pages 345 to 347](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=345). Teaches the idea under another name: with one relevant document, a system that ranks it first scores 1 and one that ranks it third scores 0.3, which is 1/3, so average precision on a one-answer query is the reciprocal rank and mean average precision is MRR.
+- AI engineering, chapter 6, Retrieval algorithms: [page 514](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=514). Names MRR beside NDCG and mean average precision as the metrics to use when the order of the retrieved documents matters; it works no example.
 
 No shelf book defines MRR and works it; the back-of-book indexes do not list it.
 

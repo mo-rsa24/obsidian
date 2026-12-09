@@ -22,11 +22,11 @@ Mathematics, Statistics, Distributions. [[Probability Density Function]] holds t
 
 **Textbooks**
 
-- Introduction to probability for data science, section 5.1.5: [page 266](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=266). Defines the marginal PMF and the marginal PDF (Definition 5.3) and works the marginals of a uniform joint density (Example 5.7).
-- Pattern recognition and machine learning, section 1.2: [pages 32 to 33](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=32). The sum rule derived from counts in a grid of cells (Figure 1.10), with p(X) named the marginal probability because it is found by summing out Y (equation 1.10).
-- Deep learning textbook, section 3.4: [pages 74 to 75](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=74). The marginal probability by the sum rule for discrete variables and by an integral for continuous ones, and where the name comes from.
-- Mathematics for machine learning, section 6.3: [pages 189 to 190](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=189). The sum rule, also called the marginalization property, beside the product rule and Bayes' theorem.
-- Understanding deep learning, appendix C.1.2: [page 463](../../references/textbooks/machine-learning/understanding-deep-learning.pdf#page=463). Marginalization drawn on a joint distribution and its two marginals (Figure C.1).
+- Introduction to probability for data science, section 5.1.5: [page 266](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=266). Defines the marginal PMF and the marginal PDF (Definition 5.3) and works the marginals of a uniform joint density (Example 5.7).
+- Pattern recognition and machine learning, section 1.2: [pages 32 to 33](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=32). The sum rule derived from counts in a grid of cells (Figure 1.10), with p(X) named the marginal probability because it is found by summing out Y (equation 1.10).
+- Deep learning textbook, section 3.4: [pages 74 to 75](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=74). The marginal probability by the sum rule for discrete variables and by an integral for continuous ones, and where the name comes from.
+- Mathematics for machine learning, section 6.3: [pages 189 to 190](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=189). The sum rule, also called the marginalization property, beside the product rule and Bayes' theorem.
+- Understanding deep learning, appendix C.1.2: [page 463](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=463). Marginalization drawn on a joint distribution and its two marginals (Figure C.1).
 
 **Videos**
 

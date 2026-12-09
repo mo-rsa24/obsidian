@@ -33,8 +33,8 @@ Artificial Intelligence, Deep Learning. Needs: [[Embedding]] for the arrows and 
 
 **Papers**
 
-- [CLIP paper, page 2](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=2): Figure 1, the image and caption pairs landing close together.
-- [CLIP paper, pages 18 and 19](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=18): the stated limits, competitive with a supervised baseline on average, poor on fine-grained classes, struggles with counting.
+- [CLIP paper, page 2](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=2): Figure 1, the image and caption pairs landing close together.
+- [CLIP paper, pages 18 and 19](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=18): the stated limits, competitive with a supervised baseline on average, poor on fine-grained classes, struggles with counting.
 
 **Our plans and chapters**
 

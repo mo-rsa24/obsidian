@@ -20,11 +20,11 @@ Mathematics, Linear Algebra. Needs: [[Matrix]]. The determinant of a function's 
 
 **Textbooks**
 
-- Mathematics for machine learning, section 4.1: [pages 107 to 108](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=107). Example 4.2 reads the determinant as the signed volume of the parallelepiped the columns span: a 2 by 2 case as a parallelogram's area, with area 0 when the columns are dependent, then three columns in R³ worked to V = |det A| = 186.
-- Linear algebra textbook, section 3.5: [page 192](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=192). Theorem 3.5.4: the absolute value of a 2 by 2 determinant is the area of the parallelogram the two rows span, and of a 3 by 3 determinant the volume of the parallelepiped.
-- Deep learning textbook, section 2.11: [page 63](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=63). The determinant is the product of the eigenvalues and its absolute value measures how much multiplying by the matrix expands or contracts space: 0 loses all volume along some direction, 1 preserves volume.
-- Pattern classification, section 2.5.2: [page 54](../references/textbooks/machine-learning/pattern-classification.pdf#page=54). The contours of a Gaussian are hyperellipsoids whose volume is V = V_d |Σ|^(1/2) r^d, so the covariance's determinant sets how much volume the density spreads over.
-- Algebra handbook, matrices, inverse of a 2 by 2 matrix: [page 93](../references/textbooks/algebra/algebra-handbook.pdf#page=93). The 2 by 2 determinant ad − bc, the rule that a matrix has an inverse only when its determinant is not 0, and a worked inverse that divides by the determinant.
+- Mathematics for machine learning, section 4.1: [pages 107 to 108](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=107). Example 4.2 reads the determinant as the signed volume of the parallelepiped the columns span: a 2 by 2 case as a parallelogram's area, with area 0 when the columns are dependent, then three columns in R³ worked to V = |det A| = 186.
+- Linear algebra textbook, section 3.5: [page 192](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=192). Theorem 3.5.4: the absolute value of a 2 by 2 determinant is the area of the parallelogram the two rows span, and of a 3 by 3 determinant the volume of the parallelepiped.
+- Deep learning textbook, section 2.11: [page 63](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=63). The determinant is the product of the eigenvalues and its absolute value measures how much multiplying by the matrix expands or contracts space: 0 loses all volume along some direction, 1 preserves volume.
+- Pattern classification, section 2.5.2: [page 54](http://127.0.0.1:8765/machine-learning/pattern-classification.pdf#page=54). The contours of a Gaussian are hyperellipsoids whose volume is V = V_d |Σ|^(1/2) r^d, so the covariance's determinant sets how much volume the density spreads over.
+- Algebra handbook, matrices, inverse of a 2 by 2 matrix: [page 93](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=93). The 2 by 2 determinant ad − bc, the rule that a matrix has an inverse only when its determinant is not 0, and a worked inverse that divides by the determinant.
 
 **Our plans and chapters**
 

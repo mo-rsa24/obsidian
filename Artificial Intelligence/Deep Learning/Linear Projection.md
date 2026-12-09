@@ -34,7 +34,7 @@ Left, the miniature: two caption read-outs times $W_t$ and two picture summaries
 
 **Textbooks**
 
-- Probabilistic machine learning: advanced topics, section 16.2.1: [page 657](../../Mathematics/references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=657). The linear layer f(x) = Wx + b as the most basic building block of a network, and why a stack of linear layers collapses to one matrix, which is what activation functions between them prevent.
+- Probabilistic machine learning: advanced topics, section 16.2.1: [page 657](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=657). The linear layer f(x) = Wx + b as the most basic building block of a network, and why a stack of linear layers collapses to one matrix, which is what activation functions between them prevent.
 
 **Videos**
 
@@ -44,8 +44,8 @@ Left, the miniature: two caption read-outs times $W_t$ and two picture summaries
 
 **Papers**
 
-- [CLIP paper, page 4](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=4): "We instead use only a linear projection to map from each encoder's representation to the multi-modal embedding space", against the nonlinear projection of Bachman and others and Chen and others.
-- [CLIP paper, page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=5): Figure 3's pseudocode, where the learned projections W_i and W_t carry each encoder's output into the shared space before the l2 normalisation.
+- [CLIP paper, page 4](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=4): "We instead use only a linear projection to map from each encoder's representation to the multi-modal embedding space", against the nonlinear projection of Bachman and others and Chen and others.
+- [CLIP paper, page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/learning-transferable-visual-models-from-natural-language-supervision.pdf#page=5): Figure 3's pseudocode, where the learned projections W_i and W_t carry each encoder's output into the shared space before the l2 normalisation.
 
 **Our plans and chapters**
 

@@ -23,7 +23,7 @@ Information Technology, DevOps. Traces are one of the three signals [[Observabil
 
 **Textbooks**
 
-- AI engineering, chapter 10, Logs and traces: [page 887](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=887). A trace as related events linked into one timeline of a request's path through the system, with the time and cost of each step, shown as a LangSmith trace on the next page.
+- AI engineering, chapter 10, Logs and traces: [page 887](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=887). A trace as related events linked into one timeline of a request's path through the system, with the time and cost of each step, shown as a LangSmith trace on the next page.
 
 **Videos**
 

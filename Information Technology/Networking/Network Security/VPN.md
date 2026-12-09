@@ -20,8 +20,8 @@ Information Technology, Networking, Network Security. It joins two private addre
 
 **Textbooks**
 
-- Computer networking: a top-down approach, section 8.7.1, IPsec and virtual private networks (VPNs): [pages 668 to 669](../../../Mathematics/references/textbooks/system-design/computer-networking-a-top-down-approach.pdf#page=668). A private network is costly to build from its own routers and links, so a VPN sends the institution's traffic over the public internet instead: a headquarters, a branch office and a salesperson in a hotel, plain IPv4 inside each site and IPsec datagrams between them.
-- Computer networking: a top-down approach, sections 8.7.3 and 8.7.4, Security associations and the IPsec datagram: [pages 671 to 673](../../../Mathematics/references/textbooks/system-design/computer-networking-a-top-down-approach.pdf#page=671). The tunnel worked between router R1 at headquarters (172.16.1/24) and R2 at the branch (172.16.2/24): the original datagram encrypted whole and carried behind a new IP header, which every router in between forwards as an ordinary datagram.
+- Computer networking: a top-down approach, section 8.7.1, IPsec and virtual private networks (VPNs): [pages 668 to 669](http://127.0.0.1:8765/system-design/computer-networking-a-top-down-approach.pdf#page=668). A private network is costly to build from its own routers and links, so a VPN sends the institution's traffic over the public internet instead: a headquarters, a branch office and a salesperson in a hotel, plain IPv4 inside each site and IPsec datagrams between them.
+- Computer networking: a top-down approach, sections 8.7.3 and 8.7.4, Security associations and the IPsec datagram: [pages 671 to 673](http://127.0.0.1:8765/system-design/computer-networking-a-top-down-approach.pdf#page=671). The tunnel worked between router R1 at headquarters (172.16.1/24) and R2 at the branch (172.16.2/24): the original datagram encrypted whole and carried behind a new IP header, which every router in between forwards as an ordinary datagram.
 
 **Videos**
 

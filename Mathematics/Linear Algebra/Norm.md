@@ -21,10 +21,10 @@ Mathematics, Linear Algebra. [[Dot Product]] gives the Euclidean norm as the squ
 
 **Textbooks**
 
-- Linear algebra textbook, section 3.2: [pages 156 to 159](../references/textbooks/linear-algebra/linear-algebra-textbook.pdf#page=156). The norm as length by Pythagoras (Definition 1), unit vectors and normalising (2, 2, −1) in Example 2, then distance in Rⁿ worked on two vectors in R⁴ (Example 4).
-- Mathematics for machine learning, section 3.1: [pages 77 to 78](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=77). Norms in general, then the Manhattan and Euclidean norms with the set of vectors of norm 1 drawn for each (Figure 3.3).
-- Deep learning textbook, section 2.5: [pages 55 to 56](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=55). The Lp family, the L2 and squared L2 norms, the L1 norm and when machine learning prefers it, and the max norm.
-- Understanding deep learning, appendix B.3.2: [page 456](../references/textbooks/machine-learning/understanding-deep-learning.pdf#page=456). The ℓp norm, the Euclidean norm as length, the ∞ norm, and the Frobenius norm of a matrix.
+- Linear algebra textbook, section 3.2: [pages 156 to 159](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=156). The norm as length by Pythagoras (Definition 1), unit vectors and normalising (2, 2, −1) in Example 2, then distance in Rⁿ worked on two vectors in R⁴ (Example 4).
+- Mathematics for machine learning, section 3.1: [pages 77 to 78](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=77). Norms in general, then the Manhattan and Euclidean norms with the set of vectors of norm 1 drawn for each (Figure 3.3).
+- Deep learning textbook, section 2.5: [pages 55 to 56](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=55). The Lp family, the L2 and squared L2 norms, the L1 norm and when machine learning prefers it, and the max norm.
+- Understanding deep learning, appendix B.3.2: [page 456](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=456). The ℓp norm, the Euclidean norm as length, the ∞ norm, and the Frobenius norm of a matrix.
 
 **Videos**
 

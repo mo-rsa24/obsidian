@@ -22,10 +22,10 @@ Mathematics, Statistics, Bayesian Inference. [[Likelihood]] and [[Posterior Dist
 
 **Textbooks**
 
-- Probabilistic machine learning: an introduction, sections 4.6.1 and 4.6.2: [pages 150 to 151](../../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=150). Works with numbers: a conjugate prior keeps the posterior in the prior's own family, shown on a coin with prior Be(2, 2) against the flat prior Be(1, 1) under the same likelihood Be(5, 2).
-- Introduction to probability for data science, sections 8.3.1 and 8.3.2: [pages 519 to 521](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=519). The trio of likelihood, prior and posterior, the prior that ML lacks and MAP adds (page 520), and what a prior's shape says, from a delta prior that ignores the data to a uniform one (Figure 8.15, page 521).
-- Mathematics for machine learning, section 6.3: [page 191](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=191). The prior p(x) as what is known about an unobserved variable before observing y, inside Bayes' theorem.
-- Deep learning textbook, section 5.6: [pages 151 to 152](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=151). The prior probability distribution p(θ) as knowledge of θ before observing data, usually chosen broad, then combined with the likelihood by Bayes' rule.
+- Probabilistic machine learning: an introduction, sections 4.6.1 and 4.6.2: [pages 150 to 151](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=150). Works with numbers: a conjugate prior keeps the posterior in the prior's own family, shown on a coin with prior Be(2, 2) against the flat prior Be(1, 1) under the same likelihood Be(5, 2).
+- Introduction to probability for data science, sections 8.3.1 and 8.3.2: [pages 519 to 521](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=519). The trio of likelihood, prior and posterior, the prior that ML lacks and MAP adds (page 520), and what a prior's shape says, from a delta prior that ignores the data to a uniform one (Figure 8.15, page 521).
+- Mathematics for machine learning, section 6.3: [page 191](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=191). The prior p(x) as what is known about an unobserved variable before observing y, inside Bayes' theorem.
+- Deep learning textbook, section 5.6: [pages 151 to 152](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=151). The prior probability distribution p(θ) as knowledge of θ before observing data, usually chosen broad, then combined with the likelihood by Bayes' rule.
 
 **Videos**
 

@@ -21,9 +21,9 @@ Information Technology, System Design. A [[Webhook]] and a [[WebSocket]] are the
 
 **Textbooks**
 
-- System design interview, chapter 12, Design a chat system, Polling and Long polling: [pages 180 to 182](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=180). Polling and then long polling as two ways to fake a server-initiated message, with long polling's three drawbacks: the sender may reach a different server, the server cannot tell a client has gone, and quiet users still reconnect after every timeout.
+- System design interview, chapter 12, Design a chat system, Polling and Long polling: [pages 180 to 182](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=180). Polling and then long polling as two ways to fake a server-initiated message, with long polling's three drawbacks: the sender may reach a different server, the server cannot tell a client has gone, and quiet users still reconnect after every timeout.
 - System design big archive, Can a web server provide real-time updates?: [pages 425 to 426](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=425). Short polling, where the browser keeps asking, against long polling, where the server holds the answer until new data arrives, beside WebSocket and server-sent events.
-- System design interview, chapter 15, Design Google Drive, Notification service: [pages 259 to 260](../../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=259). Chooses long polling over WebSocket for file-change notifications because they are rare and one-way, and walks a client reopening its long poll after each change or timeout.
+- System design interview, chapter 15, Design Google Drive, Notification service: [pages 259 to 260](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=259). Chooses long polling over WebSocket for file-change notifications because they are rare and one-way, and walks a client reopening its long poll after each change or timeout.
 
 **Videos**
 

@@ -21,12 +21,12 @@ Mathematics, Statistics. Two methods already have notes: [[Inverse Transform Sam
 
 **Textbooks**
 
-- Pattern recognition and machine learning, chapter 11: [pages 539 to 550](../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=539). Why expectations need samples, ancestral sampling of a directed graph (page 541), standard distributions from transformed uniforms (page 542), rejection sampling (page 544) and importance sampling (page 548).
-- Introduction to probability for data science, section 4.8: [pages 245 to 251](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=245). Generates random numbers for any PDF by running a uniform through the inverse CDF, in Python, with Gaussian and exponential examples.
-- Deep learning textbook, section 17.1: [pages 606 to 608](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=606). Why machine learning samples at all (Monte Carlo estimates of sums and integrals, and sampling as the goal of a generative model), then the basics of Monte Carlo sampling.
-- Probabilistic machine learning: advanced topics, sections 11.3 to 11.5: [pages 513 to 521](../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=513). Inverse-CDF sampling drawn for N(3, 1), then rejection and importance sampling.
-- AI engineering, chapter 2, Sampling: [pages 188 to 199](../references/textbooks/ai-engineering/ai-engineering.pdf#page=188). How a language model picks its next token: logits, softmax, temperature, top-k, top-p and stopping conditions.
-- Introduction to statistics (Wits lecture notes), section 1.3: [page 11](../references/textbooks/statistics/introduction-to-statistics.pdf#page=11). A sample of a population: the population is every item under study, the sample is the part picked to represent it, and sampling names the techniques that pick it.
+- Pattern recognition and machine learning, chapter 11: [pages 539 to 550](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=539). Why expectations need samples, ancestral sampling of a directed graph (page 541), standard distributions from transformed uniforms (page 542), rejection sampling (page 544) and importance sampling (page 548).
+- Introduction to probability for data science, section 4.8: [pages 245 to 251](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=245). Generates random numbers for any PDF by running a uniform through the inverse CDF, in Python, with Gaussian and exponential examples.
+- Deep learning textbook, section 17.1: [pages 606 to 608](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=606). Why machine learning samples at all (Monte Carlo estimates of sums and integrals, and sampling as the goal of a generative model), then the basics of Monte Carlo sampling.
+- Probabilistic machine learning: advanced topics, sections 11.3 to 11.5: [pages 513 to 521](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=513). Inverse-CDF sampling drawn for N(3, 1), then rejection and importance sampling.
+- AI engineering, chapter 2, Sampling: [pages 188 to 199](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=188). How a language model picks its next token: logits, softmax, temperature, top-k, top-p and stopping conditions.
+- Introduction to statistics (Wits lecture notes), section 1.3: [page 11](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=11). A sample of a population: the population is every item under study, the sample is the part picked to represent it, and sampling names the techniques that pick it.
 
 **Videos**
 
@@ -39,7 +39,7 @@ Mathematics, Statistics. Two methods already have notes: [[Inverse Transform Sam
 
 **Papers**
 
-- Chan 2024, Tutorial on diffusion models for imaging and vision, section 3.1: [pages 44 to 45](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=44). Why the inverse CDF works in one dimension and fails in many, and why sampling instead climbs toward high p(x).
+- Chan 2024, Tutorial on diffusion models for imaging and vision, section 3.1: [pages 44 to 45](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=44). Why the inverse CDF works in one dimension and fails in many, and why sampling instead climbs toward high p(x).
 
 **Our plans and chapters**
 

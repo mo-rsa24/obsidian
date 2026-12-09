@@ -39,7 +39,7 @@ Mathematics, Statistics. Needs: the mean and variance of a variable. For two yes
 
 Navigation: 📋 [[#Table of contents]] | [[#Worked example on the 20-product table]] ➡️
 
-Textbook: [Introduction to probability for data science, 5.2 joint expectation: covariance (Definition 5.12, Theorem 5.3), PDF p. 278](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=278) · [the correlation coefficient (Definition 5.13), PDF p. 279](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=279) · [why the joint expectation is the product $E[XY]$, PDF p. 274](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=274) · [the variance of a Bernoulli variable (Theorem 3.6), PDF p. 154](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=154). The PDF page numbers are the file's; the book prints numbers 16 lower (page 278 prints 262).
+Textbook: [Introduction to probability for data science, 5.2 joint expectation: covariance (Definition 5.12, Theorem 5.3), PDF p. 278](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=278) · [the correlation coefficient (Definition 5.13), PDF p. 279](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=279) · [why the joint expectation is the product $E[XY]$, PDF p. 274](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=274) · [the variance of a Bernoulli variable (Theorem 3.6), PDF p. 154](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=154). The PDF page numbers are the file's; the book prints numbers 16 lower (page 278 prints 262).
 
 In plain words: a reviewer and a judge each give pass or fail on the same products. If the judge passes the products the reviewer passes and fails the ones the reviewer fails, the two columns move together and the correlation is near $1$. If the judge's verdicts tell you nothing about the reviewer's, it is near $0$. If the judge passes exactly what the reviewer fails, it is $-1$.
 
@@ -283,7 +283,7 @@ Navigation: ⬅️ [[#Other ways]] | 📋 [[#Table of contents]] | [[#How this w
 **Taught in.**
 
 - [Step 5 of the worked example for validating an LLM judge](/Users/molefemolefe/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/drips/combine-validating-an-llm-judge/checks/worked-example-latex.md#step-5-raos-identity-kappa--q-times-phi), which states phi's formula and leaves its derivation out.
-- [Rao and Callison-Burch, section 4.1](/Users/molefemolefe/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/sources/agreement-metrics-for-llm-judges/paper/2606.00093.pdf#page=5), the proof that the five coefficients coincide on binary verdicts (PDF pages 4 and 5).
+- [Rao and Callison-Burch, section 4.1](http://127.0.0.1:8766/ai-engineering/prototype-product-data-validation-end-to-end/sources/agreement-metrics-for-llm-judges/paper/2606.00093.pdf#page=5), the proof that the five coefficients coincide on binary verdicts (PDF pages 4 and 5).
 
 **Applied in.**
 
@@ -331,10 +331,10 @@ Nothing on Mahesh Huddar's channel covers the phi or Matthews coefficient, and n
 
 **Textbooks**
 
-- Introduction to probability for data science, sections 5.2.2 to 5.2.3: [pages 279 to 281](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=279). Defines ρ as covariance over the root of the two variances (Definition 5.13), reads it as the cosine of an angle so it stays between −1 and 1, relates it to independence (Theorem 5.5), and computes it in MATLAB and Python.
-- Mathematics for machine learning, section 6.4.1: [page 197](../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=197). Correlation as the normalised covariance (Definition 6.8), with a figure of positively and negatively correlated data.
-- Probabilistic machine learning: an introduction, section 3.1.2: [pages 102 to 103](../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=102). The Pearson correlation, a figure of point clouds with their ρ showing it measures linearity and not slope, the correlation matrix, and spurious correlation between unrelated series.
-- Introduction to statistics, section 6.3.1, Correlation Coefficient: [page 117](../references/textbooks/statistics/introduction-to-statistics.pdf#page=117). Defines the population correlation ρxy as cov(X, Y) over the root of var(X)var(Y), after reading correlation as the strength of a linear relationship, 0 for unrelated variables and 1 for an exact one.
+- Introduction to probability for data science, sections 5.2.2 to 5.2.3: [pages 279 to 281](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=279). Defines ρ as covariance over the root of the two variances (Definition 5.13), reads it as the cosine of an angle so it stays between −1 and 1, relates it to independence (Theorem 5.5), and computes it in MATLAB and Python.
+- Mathematics for machine learning, section 6.4.1: [page 197](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=197). Correlation as the normalised covariance (Definition 6.8), with a figure of positively and negatively correlated data.
+- Probabilistic machine learning: an introduction, section 3.1.2: [pages 102 to 103](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=102). The Pearson correlation, a figure of point clouds with their ρ showing it measures linearity and not slope, the correlation matrix, and spurious correlation between unrelated series.
+- Introduction to statistics, section 6.3.1, Correlation Coefficient: [page 117](http://127.0.0.1:8765/statistics/introduction-to-statistics.pdf#page=117). Defines the population correlation ρxy as cov(X, Y) over the root of var(X)var(Y), after reading correlation as the strength of a linear relationship, 0 for unrelated variables and 1 for an exact one.
 
 **Videos**
 

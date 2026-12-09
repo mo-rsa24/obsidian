@@ -22,7 +22,7 @@ Information Technology, System Design. A [[Load Balancer]] is a reverse proxy wi
 **Textbooks**
 
 - System design big archive, Forward proxy versus reverse proxy: [pages 397 to 398](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=397). The two side by side: a forward proxy acts for users (protecting them, blocking sites, caching pages), a reverse proxy acts for servers (spreading traffic, handling TLS, shielding the backend from DDoS attacks).
-- Grokking the system design interview, section 15, Proxy server: [pages 18 to 19](../../../Mathematics/references/textbooks/system-design/grokking-the-system-design-interview.pdf#page=18). Open, anonymous and transparent proxies, then the reverse proxy that fetches from servers and answers as if it were the origin.
+- Grokking the system design interview, section 15, Proxy server: [pages 18 to 19](http://127.0.0.1:8765/system-design/grokking-the-system-design-interview.pdf#page=18). Open, anonymous and transparent proxies, then the reverse proxy that fetches from servers and answers as if it were the origin.
 - System design big archive, Load balancers vs API gateways vs reverse proxy: [pages 312 to 313](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=312). How a reverse proxy overlaps with a load balancer and an API gateway, and how the three can work together.
 - System design big archive, Why is Nginx so popular?: [pages 431 to 432](../../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=431). Nginx as the common reverse proxy, with load balancing, caching and TLS termination listed among its roles.
 

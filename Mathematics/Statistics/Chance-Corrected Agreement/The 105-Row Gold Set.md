@@ -89,7 +89,7 @@ The good judge misses 3.1% of bad products, yet 30% of what it passes is wrong, 
 
 Navigation: ⬅️ [[#Why the wrong-pass share misleads on this mix]] | 📋 [[#Table of contents]] | [[#Other ways]] ➡️
 
-Textbook: [Introduction to probability for data science, 3.5.2 binomial random variable, p. 159](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=159)
+Textbook: [Introduction to probability for data science, 3.5.2 binomial random variable, p. 159](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=159)
 
 **The 90% upper bound on a rate** after $k$ events in $n$ cases is the exact binomial bound, defined in [[Selective Evaluation#The exact binomial upper bound]]. With $k = 0$ it is $1 - 0.1^{1/n}$.
 

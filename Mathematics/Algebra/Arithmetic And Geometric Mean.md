@@ -39,7 +39,7 @@ Mathematics, Algebra. Needs: squares and square roots of positive numbers, and t
 
 Navigation: 📋 [[#Table of contents]] | [[#Worked example on small numbers]] ➡️
 
-Textbook: [Algebra handbook, ch. 19, p. 169, the arithmetic and geometric means](../references/textbooks/algebra/algebra-handbook.pdf#page=169)
+Textbook: [Algebra handbook, ch. 19, p. 169, the arithmetic and geometric means](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=169)
 
 **Arithmetic mean**, also the average: add the two numbers and halve the sum, $\frac{a+b}{2}$. **Geometric mean**: multiply the two numbers and take the square root of the product, $\sqrt{ab}$. Both are a "middle" of $a$ and $b$, and the inequality says which middle is larger.
 
@@ -87,7 +87,7 @@ Navigation: ⬅️ [[#What it is and why it is here]] | 📋 [[#Table of content
 
 Navigation: ⬅️ [[#Worked example on small numbers]] | 📋 [[#Table of contents]] | [[#Using it on q]] ➡️
 
-Textbook: [Algebra handbook, ch. 7, p. 42, the addition and division properties of inequalities](../references/textbooks/algebra/algebra-handbook.pdf#page=42). That page teaches the two moves in steps 4 and 5. It does not teach this inequality, and the handbook's chapter 19 (p. 169) only defines the two means.
+Textbook: [Algebra handbook, ch. 7, p. 42, the addition and division properties of inequalities](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=42). That page teaches the two moves in steps 4 and 5. It does not teach this inequality, and the handbook's chapter 19 (p. 169) only defines the two means.
 
 Let $a \ge 0$ and $b \ge 0$, so that $\sqrt{a}$ and $\sqrt{b}$ are real numbers.
 
@@ -265,7 +265,7 @@ Navigation: ⬅️ [[#Other ways]] | 📋 [[#Table of contents]] | [[#How this w
 **Taught in.**
 
 - [Step 5 of the worked example for validating an LLM judge](/Users/molefemolefe/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/drips/combine-validating-an-llm-judge/checks/worked-example-latex.md#step-5-raos-identity-kappa--q-times-phi), which states $q \le 1$ and leaves the inequality unproved.
-- [Rao and Callison-Burch, section 4.2](/Users/molefemolefe/goal-setting/learning/ai-engineering/prototype-product-data-validation-end-to-end/sources/agreement-metrics-for-llm-judges/paper/2606.00093.pdf#page=5), which cites the inequality in one clause (PDF page 5).
+- [Rao and Callison-Burch, section 4.2](http://127.0.0.1:8766/ai-engineering/prototype-product-data-validation-end-to-end/sources/agreement-metrics-for-llm-judges/paper/2606.00093.pdf#page=5), which cites the inequality in one clause (PDF page 5).
 
 **Applied in.**
 

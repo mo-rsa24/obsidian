@@ -21,10 +21,10 @@ Mathematics, Statistics, Distributions. [[Inverse Transform Sampling]] turns a d
 
 **Textbooks**
 
-- Introduction to probability for data science, section 4.1: [pages 188 to 195](../../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=188). Builds the intuition of probability per unit length, defines the PDF and its properties (Definitions 4.1 and 4.2), works several densities with numbers (Examples 4.1 to 4.3), and connects it to the PMF.
-- Mathematics for machine learning, section 6.2.2: [pages 186 to 188](../../references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=186). The density and the CDF (Definitions 6.1 and 6.2), a uniform example (Example 6.3), and discrete against continuous distributions side by side.
-- Pattern recognition and machine learning, section 1.2.1: [pages 36 to 37](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=36). The density's two conditions (equations 1.25 and 1.26), its link to the CDF, and why a density picks up a Jacobian factor under a change of variable.
-- Deep learning textbook, section 3.3.2: [page 74](../../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=74). The properties a PDF must satisfy, and why p(x) gives the probability of a small region p(x)δx, not of a point.
+- Introduction to probability for data science, section 4.1: [pages 188 to 195](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=188). Builds the intuition of probability per unit length, defines the PDF and its properties (Definitions 4.1 and 4.2), works several densities with numbers (Examples 4.1 to 4.3), and connects it to the PMF.
+- Mathematics for machine learning, section 6.2.2: [pages 186 to 188](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=186). The density and the CDF (Definitions 6.1 and 6.2), a uniform example (Example 6.3), and discrete against continuous distributions side by side.
+- Pattern recognition and machine learning, section 1.2.1: [pages 36 to 37](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=36). The density's two conditions (equations 1.25 and 1.26), its link to the CDF, and why a density picks up a Jacobian factor under a change of variable.
+- Deep learning textbook, section 3.3.2: [page 74](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=74). The properties a PDF must satisfy, and why p(x) gives the probability of a small region p(x)δx, not of a point.
 
 **Videos**
 

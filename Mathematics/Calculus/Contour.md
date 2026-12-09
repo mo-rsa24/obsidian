@@ -21,10 +21,10 @@ Mathematics, Calculus. Needs: [[Gradient]]. For a density, a contour is every po
 
 **Textbooks**
 
-- Calculus textbook, section 13.1: [pages 933 to 934](../references/textbooks/calculus/calculus-textbook.pdf#page=933). Cuts the surface z = f(x, y) with the plane z = k to define a level curve, then works two: y² − x² = k gives hyperbolas (crossing lines at k = 0) and 4x² + y² = k gives ellipses.
-- Pattern recognition and machine learning, section 2.3: [page 103](../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=103). Figure 2.8 draws the contours of a 2D Gaussian for three covariances: tilted ellipses for a general one, axis-aligned ellipses for a diagonal one and concentric circles for the identity.
-- Probabilistic machine learning: an introduction, section 3.2.2: [pages 107 to 108](../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=107). Shows the level sets of a Gaussian's log probability are sets of constant Mahalanobis distance, and with the covariance's eigendecomposition that they are ellipses, the eigenvectors giving the orientation and the eigenvalues the elongation.
-- Calculus textbook, section 13.6: [page 989](../references/textbooks/calculus/calculus-textbook.pdf#page=989). Gradients are normal to level curves: at a point on the curve f(x, y) = c the gradient is perpendicular to the curve, so on a contour map it points across the contour lines.
+- Calculus textbook, section 13.1: [pages 933 to 934](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=933). Cuts the surface z = f(x, y) with the plane z = k to define a level curve, then works two: y² − x² = k gives hyperbolas (crossing lines at k = 0) and 4x² + y² = k gives ellipses.
+- Pattern recognition and machine learning, section 2.3: [page 103](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=103). Figure 2.8 draws the contours of a 2D Gaussian for three covariances: tilted ellipses for a general one, axis-aligned ellipses for a diagonal one and concentric circles for the identity.
+- Probabilistic machine learning: an introduction, section 3.2.2: [pages 107 to 108](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=107). Shows the level sets of a Gaussian's log probability are sets of constant Mahalanobis distance, and with the covariance's eigendecomposition that they are ellipses, the eigenvectors giving the orientation and the eigenvalues the elongation.
+- Calculus textbook, section 13.6: [page 989](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=989). Gradients are normal to level curves: at a point on the curve f(x, y) = c the gradient is perpendicular to the curve, so on a contour map it points across the contour lines.
 
 **Videos**
 
@@ -33,7 +33,7 @@ Mathematics, Calculus. Needs: [[Gradient]]. For a density, a contour is every po
 
 **Papers**
 
-- Chan 2024, Tutorial on diffusion models for imaging and vision: [page 49](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=49). Figure 3.6 draws the score's arrows over the contour map of a two-Gaussian mixture, so each arrow shows which way a point travels across the contours towards a basin.
+- Chan 2024, Tutorial on diffusion models for imaging and vision: [page 49](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=49). Figure 3.6 draws the score's arrows over the contour map of a two-Gaussian mixture, so each arrow shows which way a point travels across the contours towards a basin.
 
 **Our plans and chapters**
 

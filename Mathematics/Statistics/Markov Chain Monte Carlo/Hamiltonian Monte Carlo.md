@@ -21,8 +21,8 @@ Mathematics, Statistics, Markov Chain Monte Carlo. [[Annealed MCMC]] uses its un
 
 **Textbooks**
 
-- Pattern recognition and machine learning, section 11.5: [pages 564 to 569](../../references/textbooks/machine-learning/pattern-recognition-and-machine-learning.pdf#page=564). Dynamical systems with position, momentum and the Hamiltonian, the leapfrog discretization, then hybrid Monte Carlo with its Metropolis accept step.
-- Probabilistic machine learning: advanced topics, sections 12.5.1 to 12.5.4: [pages 543 to 547](../../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=543). Hamiltonian mechanics, integrating Hamilton's equations (Euler, modified Euler, leapfrog), the HMC algorithm, and tuning its step count with NUTS and its step size.
+- Pattern recognition and machine learning, section 11.5: [pages 564 to 569](http://127.0.0.1:8765/machine-learning/pattern-recognition-and-machine-learning.pdf#page=564). Dynamical systems with position, momentum and the Hamiltonian, the leapfrog discretization, then hybrid Monte Carlo with its Metropolis accept step.
+- Probabilistic machine learning: advanced topics, sections 12.5.1 to 12.5.4: [pages 543 to 547](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=543). Hamiltonian mechanics, integrating Hamilton's equations (Euler, modified Euler, leapfrog), the HMC algorithm, and tuning its step count with NUTS and its step size.
 
 **Videos**
 
@@ -34,8 +34,8 @@ Mathematics, Statistics, Markov Chain Monte Carlo. [[Annealed MCMC]] uses its un
 
 **Papers**
 
-- Du and others 2023, Reduce, reuse, recycle: compositional generation with energy-based diffusion models and MCMC, appendix B.1: [pages 12 to 14](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/compositional-generation-with-energy-based-diffusion-models-and-mcmc.pdf#page=12). HMC with the leapfrog integrator and its simplified accept probability (Algorithm 2), the unadjusted U-HMC, and partial momentum refreshment (Algorithm 3).
-- Sjöberg and others 2023, MCMC-correction of score-based diffusion models for model composition, section 2.4: [page 4](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/mcmc-correction-of-score-based-diffusion-models-for-model-composition.pdf#page=4). U-HMC with momenta and leapfrog steps under a learned score, and the accept step that turns it into standard HMC.
+- Du and others 2023, Reduce, reuse, recycle: compositional generation with energy-based diffusion models and MCMC, appendix B.1: [pages 12 to 14](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/compositional-generation-with-energy-based-diffusion-models-and-mcmc.pdf#page=12). HMC with the leapfrog integrator and its simplified accept probability (Algorithm 2), the unadjusted U-HMC, and partial momentum refreshment (Algorithm 3).
+- Sjöberg and others 2023, MCMC-correction of score-based diffusion models for model composition, section 2.4: [page 4](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/sampling-composed-models/mcmc-correction-of-score-based-diffusion-models-for-model-composition.pdf#page=4). U-HMC with momenta and leapfrog steps under a learned score, and the accept step that turns it into standard HMC.
 
 **Our plans and chapters**
 

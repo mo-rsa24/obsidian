@@ -20,7 +20,7 @@ Mathematics, Statistics, Hypothesis Testing. It approximates the one-sided [[Con
 
 **Textbooks**
 
-- Pattern classification (Duda, Hart and Stork), section 9.6.2, Binomial confidence interval for a test error rate: [pages 562 to 563](../../references/textbooks/machine-learning/pattern-classification.pdf#page=562). Models k errors in n test samples as binomial and reads a 95% band off Figure 9.10: no errors on 50 samples still allows a true error rate up to 8%, and more than 250 error-free samples are needed to be sure it is below 2%. Its band is two-sided and read off a chart, so it sits above the one-sided 3/50 = 6%.
+- Pattern classification (Duda, Hart and Stork), section 9.6.2, Binomial confidence interval for a test error rate: [pages 562 to 563](http://127.0.0.1:8765/machine-learning/pattern-classification.pdf#page=562). Models k errors in n test samples as binomial and reads a 95% band off Figure 9.10: no errors on 50 samples still allows a true error rate up to 8%, and more than 250 error-free samples are needed to be sure it is below 2%. Its band is two-sided and read off a chart, so it sits above the one-sided 3/50 = 6%.
 
 No other shelf book names the rule of three or works a zero-event bound; `find-examples.py` found only the Duda page.
 

@@ -21,7 +21,7 @@ Information Technology. In this vault it is met as the fake that stands in for a
 
 **Textbooks**
 
-- Systems analysis and design, chapter 12, Testing, test planning: [page 477](../Mathematics/references/textbooks/system-design/systems-analysis-and-design.pdf#page=477). Stubs as placeholders for unfinished modules that return a hardcoded value or show a message, so the modules around them can be tested, worked on a main menu whose five functions are each stubbed.
+- Systems analysis and design, chapter 12, Testing, test planning: [page 477](http://127.0.0.1:8765/system-design/systems-analysis-and-design.pdf#page=477). Stubs as placeholders for unfinished modules that return a hardcoded value or show a message, so the modules around them can be tested, worked on a main menu whose five functions are each stubbed.
 
 **Videos**
 

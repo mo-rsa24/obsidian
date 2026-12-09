@@ -37,8 +37,8 @@ The detector only knows the classes of MS-COCO, a limited set at one level of de
 
 **Papers**
 
-- [GenEval paper, page 5](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=5): the detector, its training set and the colour step.
-- [GenEval paper, pages 7 and 9](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=7): the failure modes and the stated limit.
+- [GenEval paper, page 5](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=5): the detector, its training set and the colour step.
+- [GenEval paper, pages 7 and 9](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/geneval-object-focused-framework-for-evaluating-text-to-image-alignment.pdf#page=7): the failure modes and the stated limit.
 
 **Our plans and chapters**
 

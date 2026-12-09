@@ -143,7 +143,7 @@ Navigation: ⬅️ [[#The form of the three knobs]] | 📋 [[#Table of contents|
      x2: p(x|c)^2 0.010000, guided 0.025000
    ```
 
-6. Another way to the temperature rows, by hand: by the [exponent rules](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=109), $(e^{a})^\beta = e^{\beta a}$, so $\beta = 2$ at $x = 2$ is $e^{-4} = 0.018316$ and $\beta = 0.5$ at $x = 2$ is $e^{-1} = 0.367879$.
+6. Another way to the temperature rows, by hand: by the [exponent rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109), $(e^{a})^\beta = e^{\beta a}$, so $\beta = 2$ at $x = 2$ is $e^{-4} = 0.018316$ and $\beta = 0.5$ at $x = 2$ is $e^{-1} = 0.367879$.
 7. More worked examples in the same folder are in [[The Tempered Density And Its Score#Try it yourself]], with their output read field by field.
 8. More worked examples in the same folder are in [[The Log Of A Power And Of A Quotient#Try it yourself]], with their output read field by field.
 9. More worked examples in the same folder are in [[Why The Normaliser Has No Slope In X#Try it yourself]], with their output read field by field.
@@ -164,7 +164,7 @@ Navigation: ⬅️ [[#Try the three knobs yourself]] | 📋 [[#Table of contents
 
 | # | Field | Expected value | How to read it | Backing |
 |---|---|---|---|---|
-| 1 | `beta 1.0` row | `1.000000 0.606531 0.135335` | the [standard normal](../../../../Mathematics/references/textbooks/machine-learning/mathematics-for-machine-learning.pdf#page=203)'s unnormalised heights at $x = 0, 1, 2$; $\beta = 1$ changes nothing | derived below |
+| 1 | `beta 1.0` row | `1.000000 0.606531 0.135335` | the [standard normal](http://127.0.0.1:8765/machine-learning/mathematics-for-machine-learning.pdf#page=203)'s unnormalised heights at $x = 0, 1, 2$; $\beta = 1$ changes nothing | derived below |
 | 2 | `h(2)/h(0)` at `beta 2.0` | `0.018316` | $0.135335^2$: how much lower the tail sits than the peak; smaller means sharper | derived below |
 | 3 | `h(2)/h(0)` at `beta 0.5` | `0.367879` | $\sqrt{0.135335}$: the tail rises toward the peak, so the bell is flatter | derived below |
 | 4 | the first height in every row | `1.000000` | the peak stays at $x = 0$ for every $\beta$, because $1^\beta = 1$ | derived below |
@@ -226,7 +226,7 @@ Above scale 1, heights rise wherever the condition makes $x$ likelier than the b
 
 **Guidance is not a temperature on $p(x \mid c)$.** Squaring $p(x \mid c)$ gives 0.16 and 0.01, a ratio of 16 between the two points. Guidance at scale 2 gives 1.6 and 0.025, a ratio of 64. The extra factor is $p(x)^{-1}$, which is 10 at the first point and 2.5 at the second. *Derived.*
 
-**The guided density is the classifier form of [[Product, Mixture And Negation#Other ways to combine models]].** By [Bayes' rule](../../../../Mathematics/references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=105), $p(x \mid c) / p(x) = p(c \mid x) / p(c)$, and $p(c)$ does not depend on $x$, so
+**The guided density is the classifier form of [[Product, Mixture And Negation#Other ways to combine models]].** By [Bayes' rule](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=105), $p(x \mid c) / p(x) = p(c \mid x) / p(c)$, and $p(c)$ does not depend on $x$, so
 
 $$
 p(x \mid c)^{\text{scale}}\, p(x)^{1 - \text{scale}} = p(x) \left(\frac{p(x \mid c)}{p(x)}\right)^{\text{scale}} \propto p(x)\, p(c \mid x)^{\text{scale}}

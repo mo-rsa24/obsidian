@@ -43,7 +43,7 @@ Claims marked stated: 0.
 
 Navigation: 📋 [[#Table of contents|TOC]] | [[#The integral uses up its variable]] ➡️
 
-Textbook: [calculus textbook, Theorem 2.3.1, p. 179](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=179), and the dummy variable on [p. 392](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=392)
+Textbook: [calculus textbook, Theorem 2.3.1, p. 179](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=179), and the dummy variable on [p. 392](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=392)
 
 **Normaliser has no slope in x**, also the normaliser drops out of the score: $Z_\beta = \int p(u)^\beta\,du$ is one number for each $\beta$, because the integral uses up its variable $u$ and the point $x$ never enters it. A function that stays the same when $x$ changes has slope 0, so $\nabla_x \log Z_\beta = 0$ and the temperature score is $\beta$ times the score. *Derived* in the next two sections.
 
@@ -128,7 +128,7 @@ fig.savefig("normaliser-has-no-slope-in-x-the-gap-is-the-same-everywhere.svg", f
 
 Navigation: ⬅️ [[#The normaliser has no slope in x]] | 📋 [[#Table of contents|TOC]] | [[#A constant has slope 0]] ➡️
 
-Textbook: [calculus textbook, the dummy variable, p. 392](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=392)
+Textbook: [calculus textbook, the dummy variable, p. 392](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=392)
 
 ### The base word: variable
 
@@ -140,7 +140,7 @@ $$
 
 ### The qualifier: dummy
 
-**What the word means.** The calculus book calls the letter of a definite integral a [dummy variable](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=392), since it "plays no role in the end result" (*cited*, p. 392). Renaming it gives the same number.
+**What the word means.** The calculus book calls the letter of a definite integral a [dummy variable](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=392), since it "plays no role in the end result" (*cited*, p. 392). Renaming it gives the same number.
 
 $$
 \int p(\textcolor{#6a1b9a}{u})^{\beta}\,d\textcolor{#6a1b9a}{u}
@@ -238,7 +238,7 @@ fig.savefig("normaliser-has-no-slope-in-x-the-area-has-no-x.svg", format="svg", 
 
 Navigation: ⬅️ [[#The integral uses up its variable]] | 📋 [[#Table of contents|TOC]] | [[#The normaliser moves along beta]] ➡️
 
-Textbook: [calculus textbook, Definition 2.2.1, the difference quotient, p. 167](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=167), and Theorem 2.3.1 on [p. 179](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=179)
+Textbook: [calculus textbook, Definition 2.2.1, the difference quotient, p. 167](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=167), and Theorem 2.3.1 on [p. 179](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=179)
 
 ### The base word: quotient
 
@@ -258,7 +258,7 @@ $$
 
 ### All the words together: the quotient
 
-The slope of $f$ at $x$ is the limit of the [difference quotient](../../../../Mathematics/references/textbooks/calculus/calculus-textbook.pdf#page=167) as the step $\delta$ shrinks.
+The slope of $f$ at $x$ is the limit of the [difference quotient](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=167) as the step $\delta$ shrinks.
 
 $$
 \frac{f(x + \delta) - f(x)}{\delta}

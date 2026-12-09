@@ -20,8 +20,8 @@ Information Technology, Database Systems. Isolation is the I in a [[Database Tra
 
 **Textbooks**
 
-- Database systems textbook, section 10-6, ANSI levels of transaction isolation: [pages 530 to 531](../../Mathematics/references/textbooks/database-systems/database-systems-textbook.pdf#page=530). Dirty, nonrepeatable and phantom reads defined, then Table 10.15 marking which of the three read uncommitted, read committed, repeatable read and serializable each allow, plus Oracle and SQL Server's snapshot level, set with `BEGIN TRANSACTION ISOLATION LEVEL READ COMMITTED`.
-- Grokking the system design interview, section 11.3, Concurrency: [page 13](../../Mathematics/references/textbooks/system-design/grokking-the-system-design-interview.pdf#page=13). Works a seat booking under `SET TRANSACTION ISOLATION LEVEL SERIALIZABLE`: serializable is the highest level and rules out dirty, non-repeatable and phantom reads, and rows read inside the transaction take a write lock so nobody else can update them.
+- Database systems textbook, section 10-6, ANSI levels of transaction isolation: [pages 530 to 531](http://127.0.0.1:8765/database-systems/database-systems-textbook.pdf#page=530). Dirty, nonrepeatable and phantom reads defined, then Table 10.15 marking which of the three read uncommitted, read committed, repeatable read and serializable each allow, plus Oracle and SQL Server's snapshot level, set with `BEGIN TRANSACTION ISOLATION LEVEL READ COMMITTED`.
+- Grokking the system design interview, section 11.3, Concurrency: [page 13](http://127.0.0.1:8765/system-design/grokking-the-system-design-interview.pdf#page=13). Works a seat booking under `SET TRANSACTION ISOLATION LEVEL SERIALIZABLE`: serializable is the highest level and rules out dirty, non-repeatable and phantom reads, and rows read inside the transaction take a write lock so nobody else can update them.
 
 **Videos**
 

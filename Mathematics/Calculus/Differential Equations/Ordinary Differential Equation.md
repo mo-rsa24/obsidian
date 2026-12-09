@@ -20,10 +20,10 @@ Mathematics, Calculus, Differential Equations. [[Stochastic Differential Equatio
 
 **Textbooks**
 
-- Calculus textbook, section 8.3: [pages 603 to 609](../../references/textbooks/calculus/calculus-textbook.pdf#page=603). Slope fields, then Euler's method worked as a table for y′ = y − x from y(0) = 2 with step 0.1 (Example 1, page 606), and its accuracy.
-- Calculus textbook, section 8.1: [pages 585 to 591](../../references/textbooks/calculus/calculus-textbook.pdf#page=585). What a differential equation is, its order and solutions, initial-value problems, and models of population growth, cooling and springs.
-- Calculus handbook, chapter 10: [pages 120 to 121](../../references/textbooks/calculus/calculus-handbook.pdf#page=120). Defines an ODE against a PDE, the order, linear ODEs and separable first-order ODEs.
-- Calculus textbook, section 8.4, First-order differential equations and applications: [page 611](../../references/textbooks/calculus/calculus-textbook.pdf#page=611). Solves a first-order linear ODE with an integrating factor, the method a variance ODE needs.
+- Calculus textbook, section 8.3: [pages 603 to 609](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=603). Slope fields, then Euler's method worked as a table for y′ = y − x from y(0) = 2 with step 0.1 (Example 1, page 606), and its accuracy.
+- Calculus textbook, section 8.1: [pages 585 to 591](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=585). What a differential equation is, its order and solutions, initial-value problems, and models of population growth, cooling and springs.
+- Calculus handbook, chapter 10: [pages 120 to 121](http://127.0.0.1:8765/calculus/calculus-handbook.pdf#page=120). Defines an ODE against a PDE, the order, linear ODEs and separable first-order ODEs.
+- Calculus textbook, section 8.4, First-order differential equations and applications: [page 611](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=611). Solves a first-order linear ODE with an integrating factor, the method a variance ODE needs.
 
 **Videos**
 
@@ -34,8 +34,8 @@ Mathematics, Calculus, Differential Equations. [[Stochastic Differential Equatio
 
 **Papers**
 
-- Chan 2024, Tutorial on diffusion models for imaging and vision, section 4.1: [pages 54 to 55](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=54). A recursion becomes an ODE as the step shrinks, and gradient descent becomes gradient flow (Examples 4.1 and 4.2).
-- Chan 2024, the same tutorial, section 4.4: [page 63](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=63). Euler's method for an ODE as a tangent-line step, with a worked example (Example 4.8).
+- Chan 2024, Tutorial on diffusion models for imaging and vision, section 4.1: [pages 54 to 55](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=54). A recursion becomes an ODE as the step shrinks, and gradient descent becomes gradient flow (Examples 4.1 and 4.2).
+- Chan 2024, the same tutorial, section 4.4: [page 63](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/tutorial-on-diffusion-models-for-imaging-and-vision.pdf#page=63). Euler's method for an ODE as a tangent-line step, with a worked example (Example 4.8).
 
 **Our plans and chapters**
 

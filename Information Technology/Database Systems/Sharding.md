@@ -21,11 +21,11 @@ Information Technology, Database Systems. [[Database Replication]] copies the sa
 
 **Textbooks**
 
-- System design interview, chapter 1, Database scaling: [pages 28 to 30](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=28). Works sharding on a user table with `user_id % 4` choosing one of four shards, then the sharding key, and the problems sharding brings: resharding when a shard fills, a celebrity's hot shard, and joins across shards.
-- Grokking the system design interview, section 14, Data partitioning: [pages 16 to 18](../../Mathematics/references/textbooks/system-design/grokking-the-system-design-interview.pdf#page=16). Four partitioning schemes (hash, list, round robin and composite), then joins, referential integrity and rebalancing on a partitioned database.
-- System design interview, chapter 6, Data partition: [pages 93 to 94](../../Mathematics/references/textbooks/system-design/system-design-interview.pdf#page=93). A key-value store partitioned across eight servers with consistent hashing, so data spreads evenly and little moves when a server joins.
+- System design interview, chapter 1, Database scaling: [pages 28 to 30](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=28). Works sharding on a user table with `user_id % 4` choosing one of four shards, then the sharding key, and the problems sharding brings: resharding when a shard fills, a celebrity's hot shard, and joins across shards.
+- Grokking the system design interview, section 14, Data partitioning: [pages 16 to 18](http://127.0.0.1:8765/system-design/grokking-the-system-design-interview.pdf#page=16). Four partitioning schemes (hash, list, round robin and composite), then joins, referential integrity and rebalancing on a partitioned database.
+- System design interview, chapter 6, Data partition: [pages 93 to 94](http://127.0.0.1:8765/system-design/system-design-interview.pdf#page=93). A key-value store partitioned across eight servers with consistent hashing, so data spreads evenly and little moves when a server joins.
 - System design big archive, How MongoDB works?: [pages 220 to 221](../../Mathematics/references/textbooks/system-design/system-design-big-archive.pdf#page=220). A real sharded database: a query router sends each query to the shard its shard key names, config servers hold the routing metadata, and each shard is itself a replica set.
-- Database systems textbook, section 12-11a, Data fragmentation: [pages 601 to 602](../../Mathematics/references/textbooks/database-systems/database-systems-textbook.pdf#page=601). Horizontal fragmentation in a distributed database: round-robin against range partitioning on a partition key, worked on a CUSTOMER table split by state into TN, FL and GA fragments.
+- Database systems textbook, section 12-11a, Data fragmentation: [pages 601 to 602](http://127.0.0.1:8765/database-systems/database-systems-textbook.pdf#page=601). Horizontal fragmentation in a distributed database: round-robin against range partitioning on a partition key, worked on a CUSTOMER table split by state into TN, FL and GA fragments.
 
 **Videos**
 

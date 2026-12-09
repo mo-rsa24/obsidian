@@ -31,8 +31,8 @@ Artificial Intelligence. Used by [[BLIP-VQA]] to turn a prompt into questions. T
 
 **Papers**
 
-- [SynGen paper, page 10](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/region-and-binding-failures/linguistic-binding-in-diffusion-models.pdf#page=10): the parser tie and its limits.
-- [T2I-CompBench++ paper, page 6](/home/molef/goal-setting/learning/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6): one object and attribute pair per question.
+- [SynGen paper, page 10](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/region-and-binding-failures/linguistic-binding-in-diffusion-models.pdf#page=10): the parser tie and its limits.
+- [T2I-CompBench++ paper, page 6](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/benchmarks/t2i-compbench-benchmark-for-compositional-text-to-image-generation.pdf#page=6): one object and attribute pair per question.
 
 **Our plans and chapters**
 

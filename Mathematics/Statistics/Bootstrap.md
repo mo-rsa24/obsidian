@@ -37,7 +37,7 @@ Mathematics, Statistics. Needs: the mean of a list of numbers, and the idea of a
 
 Navigation: 📋 [[#Table of contents]] | [[#Worked example one: the mean of six values]] ➡️
 
-Textbook: [Introduction to probability for data science, 9.2 bootstrapping, pp. 575 to 582](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=575). The standard error of a mean is on [p. 568](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=568).
+Textbook: [Introduction to probability for data science, 9.2 bootstrapping, pp. 575 to 582](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=575). The standard error of a mean is on [p. 568](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=568).
 
 In plain words: you measured something once, say how long six reviews took, and you computed one number from it, the average. A second set of six reviews would give a different average. How different? You cannot go and collect the second set. The bootstrap pretends the six values you have are the whole supply, draws a new set of six from them, and computes the average again. It does that many times. The averages it gets scatter around, and the width of the scatter says how far a fresh sample's average would plausibly sit from yours.
 
@@ -256,11 +256,11 @@ StatQuest shows the eight values on screen without reading them out and gives no
 
 **Textbooks**
 
-- Introduction to probability for data science, section 9.2: [pages 575 to 582](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=575). Why bootstrapping is needed, a brute-force approach first, the procedure and the bootstrapped distribution, its interpretation, then the bootstrap standard error in MATLAB and Python on page 581.
-- Introduction to probability for data science, section 9.1.4: [pages 567 to 568](../references/textbooks/statistics/introduction-to-probability-for-data-science.pdf#page=567). The standard error of the sample mean and how it sets a confidence interval's width (Example 9.4).
-- Probabilistic machine learning: an introduction, section 4.7.3: [pages 176 to 177](../references/textbooks/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=176). The parametric and non-parametric bootstrap as an approximation to an estimator's sampling distribution, drawn for a Bernoulli MLE with 10,000 resamples and set beside the Bayesian posterior.
-- Probabilistic machine learning: advanced topics, section 3.3.2: [page 106](../references/textbooks/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=106). The same two bootstraps more briefly, with why a resample holds only about 0.632 N distinct points.
-- Deep learning textbook, section 5.4.3: [page 144](../references/textbooks/machine-learning/deep-learning-textbook.pdf#page=144). The standard error of the mean, σ/√m, and its use for confidence intervals when comparing models.
+- Introduction to probability for data science, section 9.2: [pages 575 to 582](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=575). Why bootstrapping is needed, a brute-force approach first, the procedure and the bootstrapped distribution, its interpretation, then the bootstrap standard error in MATLAB and Python on page 581.
+- Introduction to probability for data science, section 9.1.4: [pages 567 to 568](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=567). The standard error of the sample mean and how it sets a confidence interval's width (Example 9.4).
+- Probabilistic machine learning: an introduction, section 4.7.3: [pages 176 to 177](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-an-introduction.pdf#page=176). The parametric and non-parametric bootstrap as an approximation to an estimator's sampling distribution, drawn for a Bernoulli MLE with 10,000 resamples and set beside the Bayesian posterior.
+- Probabilistic machine learning: advanced topics, section 3.3.2: [page 106](http://127.0.0.1:8765/machine-learning/probabilistic-machine-learning-advanced-topics.pdf#page=106). The same two bootstraps more briefly, with why a resample holds only about 0.632 N distinct points.
+- Deep learning textbook, section 5.4.3: [page 144](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=144). The standard error of the mean, σ/√m, and its use for confidence intervals when comparing models.
 
 **Videos**
 

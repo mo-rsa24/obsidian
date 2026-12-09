@@ -21,10 +21,10 @@ Artificial Intelligence, Machine Learning. Epochs count passes of [[Gradient Des
 
 **Textbooks**
 
-- AI engineering, chapter 7, Number of epochs: [pages 686 to 687](../../Mathematics/references/textbooks/ai-engineering/ai-engineering.pdf#page=686). Puts numbers on the choice: 1 to 2 epochs may be enough for millions of examples, 4 to 10 can still help for thousands, and a training loss that keeps falling while the validation loss rises says to use fewer.
-- Understanding deep learning, section 6.2.1: [page 99](../../Mathematics/references/textbooks/machine-learning/understanding-deep-learning.pdf#page=99). Batches are drawn without replacement until the data is used up, and a single pass through the entire training set is an epoch.
-- Deep learning textbook, section 7.8: [page 262](../../Mathematics/references/textbooks/machine-learning/deep-learning-textbook.pdf#page=262). Learning curves over 250 epochs of a network on MNIST, where training loss keeps falling and validation loss turns back up, the picture behind early stopping.
-- Hands-on large language models, chapter 10: [page 412](../../Mathematics/references/textbooks/natural-language-processing/hands-on-large-language-models.pdf#page=412). The `num_train_epochs` training argument in code, kept at 1 for speed with the advice to raise it.
+- AI engineering, chapter 7, Number of epochs: [pages 686 to 687](http://127.0.0.1:8765/ai-engineering/ai-engineering.pdf#page=686). Puts numbers on the choice: 1 to 2 epochs may be enough for millions of examples, 4 to 10 can still help for thousands, and a training loss that keeps falling while the validation loss rises says to use fewer.
+- Understanding deep learning, section 6.2.1: [page 99](http://127.0.0.1:8765/machine-learning/understanding-deep-learning.pdf#page=99). Batches are drawn without replacement until the data is used up, and a single pass through the entire training set is an epoch.
+- Deep learning textbook, section 7.8: [page 262](http://127.0.0.1:8765/machine-learning/deep-learning-textbook.pdf#page=262). Learning curves over 250 epochs of a network on MNIST, where training loss keeps falling and validation loss turns back up, the picture behind early stopping.
+- Hands-on large language models, chapter 10: [page 412](http://127.0.0.1:8765/natural-language-processing/hands-on-large-language-models.pdf#page=412). The `num_train_epochs` training argument in code, kept at 1 for speed with the advice to raise it.
 
 **Videos**
 

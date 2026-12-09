@@ -122,9 +122,9 @@ Every field the run prints, read in order.
 
 Navigation: ⬅️ [[#Reading the output]] | [[#The run taught in, applied in]] ➡️
 
-Textbook: [algebra handbook, exponent formulas, p. 109](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=109)
+Textbook: [algebra handbook, exponent formulas, p. 109](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109)
 
-**The same argument with two used-up variables.** For $h(x_1, x_2) = e^{-(x_1^2 + x_2^2)/2}$, the [exponent rules](../../../../Mathematics/references/textbooks/algebra/algebra-handbook.pdf#page=109) split the powered height into one factor per coordinate. Each factor is a [[Gaussian Integral#The area under the bell|Gaussian integral]] with area $\sqrt{2\pi/\beta}$.
+**The same argument with two used-up variables.** For $h(x_1, x_2) = e^{-(x_1^2 + x_2^2)/2}$, the [exponent rules](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=109) split the powered height into one factor per coordinate. Each factor is a [[Gaussian Integral#The area under the bell|Gaussian integral]] with area $\sqrt{2\pi/\beta}$.
 
 $$
 \begin{aligned}
