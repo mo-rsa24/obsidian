@@ -30,6 +30,8 @@ Information Technology, System Design, Software Architecture. The rule that make
 - ArjanCodes, Stop Mixing FastAPI with Business Logic: Fix It with Ports & Adapters, Step 5: Create SQLAlchemy Adapter Implementing the Port, 19:25 to 24:36: [watch](https://www.youtube.com/watch?v=FXwBWS4qDAA&t=1165s). The outbound adapter that satisfies that port with SQLAlchemy. Chapter-timed.
 - ArjanCodes, Stop Mixing FastAPI with Business Logic: Fix It with Ports & Adapters, Ports & Adapters in One Minute, 3:11 to 4:25: [watch](https://www.youtube.com/watch?v=FXwBWS4qDAA&t=191s). The whole idea in one minute, before the build. Chapter-timed.
 - Valentina (Cupać) Jemuović, Hexagonal Architecture, Episode 2: Ports & Adapters, 0:00 to 1:23:31: [watch](https://www.youtube.com/watch?v=bw7So5GMkyg&t=0s). The reasoning behind the shape, with the thesis that hexagonal architecture prescribes dependency inversion rather than layers. Whole video.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Hexagonal architecture, 5:22 to 9:01: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=322s). Hexagonal architecture, the idea behind ports and adapters. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Ports and adapters, 9:01 to 13:04: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=541s). Ports and adapters, four minutes. Chapter-timed.
 
 **Our plans and chapters**
 

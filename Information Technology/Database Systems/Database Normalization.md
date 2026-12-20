@@ -34,6 +34,7 @@ Information Technology, Database Systems. Normalization splits a wide table into
 - Decomplexify, the same video, Third Normal Form (3NF), 16:08 to 20:29: [watch](https://www.youtube.com/watch?v=GFQaEYEc8_8&t=968s). Third normal form, after the chapters on first and second. Chapter-timed.
 - Hello Interview, Data Modeling in System Design Interviews, Normalization, 21:31 to 23:33: [watch](https://www.youtube.com/watch?v=TUcPS6dsWx4&t=1291s). Normalization as one step of data modelling, after entities, keys and relationships. Chapter-timed.
 - ByteByteGo, 7 Must-know Strategies to Scale Your Database, Database denormalization, 3:02 to 3:47: [watch](https://www.youtube.com/watch?v=_1IKwnbscQU&t=182s). Denormalization as a way to scale reads. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Normalization vs Denormalization, 8:55 to 9:55: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=535s). Normalization against denormalization in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

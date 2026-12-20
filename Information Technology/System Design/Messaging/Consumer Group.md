@@ -29,6 +29,7 @@ Information Technology, System Design. Consumer groups are how [[Apache Kafka]] 
 - ByteByteGo, Apache Kafka Fundamentals You Should Know, Consumer groups and rebalancing, 2:55 to 3:33: [watch](https://www.youtube.com/watch?v=-RDyEFvnTXI&t=175s). Consumer groups, and the rebalance when a member joins or leaves. Chapter-timed.
 - Hussein Nasser, Kafka Consumer Group is a Brilliant Design Choice and We should Discuss it, Consumer Group, 6:55 to 10:00: [watch](https://www.youtube.com/watch?v=e5uAhoT1hhU&t=415s). The consumer group itself, after the chapters on partitioning and on pub/sub against a queue. Chapter-timed.
 - Hussein Nasser, Kafka Consumer Group is a Brilliant Design Choice and We should Discuss it, Achieving Pub/Sub with Consumer Group, 11:30 to 14:00: [watch](https://www.youtube.com/watch?v=e5uAhoT1hhU&t=690s). How separate groups turn the same topic into publish-subscribe. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Competing consumers, 59:12 to 1:03:09: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=3552s). Competing consumers sharing one queue. Chapter-timed.
 
 **Our plans and chapters**
 

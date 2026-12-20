@@ -32,6 +32,7 @@ Information Technology, Networking. [[TCP]] is the reliable transport beside it;
 - Hussein Nasser, When to use UDP vs TCP in Building a Backend Application?, UDP vs TCP for Building a Multiplayer game, 9:20 to 15:30: [watch](https://www.youtube.com/watch?v=G86axGfnWag&t=560s). The choice made for one concrete system, between the chapters on a chat system and a browser with its web server. Chapter-timed.
 - Hussein Nasser, TCP vs UDP Crash Course, UDP pros cons, 24:25 to 31:25: [watch](https://www.youtube.com/watch?v=qqRYkcta6IE&t=1465s). What UDP gains and gives up. Chapter-timed.
 - Hayk Simonyan, Transport Layer Explained: TCP vs UDP, 0:00 to 5:08: [watch](https://www.youtube.com/watch?v=QyrHol2Ylfo&t=0s). A short explainer of the transport layer and its two protocols. Whole video.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, TCP vs UDP (with QUIC), 0:22 to 1:22: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=22s). UDP against TCP, with QUIC, in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

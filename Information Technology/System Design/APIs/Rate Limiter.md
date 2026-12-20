@@ -32,6 +32,11 @@ Information Technology, System Design. A rate limiter usually runs inside an API
 - Hayk Simonyan, API Security Explained: Rate Limiting, CORS, SQL Injection, CSRF, XSS & More, Rate Limiting, 0:18 to 2:39: [watch](https://www.youtube.com/watch?v=FsB_nRGdeLs&t=18s). Rate limiting as the first defence of a public API. Chapter-timed.
 - Hello Interview, Design a Distributed Rate Limiter, High Level Design, 14:31 to 38:50: [watch](https://www.youtube.com/watch?v=MIJFyUPG4Z4&t=871s). A distributed rate limiter designed end to end as an interview problem, after its requirements and interface. Chapter-timed.
 - Arpit Bhayani, Inside Stripe's Rate Limiter Architecture, Request Rate Limiter, 5:15 to 9:20: [watch](https://www.youtube.com/watch?v=Oxy-6MAiYPw&t=315s). The request rate limiter a real payments company runs, before its load shedders. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 18. Rate Limiting, 22:00 to 23:05: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=1320s). Rate limiting in one minute. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Rate Limiting, 32:45 to 34:47: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=1965s). Rate limiting as a guard on a shared server. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Rate limiting and the token bucket, 30:18 to 34:06: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=1818s). Rate limiting with the token bucket algorithm. Chapter-timed.
+- Caleb Curry, System Design for Production Apps - Backend Engineering, 2. Rate limiting, 34:31 to 35:48: [watch](https://www.youtube.com/watch?v=UsvSfP3Iqis&t=2071s). Rate limiting as an intermediate concept for production apps. Chapter-timed.
+- KodeKloud, System Design Interview Prep for Beginners (Full Course), Problem 2: Design a Rate Limiter, 43:28 to 1:09:19: [watch](https://www.youtube.com/watch?v=oz5c88cO5P8&t=2608s). A rate limiter designed end to end in an interview framework, twenty-six minutes. Chapter-timed.
 
 **Our plans and chapters**
 

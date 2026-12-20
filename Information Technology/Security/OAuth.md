@@ -31,6 +31,7 @@ Information Technology, Security. It is delegated [[Authorization]], [[OpenID Co
 - Hayk Simonyan, 7 Authentication Concepts Every Developer Should Know, OAuth2, 14:38 to 16:14: [watch](https://www.youtube.com/watch?v=iX8g4LqF8p8&t=878s). OAuth2 after the chapters on bearer tokens and on access and refresh tokens. Chapter-timed.
 - Hayk Simonyan, 7 Authentication Concepts Every Developer Should Know, OpenID Connect, 16:14 to 17:41: [watch](https://www.youtube.com/watch?v=iX8g4LqF8p8&t=974s). OpenID Connect as the identity layer that follows OAuth2, before single sign-on. Chapter-timed.
 - Hayk Simonyan, Authorization Explained: When to Use RBAC, ABAC, ACL & More, Delegated Authorization with OAuth2, 7:26 to 9:12: [watch](https://www.youtube.com/watch?v=DT6Zy1X3ytM&t=446s). OAuth2 placed among the authorization models as the delegated one. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, OAuth 2.0, OpenID Connect & SSO, 12:55 to 13:53: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=775s). OAuth 2.0, OpenID Connect and single sign-on in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

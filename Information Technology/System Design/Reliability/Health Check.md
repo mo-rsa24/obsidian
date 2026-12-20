@@ -27,6 +27,7 @@ Information Technology, System Design. A [[Load Balancer]] runs health checks to
 
 - freeCodeCamp, System Design Course: APIs, Databases, Caching, CDNs, Load Balancing and Production Infra, Health Checks, 25:08 to 28:00: [watch](https://www.youtube.com/watch?v=C842vFY5kRo&t=1508s). Health checks as the chapter after load balancing, before single points of failure. Chapter-timed.
 - KodeKloud, Kubernetes Liveness vs Readiness Probes, Done Right!, 0:00 to 2:47: [watch](https://www.youtube.com/watch?v=oM5-knpFPw4&t=0s). The two health checks Kubernetes runs on a container: is it running, and can it serve traffic yet. Whole video.
+- KodeKloud, System Design for Beginners (2026), Load Balancer: Health Checks and Distribution, 29:44 to 35:40: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=1784s). Health checks inside the load balancer chapter. Chapter-timed.
 
 **Our plans and chapters**
 

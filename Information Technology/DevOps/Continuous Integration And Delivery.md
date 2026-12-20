@@ -36,6 +36,9 @@ Information Technology, DevOps. A pipeline usually builds a [[Docker]] image, an
 - KodeKloud, What is GitHub Actions?, GitHub Actions: Workflow, Job and Runners, 2:45 to 6:40: [watch](https://www.youtube.com/watch?v=jtKrINOzQ3A&t=165s). The parts of GitHub Actions: workflows, jobs, steps and the runners they execute on. Chapter-timed.
 - TechWorld with Nana, Azure DevOps Tutorial for Beginners, Azure Pipelines (Build Pipeline - CI), 7:52 to 15:09: [watch](https://www.youtube.com/watch?v=4BibQ69MD8c&t=472s). An Azure Pipelines build pipeline, after Azure Repos and before stages, environments and release pipelines. From the open search: KodeKloud's uploads have no Azure Pipelines video. Chapter-timed.
 - freeCodeCamp, Azure DevOps Engineer Expert Certification (AZ-400) Full Course, GitHub Pull Requests, 2:59:37 to 3:29:57: [watch](https://www.youtube.com/watch?v=11KT1hPNkY4&t=10777s). Pull requests on GitHub, followed by chapters on branching strategy and repository settings. Chapter-timed.
+- Zachary Huang, Give Me 27 Minutes, I'll Make CI/CD Click Forever, Continuous Integration with GitHub Actions, 7:33 to 12:42: [watch](https://www.youtube.com/watch?v=ySw7u7Zn_P4&t=453s). Continuous integration with GitHub Actions, five minutes. Chapter-timed.
+- Zachary Huang, Give Me 27 Minutes, I'll Make CI/CD Click Forever, Continuous Deployment: The Deploy Job, 12:42 to 18:59: [watch](https://www.youtube.com/watch?v=ySw7u7Zn_P4&t=762s). The deploy job that continuous deployment adds. Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, CI/CD pipelines, 9:28 to 10:17: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=568s). CI/CD as one box in the whole backend picture. Chapter-timed.
 
 **Our plans and chapters**
 

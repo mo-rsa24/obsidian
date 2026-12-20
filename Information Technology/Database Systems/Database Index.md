@@ -32,6 +32,10 @@ Information Technology, Database Systems. An inverted index is the kind built fo
 - Hussein Nasser, what is a database index?, Heap vs index lookup, 2:50 to 4:44: [watch](https://www.youtube.com/watch?v=Jemuod4wKWo&t=170s). Reading rows from the table's heap against finding them through an index, after the chapters on slow searches and what an index is for. Chapter-timed.
 - Hello Interview, DB Indexing in System Design Interviews, B-tree index, 2:18 to 4:01: [watch](https://www.youtube.com/watch?v=BHCSL_ZifI0&t=138s). The B-tree index, right after the chapter on the problem with full scans. Chapter-timed.
 - ByteByteGo, 7 Must-know Strategies to Scale Your Database, Database indexing, 0:50 to 2:06: [watch](https://www.youtube.com/watch?v=_1IKwnbscQU&t=50s). Indexing as the first way to scale a database. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 10. Database Indexing, 12:52 to 13:54: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=772s). A database index in one minute. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Indexes and Caching, 8:21 to 13:30: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=501s). An index as the first fix for a slow query. Chapter-timed.
+- Raymond Jones, Give Me 54 Minutes, I'll Give You 200+ Hours of System Design Knowledge, Database Indexes, 39:35 to 40:42: [watch](https://www.youtube.com/watch?v=ViFC4lhO55c&t=2375s). Database indexes after the B-tree and LSM tree chapters. Chapter-timed.
+- KodeKloud, System Design for Beginners (2026), Database Indexes, 57:15 to 1:01:06: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=3435s). Database indexes for beginners, four minutes, with a lab after it. Chapter-timed.
 
 **Our plans and chapters**
 

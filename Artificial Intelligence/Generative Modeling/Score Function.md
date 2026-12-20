@@ -1,8 +1,8 @@
 ---
 aliases: [score function, score, Stein score, Stein score function, Hyvärinen score, grad log p, gradient of the log density, gradient of the log-density, s(x)]
-link-skip: [relevance score, retrieval score, reward score, BM25 score, similarity score, CLIP score, attention score, visual-quality score, pair scores]
+link-skip: [relevance score, retrieval score, reward score, BM25 score, similarity score, CLIP score, attention score, visual-quality score, pair scores, dot product scores, scores the product column, softmax weights from scores]
 link-only-in: [deep-learning/diffusion-models, deep-learning/generative-models]
-link-skip-in: [diffusion-models/12-scoring-and-rival-methods]
+link-skip-in: [diffusion-models/12-scoring-and-rival-methods, generative-models/02-stable-diffusion-and-clip]
 standard: vault-note v2
 ---
 
@@ -35,6 +35,9 @@ Artificial Intelligence, Generative Modeling. The composition notes use the word
 - CME296 lecture 2, 21:08 to 24:12: [watch](https://www.youtube.com/watch?v=_WaR2fjZpEQ&t=1268s). Computes the score of a 1D Gaussian, −(x − μ)/σ², and draws why it points toward the mean. Caption-read.
 - CME296 lecture 2, 58:25 to 1:04:17: [watch](https://www.youtube.com/watch?v=_WaR2fjZpEQ&t=3505s). Derives that the score of q(x_t | x_0) in DDPM is −ε/√(1 − ᾱ_t), tying noise prediction to score prediction. Caption-read.
 - Stanford CS236 lecture 13, 3:52 to 11:51: [watch](https://www.youtube.com/watch?v=8G-OsDs1RLI&t=232s). The score function defined as a vector field over data space. Chapter-timed, from the video lessons index.
+- Depth First, More Than Image Generators: A Science of Problem-Solving using Probability | Diffusion Models, The score function = gradient of the (log) probability density function, 15:59 to 18:09: [watch](https://www.youtube.com/watch?v=Fk2I6pa6UeA&t=959s). The score as the gradient of the log density, drawn on a toy distribution. Chapter-timed.
+- Depth First, More Than Image Generators: A Science of Problem-Solving using Probability | Diffusion Models, Visualizing score functions in increasingly high dimensions, 23:48 to 27:15: [watch](https://www.youtube.com/watch?v=Fk2I6pa6UeA&t=1428s). The same arrows drawn in one, two and then higher dimensions. Chapter-timed.
+- MIT 6.S184 (Peter Holderrieth), MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026), Understanding score functions, 2:28 to 11:34: [watch](https://www.youtube.com/watch?v=ngC3QnYSVNM&t=148s). The score function from first principles, nine minutes. Chapter-timed.
 
 **Papers**
 

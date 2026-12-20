@@ -1,6 +1,6 @@
 ---
 aliases: [reverse proxy, forward proxy, proxy server, proxy]
-link-skip: [proxy for, sufficient proxy, proxy label, proxy measure, proxy metric, proxy variable]
+link-skip: [proxy for, sufficient proxy, proxy label, proxy measure, proxy metric, proxy variable, package proxy, connection proxy]
 standard: vault-note v2
 ---
 
@@ -32,6 +32,8 @@ Information Technology, System Design. A [[Load Balancer]] is a reverse proxy wi
 - ByteByteGo, Proxy vs Reverse Proxy (Real-world Examples), Reverse Proxy, 2:12 to 4:15: [watch](https://www.youtube.com/watch?v=4NB0NDtOwIQ&t=132s). The reverse proxy after the forward and transparent proxy chapters. Chapter-timed.
 - Hayk Simonyan, Proxy Servers: How Proxies Work, Forward Proxies, 2:00 to 4:07: [watch](https://www.youtube.com/watch?v=sYhKiPzGPYc&t=120s). The forward proxy, before the reverse proxy chapter that follows it. Chapter-timed.
 - Arpit Bhayani, Understanding Proxy, Forward Proxy, and Reverse Proxy, Understanding reverse proxy, 4:16 to 7:29: [watch](https://www.youtube.com/watch?v=HrG0MHkSsCA&t=256s). The reverse proxy, followed by proxies placed in front of databases. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Reverse Proxy, 1:22 to 2:06: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=82s). A reverse proxy in one minute. Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, Reverse proxy (NGINX), 1:08 to 2:04: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=68s). The reverse proxy as the first box in front of a backend, drawn with NGINX. Chapter-timed.
 
 **Our plans and chapters**
 

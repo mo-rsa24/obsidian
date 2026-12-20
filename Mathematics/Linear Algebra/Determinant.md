@@ -26,6 +26,10 @@ Mathematics, Linear Algebra. Needs: [[Matrix]]. The determinant of a function's 
 - Pattern classification, section 2.5.2: [page 54](http://127.0.0.1:8765/machine-learning/pattern-classification.pdf#page=54). The contours of a Gaussian are hyperellipsoids whose volume is V = V_d |Σ|^(1/2) r^d, so the covariance's determinant sets how much volume the density spreads over.
 - Algebra handbook, matrices, inverse of a 2 by 2 matrix: [page 93](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=93). The 2 by 2 determinant ad − bc, the rule that a matrix has an inverse only when its determinant is not 0, and a worked inverse that divides by the determinant.
 
+**Videos**
+
+- Zachary Huang, Give Me 1 Hour, I'll Make Linear Algebra Click Forever, The Determinant, 28:11 to 33:06: [watch](https://www.youtube.com/watch?v=ELhK4LxsOE4&t=1691s). The determinant, five minutes. Chapter-timed.
+
 **Our plans and chapters**
 
 - [Chapter 2: Read a density as area and draw a Gaussian from its covariance](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/textbook/02-densities-and-the-gaussian.md#23-the-gaussian-formula-from-1d-to-multivariate), deep-learning/diffusion-models/01-poe-derivation-foundations, chapter 2, section 2.3. Uses det(Σ) in the Gaussian normaliser: σ² in one dimension, ab for diag(a, b), and worked example 2.3b computes det = 1 − 0.64 = 0.36 for a correlated 2 by 2 covariance before inverting it.

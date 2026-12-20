@@ -23,6 +23,8 @@ Information Technology, System Design. The outbox feeds a [[Message Queue]] or [
 - Confluent, What is the Transactional Outbox Pattern? | Designing Event-Driven Microservices, What is the dual-write problem?, 0:23 to 0:51: [watch](https://www.youtube.com/watch?v=5YLpjPmsPCA&t=23s). The problem the pattern exists for: a service that writes to its database and to the broker separately can do one without the other. Chapter-timed.
 - Confluent, What is the Transactional Outbox Pattern?, What is the transactional outbox pattern?, 0:51 to 1:33: [watch](https://www.youtube.com/watch?v=5YLpjPmsPCA&t=51s). The pattern itself, before how its events reach Kafka and which tools process an outbox. Chapter-timed.
 - Confluent, What is the Transactional Outbox Pattern?, What delivery guarantees does the outbox pattern provide?, 2:49 to 3:34: [watch](https://www.youtube.com/watch?v=5YLpjPmsPCA&t=169s). The delivery guarantee an outbox gives, followed by the pattern's problems. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], The dual-write problem, 48:31 to 52:03: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=2911s). The dual-write problem, which the outbox exists to fix. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Transactional outbox, 52:03 to 55:47: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=3123s). The transactional outbox pattern. Chapter-timed.
 
 **Our plans and chapters**
 

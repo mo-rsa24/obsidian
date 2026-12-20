@@ -30,6 +30,8 @@ Information Technology, System Design. [[Publish-Subscribe]] is the messaging pa
 - Gaurav Sen, Designing INSTAGRAM: System Design of News Feed, Celebrity post fanout, 21:32 to 24:29: [watch](https://www.youtube.com/watch?v=QmX2NPkJTKg&t=1292s). The celebrity case that breaks fanout on write, at the end of a news feed design worked on a whiteboard. Chapter-timed.
 - Hello Interview, System Design Interview Walkthrough: Design Twitter, Building the timeline, 14:07 to 16:48: [watch](https://www.youtube.com/watch?v=Nfa-uUHuFHg&t=847s). The timeline step of a full Twitter design worked end to end. Chapter-timed.
 - ByteByteGo, FAANG System Design Interview: Design A Chat System, Group chat fan-out, 5:33 to 6:02: [watch](https://www.youtube.com/watch?v=okrR1KXNLtA&t=333s). Fan-out inside a chat design: one group message delivered to every member. Chapter-timed.
+- freeCodeCamp, Design Software Systems Like a Senior Engineer: Complete Course, Fanout, Media Storage and CDN Delivery, 2:22:37 to 2:31:44: [watch](https://www.youtube.com/watch?v=soTfFFIQQ8U&t=8557s). Fan-out inside a messaging design, with media storage and CDN delivery. Chapter-timed.
+- KodeKloud, System Design Interview Prep for Beginners (Full Course), Problem 4: Design a News Feed, 1:58:00 to 2:35:13: [watch](https://www.youtube.com/watch?v=oz5c88cO5P8&t=7080s). A news feed designed end to end, where fan-out on write against read is the central choice. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -32,6 +32,7 @@ Artificial Intelligence, Deep Learning. The [[U-Net]] is an encoder-decoder for 
 - CS231n lecture 8, 2:37 to 9:11: [watch](https://www.youtube.com/watch?v=RQowiOF_FvQ&t=157s). A recurrent network translating "we see the sky" to Italian: the encoder squeezes the input into one context vector and the decoder generates words, and that fixed-size vector is a bottleneck for long inputs. Caption-read.
 - CME295 lecture 3, 1:03 to 7:19: [watch](https://www.youtube.com/watch?v=Q5baLehv5So&t=63s). The three transformer families, encoder-decoder T5, encoder-only BERT and decoder-only GPT without cross-attention, then an LLM defined as a decoder-only language model of at least a billion parameters. Caption-read.
 - CME296 lecture 4, 1:00:16 to 1:05:58: [watch](https://www.youtube.com/watch?v=WUUq6TVAu8U&t=3616s). The trade-off inside a latent diffusion autoencoder: the encoder keeps semantics so the latent space is easy to learn, and a larger decoder restores perceptual detail. Caption-read.
+- Zachary Huang, Give Me 1 Hour, I'll Make Deep Learning Click Forever, Seq2Seq and Attention, 39:30 to 47:30: [watch](https://www.youtube.com/watch?v=wbc-oxFFV9c&t=2370s). Sequence-to-sequence models and their encoder and decoder. Chapter-timed.
 
 **Our plans and chapters**
 

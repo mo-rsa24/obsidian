@@ -31,6 +31,8 @@ Information Technology, Security. It runs after [[Authentication]] has said who 
 - ByteByteGo, OAuth 2 Explained In Simple Terms, 0:00 to 4:32: [watch](https://www.youtube.com/watch?v=ZV5yTm4pT8g&t=0s). OAuth 2, the delegated form, where one site gets limited access to your data on another without your password. Whole video.
 - Gaurav Sen, Authorization across Distributed Systems: The OAuth Protocol, OAuth Flow, 1:25 to 4:22: [watch](https://www.youtube.com/watch?v=65-6asTjuB8&t=85s). The OAuth flow, after the chapter on what is wrong with handing over passwords. Chapter-timed.
 - freeCodeCamp, System Design Course: APIs, Databases, Caching, CDNs, Load Balancing and Production Infra, Authorization, 1:45:51 to 1:57:02: [watch](https://www.youtube.com/watch?v=C842vFY5kRo&t=6351s). The course's authorization chapter, straight after its authentication chapter. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Authentication vs Authorization, 11:41 to 12:07: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=701s). Authorization against authentication in half a minute. Chapter-timed.
+- Caleb Curry, System Design for Production Apps - Backend Engineering, 4. Authorization, 36:55 to 37:59: [watch](https://www.youtube.com/watch?v=UsvSfP3Iqis&t=2215s). Authorization, one of ten intermediate concepts. Chapter-timed.
 
 **Our plans and chapters**
 

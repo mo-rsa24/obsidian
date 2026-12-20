@@ -1,5 +1,6 @@
 ---
 aliases: [noun phrase, noun phrases, spaCy parsing, spaCy noun phrases, spaCy]
+link-skip-in: [ai-engineering/llm-applications/retrieval-augmented-generation]
 standard: vault-note v2
 ---
 

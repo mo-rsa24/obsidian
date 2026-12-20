@@ -28,6 +28,7 @@ Software. Nginx is the [[Reverse Proxy]], [[Load Balancer]] and [[Cache]] that m
 - Hussein Nasser, What is NginX and What are its use cases?, What is NginX?, 0:00 to 2:30: [watch](https://www.youtube.com/watch?v=WHv_t_yK-QM&t=0s). What Nginx is, before the chapters on the problems it solves. Chapter-timed.
 - KodeKloud, What is NGINX? | Basic Concepts Explained for Beginners, Event-Driven Architecture, 3:33 to 5:28: [watch](https://www.youtube.com/watch?v=rNF3QJPlagg&t=213s). The event-driven design behind Nginx's speed, in a beginner's tour that ends on load balancing, proxying and caching. Chapter-timed.
 - Hussein Nasser, NGINX Internal Architecture - Workers, Worker Processes, 1:15 to 3:22: [watch](https://www.youtube.com/watch?v=vVYM2QBk-iQ&t=75s). The worker processes inside Nginx, before how they handle requests. Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, Reverse proxy (NGINX), 1:08 to 2:04: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=68s). NGINX as a reverse proxy in front of a backend. Chapter-timed.
 
 **Our plans and chapters**
 

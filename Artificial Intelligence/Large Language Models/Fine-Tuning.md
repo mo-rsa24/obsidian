@@ -33,6 +33,8 @@ Artificial Intelligence, Large Language Models. A cheap way to do it, training o
 - CS229 lecture 16, 1:04:17 to 1:08:20: [watch](https://www.youtube.com/watch?v=hHC-SF3utxg&t=3857s). Instruction tuning as supervised fine-tuning: minimise −Σₜ log p_θ(y_t ∣ x, y_<t) over instruction and response pairs, starting from the pretrained checkpoint. Caption-read.
 - Stanford CS224N 2023 lecture 9, 29:58 to 35:53: [watch](https://www.youtube.com/watch?v=DGfCRXuNA2w&t=1798s). Pretraining followed by fine-tuning on a task's own data. Chapter-timed, from the video lessons index.
 - CS231n lecture 6, 58:00 to 1:07:03: [watch](https://www.youtube.com/watch?v=aVJy4O5TOk8&t=3480s). Fine-tuning outside language models: freeze an ImageNet network and train a new last layer on small data, or fine-tune everything with more data. Caption-read.
+- Codist, 100+ AI Concept For Developers Explained in 17 Minutes (Part 02), Fine Tuning, 11:33 to 13:00: [watch](https://www.youtube.com/watch?v=z9h3HxCbi6E&t=693s). Fine tuning in under two minutes. Chapter-timed.
+- Codist, Machine Learning Explained in 27 Minutes., Hallucinations & Fine-Tuning, 22:15 to 22:54: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=1335s). Hallucinations and fine-tuning in under a minute. Chapter-timed.
 
 **Our plans and chapters**
 

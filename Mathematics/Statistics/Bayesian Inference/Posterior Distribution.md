@@ -30,6 +30,7 @@ Mathematics, Statistics, Bayesian Inference. [[Prior Distribution]] and [[Likeli
 - TileStats, Bayesian statistics, the basics, 12:47 to 17:33: [watch](https://www.youtube.com/watch?v=5Vawq2b5F7c&t=767s). Computing the posterior distribution by simulation, in the chapter "How to compute the Posterior distribution with simulations". Chapter-timed.
 - TileStats, Bayesian statistics, the basics, 19:37 to 23:00: [watch](https://www.youtube.com/watch?v=5Vawq2b5F7c&t=1177s). The posterior as prior times likelihood, in the chapter "Prior * Likelihood". Chapter-timed.
 - ritvikmath, Conjugate Priors, 5:13 to 9:48: [watch](https://www.youtube.com/watch?v=mvGj4OKbDcY&t=313s). The mathematics of a conjugate prior, where the posterior comes out in the prior's own family. Chapter-timed.
+- IFML course on diffusion models, Lecture 22: Annealed posterior sampling (guest lecture by Advait Parulekar), 41:30 to 44:30: [watch](https://www.youtube.com/watch?v=01UDE9q59ho&t=2490s). Sampling a posterior in two stages: Langevin to a Gaussian tilted by the likelihood, then annealed Langevin along tilted distributions to the posterior. Caption-read.
 
 **Our plans and chapters**
 

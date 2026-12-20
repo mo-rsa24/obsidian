@@ -32,6 +32,9 @@ Artificial Intelligence, Machine Learning. It minimises a [[Loss Function]], its
 - CS229 lecture 2, 33:14 to 37:19: [watch](https://www.youtube.com/watch?v=cmNIMjPYdgM&t=1994s). Builds gradient descent from the first-order Taylor approximation: step against the gradient with a step size α, and the risk of local minima without convexity. Caption-read.
 - CS229 lecture 2, 43:51 to 49:22: [watch](https://www.youtube.com/watch?v=cmNIMjPYdgM&t=2631s). Mini-batch stochastic gradient descent: a small random batch per step, why batches must be random (all cats then all dogs fails), and why shuffling once beats sampling with replacement. Caption-read.
 - CS231n lecture 3, 33:56 to 36:29: [watch](https://www.youtube.com/watch?v=dyNGd06MWn4&t=2036s). Writes the vanilla gradient descent loop (weights minus step size times gradient), traces its path on a loss contour plot, and gives stopping rules. Caption-read.
+- Codist, Machine Learning Explained in 27 Minutes., Gradient Descent & Learning Rate, 5:31 to 6:39: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=331s). Gradient descent and the learning rate, one minute. Chapter-timed.
+- Zachary Huang, Give Me 6 Minutes, I'll Make Gradient Descent Click Forever, Gradient descent and the downhill intuition, 3:10 to 3:29: [watch](https://www.youtube.com/watch?v=DpGgfXteZSM&t=190s). Gradient descent as walking downhill, then the minus sign and the step size in the next two chapters. Chapter-timed.
+- Zachary Huang, Give Me 6 Minutes, I'll Make Gradient Descent Click Forever, Three updates, step by step, 3:51 to 4:19: [watch](https://www.youtube.com/watch?v=DpGgfXteZSM&t=231s). Three gradient descent updates worked in numbers. Chapter-timed.
 
 **Our plans and chapters**
 

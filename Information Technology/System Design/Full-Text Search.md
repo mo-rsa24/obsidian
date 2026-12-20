@@ -31,6 +31,8 @@ Information Technology, System Design. The inverted index is one kind of [[Datab
 - Hello Interview, Elasticsearch Deep Dive, Inverted Indexes, 32:24 to 35:09: [watch](https://www.youtube.com/watch?v=PuZvF2EyfBM&t=1944s). The inverted index inside Elasticsearch's Lucene segments, in a long walk through ingesting, filtering, sorting and the cluster. Chapter-timed.
 - Hello Interview, DB Indexing in System Design Interviews, Inverted index, 10:53 to 12:43: [watch](https://www.youtube.com/watch?v=BHCSL_ZifI0&t=653s). The inverted index as one index type beside the B-tree, hash and geospatial ones. Chapter-timed.
 - ByteByteGo, How Search Really Works, The indexing process, 2:33 to 3:37: [watch](https://www.youtube.com/watch?v=TByRaraQqW4&t=153s). How a web search engine indexes the pages it crawled. Chapter-timed.
+- Raymond Jones, Give Me 54 Minutes, I'll Give You 200+ Hours of System Design Knowledge, Elasticsearch, 40:42 to 41:46: [watch](https://www.youtube.com/watch?v=ViFC4lhO55c&t=2442s). Elasticsearch in one minute. Chapter-timed.
+- freeCodeCamp, Design Software Systems Like a Senior Engineer: Complete Course, Search at Scale (Elasticsearch), 1:40:41 to 1:45:19: [watch](https://www.youtube.com/watch?v=soTfFFIQQ8U&t=6041s). Elasticsearch for search at scale inside a booking design. Chapter-timed.
 
 **Our plans and chapters**
 

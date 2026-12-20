@@ -1,6 +1,6 @@
 ---
 aliases: [Python wheel, Python wheels, wheel, wheels, wheel file, wheel files, whl file]
-link-skip: [mouse wheel, reinvent the wheel, steering wheel, colour wheel, color wheel]
+link-skip: [mouse wheel, reinvent the wheel, steering wheel, colour wheel, color wheel, roulette wheel]
 standard: vault-note v2
 ---
 

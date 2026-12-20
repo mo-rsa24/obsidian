@@ -27,6 +27,8 @@ Information Technology, System Design. It stops the calls a [[Timeout]] would ot
 
 - Hello Interview, Networking Essentials for System Design Interviews w/ Ex Meta Senior Manager, Cascading Failures and Circuit Breakers, 1:00:15 to 1:04:35: [watch](https://www.youtube.com/watch?v=SHkbPm1Wrno&t=3615s). One slow server dragging its callers down, then the breaker explained through the one in a house: it trips past a failure level, fails fast, and resets once the server answers in time again, with an alarm on every trip. Caption-read.
 - ByteByteGo, Top 7 Most-Used Distributed System Patterns, Circuit Breaker, 0:58 to 1:38: [watch](https://www.youtube.com/watch?v=nH4qjmP2KEE&t=58s). The pattern as the first of seven, before CQRS and event sourcing. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Circuit breaker, 1:21:45 to 1:25:13: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=4905s). The circuit breaker pattern as its own chapter. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Timeouts, Retries, Circuit Breakers and Monitoring, 34:47 to 41:36: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=2087s). Timeouts, retries and circuit breakers taught together as one failure chain. Chapter-timed.
 
 **Our plans and chapters**
 

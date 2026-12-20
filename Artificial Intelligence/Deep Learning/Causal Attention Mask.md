@@ -46,6 +46,7 @@ Row a of the score table belongs to position a and column b to the position it r
 - CS224N 2023 lecture 8, 33:02 to 34:58: [watch](https://www.youtube.com/watch?v=LWMzyfvuehA&t=1982s). The full n by n score matrix computed, every score where j is after i set to minus infinity, and the softmax turning those into weight 0, drawn as a grid of greyed-out cells. From the video lessons index.
 - CS229 lecture 14, 57:44 to 1:05:26: [watch](https://www.youtube.com/watch?v=pwQ0l4hFCVI&t=3464s). Attention in matrix form, softmax(QKᵀ/c)V, then the causal mask, −∞ on the upper triangle so position t never sees later tokens. Caption-read.
 - 3Blue1Brown, Deep Learning chapter 6, 11:05 to 12:42: [watch](https://www.youtube.com/watch?v=eMlx5fFNoYc&t=665s). Why the mask exists (training predicts every next word at once) and why blocked scores become minus infinity before the softmax and not 0 after it. From the video lessons index.
+- Zachary Huang, Give Me 21 Min, I Will Make Attention Click Forever, Piece 3, mask, 15:26 to 18:44: [watch](https://www.youtube.com/watch?v=eo1BZCcFYvI&t=926s). The mask as the third piece of the attention formula, three minutes. Chapter-timed.
 
 **Papers**
 

@@ -24,6 +24,7 @@ Information Technology, DevOps. It works inside one deployed version, where a [[
 - ByteByteGo, Top 5 Most-Used Deployment Strategies, Feature toggles and conclusion, 7:49 to 10:00: [watch](https://www.youtube.com/watch?v=AWVTKBUnoIg&t=469s). A switch in the code that turns a feature on for some users, used with any release style (on for the canary's users only), and the toggle debt left by flags nobody removes. Caption-read.
 - IBM Technology, What are Feature Flags?, Feature Flags, 0:20 to 2:27: [watch](https://www.youtube.com/watch?v=AJa2B-twtG4&t=20s). What a feature flag is and why teams use one. Chapter-timed.
 - ByteByteGo, CI/CD In 5 Minutes | Is It Worth The Hassle: Crash Course System Design #2, Feature Flags, 3:30 to 4:15: [watch](https://www.youtube.com/watch?v=42UP1fxi2SY&t=210s). Feature flags as the step after continuous deployment. Chapter-timed.
+- freeCodeCamp, Design Software Systems Like a Senior Engineer: Complete Course, Feature Flags and Rollouts, 3:09:08 to 3:11:14: [watch](https://www.youtube.com/watch?v=soTfFFIQQ8U&t=11348s). Feature flags and rollouts at the end of a long design course. Chapter-timed.
 
 **Our plans and chapters**
 

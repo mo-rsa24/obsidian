@@ -25,6 +25,9 @@ Information Technology, System Design. Each step of a saga is one local [[Databa
 - Hello Interview, Distributed Transactions Explained: 2 Phase Commit vs Saga Pattern, Choreography vs orchestration, 7:23 to 8:31: [watch](https://www.youtube.com/watch?v=DOFflggE_0Q&t=443s). The two ways to drive a saga: services reacting to each other's events, or one orchestrator calling each in turn. Chapter-timed.
 - Hello Interview, Distributed Transactions Explained: 2 Phase Commit vs Saga Pattern, The two-phase commit flaw, 2:33 to 5:52: [watch](https://www.youtube.com/watch?v=DOFflggE_0Q&t=153s). Why two-phase commit, which holds every participant until all agree, is the problem a saga avoids. Chapter-timed.
 - Hello Interview, Distributed Transactions Explained: 2 Phase Commit vs Saga Pattern, Choosing the right strategy, 12:23 to 14:46: [watch](https://www.youtube.com/watch?v=DOFflggE_0Q&t=743s). When to pick a saga, two-phase commit, or neither. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Distributed transactions and the saga pattern, 1:46:42 to 1:50:39: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=6402s). Why one transaction cannot span services, and the saga as the answer. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Saga choreography vs orchestration, 1:50:39 to 1:54:25: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=6639s). Two ways to run a saga, by events or by a coordinator. Chapter-timed.
+- Zachary Huang, Give Me 40 Minutes, I'll Make Distributed Systems Click Forever, Two-Phase Commit and Sagas, 33:55 to 38:33: [watch](https://www.youtube.com/watch?v=twJbNWJLEMg&t=2035s). Two-phase commit, then the saga as its lighter replacement. Chapter-timed.
 
 **Our plans and chapters**
 

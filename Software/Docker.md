@@ -36,6 +36,7 @@ Software. [[Kubernetes]] runs Docker-built images across a cluster, and [[Nginx]
 - Hello Interview, Docker Explained in 10 Minutes, 0:00 to 1:30: [watch](https://www.youtube.com/watch?v=DXZynfHZJYk&t=0s). Why a container exists at all, before the same video reads a Dockerfile line by line. Chapter-timed.
 - Hello Interview, Docker Explained in 10 Minutes, 8:32 to 9:09: [watch](https://www.youtube.com/watch?v=DXZynfHZJYk&t=512s). A multi-stage build: compile in one stage and ship only the result in a smaller image. Chapter-timed.
 - KodeKloud, Learn Docker in 2 Hours, Docker Registry, 1:34:39 to 1:39:30: [watch](https://www.youtube.com/watch?v=zJ6WbK9zFpI&t=5679s). Pushing an image to a container registry and pulling it back, including a private registry. Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, Docker and "it works on my machine", 6:47 to 7:48: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=407s). Docker as the answer to "it works on my machine". Chapter-timed.
 
 **Our plans and chapters**
 

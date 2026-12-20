@@ -30,6 +30,7 @@ Information Technology, System Design. [[Rate Limiter]] is the other guard an AP
 - ByteByteGo, API Pagination: Making Billions of Products Scrolling Possible, Cursor based pagination, 1:25 to 2:12: [watch](https://www.youtube.com/watch?v=14K_a2kKTxU&t=85s). Cursor pagination as the fix for the problems with offset, before keyset and time-based pagination. Chapter-timed.
 - PlanetScale, Pagination in MySQL - offset vs. cursor, Cursor based pagination, 6:12 to 8:13: [watch](https://www.youtube.com/watch?v=zwDIN04lIpc&t=372s). Cursor pagination in SQL, followed by ordering by two columns and its drawbacks and advantages. Chapter-timed.
 - Hello Interview, Elasticsearch Deep Dive, Cursors and Pagination, 16:45 to 20:36: [watch](https://www.youtube.com/watch?v=PuZvF2EyfBM&t=1005s). Paging through search results with cursors in Elasticsearch. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Pagination: Offset vs Cursor, 7:16 to 8:05: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=436s). Offset pagination against cursor pagination in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

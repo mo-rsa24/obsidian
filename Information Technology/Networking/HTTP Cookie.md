@@ -32,6 +32,7 @@ Information Technology, Networking. A cookie travels in [[HTTP]] headers, is kep
 - Hussein Nasser, SameSite Cookie Attribute Explained by Example (Strict, Lax, None & No SameSite), SameSite=Strict, 1:10 to 6:00: [watch](https://www.youtube.com/watch?v=aUF2QCEudPo&t=70s). The strictest SameSite value shown by example, before the Lax, None and missing-attribute chapters. Chapter-timed.
 - Hussein Nasser, HTTP Cookies Crash Course, Section 2: Cookie Properties, 14:38 to 44:00: [watch](https://www.youtube.com/watch?v=sovAIX4doOE&t=878s). The attributes a cookie can carry. Chapter-timed.
 - ByteByteGo, Session Vs JWT: The Differences You May Not Know!, Session authentication, 0:18 to 1:23: [watch](https://www.youtube.com/watch?v=fyTxwIa-1U0&t=18s). Session authentication, before the chapters on the JWT flow. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Sessions, Cookies & JWTs, 12:07 to 12:55: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=727s). Sessions, cookies and JWTs in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

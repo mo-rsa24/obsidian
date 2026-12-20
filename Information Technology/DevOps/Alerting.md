@@ -1,6 +1,6 @@
 ---
 aliases: [alerting, alert, alert rule, alerting rule, Alertmanager, alert fatigue]
-link-skip: [GitHub alert, alerts and her other variables, alert list]
+link-skip: [GitHub alert, alerts and her other variables, alert list, alerting the audience]
 standard: vault-note v2
 ---
 

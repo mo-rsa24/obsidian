@@ -1,6 +1,6 @@
 ---
 aliases: [matrix, matrices, matrix multiplication, matrix product, matrix-vector product, matrix multiply]
-link-skip-in: [system-design/]
+link-skip-in: [system-design/, ai-engineering/package-ci-cd-into-a-bundle]
 link-skip: [build matrix, environment matrix, test matrix, confusion matrix, traceability matrix]
 standard: vault-note v2
 ---
@@ -33,6 +33,8 @@ Mathematics, Linear Algebra. [[Vector]] and [[Dot Product]] are the pieces a mat
 - 3Blue1Brown, Linear transformations and matrices (Essence of linear algebra, chapter 3), Basis vectors and matrices, 3:32 to 6:18: [watch](https://www.youtube.com/watch?v=kYB8IZa5AuE&t=212s). A matrix read as where the basis vectors land. Chapter-timed.
 - 3Blue1Brown, Matrix multiplication as composition (Essence of linear algebra, chapter 4), General matrix multiplication, 5:56 to 7:26: [watch](https://www.youtube.com/watch?v=XkY2DOUCWMU&t=356s). The product of two matrices as one transformation applied after another. Chapter-timed.
 - Stanford CME295, lecture 1, 1:31:35 to 1:35:12: [watch](https://www.youtube.com/watch?v=Ub3GoFaUcds&t=5495s). Computes self-attention as softmax(QKᵀ/√d_k)V matrix by matrix, reading rows of Q as queries and columns of Kᵀ as keys. Caption-read.
+- Zachary Huang, Give Me 1 Hour, I'll Make Linear Algebra Click Forever, Matrices, 17:44 to 22:55: [watch](https://www.youtube.com/watch?v=ELhK4LxsOE4&t=1064s). Matrices, five minutes. Chapter-timed.
+- Zachary Huang, Give Me 1 Hour, I'll Make Linear Algebra Click Forever, Matrix Multiplication, 22:55 to 28:11: [watch](https://www.youtube.com/watch?v=ELhK4LxsOE4&t=1375s). Matrix multiplication, five minutes. Chapter-timed.
 
 **Our plans and chapters**
 

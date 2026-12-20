@@ -36,6 +36,12 @@ Mathematics, Calculus, Differential Equations. [[Ordinary Differential Equation]
 - Stanford CME296, lecture 2, 1:22:53 to 1:28:36: [watch](https://www.youtube.com/watch?v=_WaR2fjZpEQ&t=4973s). Trains a time-conditioned score network and states the reverse-time SDE, whose drift gains a −g(t)² × score term. Caption-read.
 - Stanford CME296, lecture 2, 1:28:36 to 1:30:41: [watch](https://www.youtube.com/watch?v=_WaR2fjZpEQ&t=5316s). Samples by solving the reverse SDE numerically with Euler-Maruyama. Caption-read.
 - Stanford CS229, lecture 11, 43:11 to 50:37: [watch](https://www.youtube.com/watch?v=dqUMCzWjZSI&t=2591s). The forward SDE dx = drift·dt + g dW and Anderson's reverse-time SDE, whose noise stays Gaussian. Caption-read.
+- The Synthetic Mind, Why Stochastic Differential Equations Are So Powerful, Simulating Random Kicks, 2:09 to 7:06: [watch](https://www.youtube.com/watch?v=nZWT6QVd66k&t=129s). An SDE simulated step by step as a drift plus random kicks. Chapter-timed.
+- Juan MR Parrondo, Lesson 6 (1/5). Stochastic differential equations. Part 1, The Wiener process, 16:13 to 26:24: [watch](https://www.youtube.com/watch?v=vcGpD7nZ3UM&t=973s). The Wiener process, the random term every diffusion SDE is built on, ten minutes. Chapter-timed.
+- MIT OpenCourseWare, 21. Stochastic Differential Equations, Stochastic Differential Equations, 0:21 to 21:15: [watch](https://www.youtube.com/watch?v=qdbkvD4N-us&t=21s). A full lecture on SDEs, 21 minutes. Chapter-timed.
+- MIT OpenCourseWare, 21. Stochastic Differential Equations, Numerical methods, 21:15 to 42:27: [watch](https://www.youtube.com/watch?v=qdbkvD4N-us&t=1275s). Euler and Euler-Maruyama steps for simulating an SDE, 21 minutes. Chapter-timed.
+- DeepBean, Continuous-Time Diffusion Models (Song et al., 2021), Diffusion Models are SDEs, 0:00 to 6:16: [watch](https://www.youtube.com/watch?v=O4iWuYxCVCo&t=0s). Forward noising written as an SDE, six minutes. Chapter-timed.
+- MIT 6.S184 (Peter Holderrieth), MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026), Extending to SDE sampling, 19:16 to 28:59: [watch](https://www.youtube.com/watch?v=ngC3QnYSVNM&t=1156s). The step from the score to SDE sampling, ten minutes. Chapter-timed.
 
 **Papers**
 

@@ -33,6 +33,7 @@ Mathematics, Calculus. [[Gradient]] stacks the derivatives of a function of seve
 - Professor Leonard, Calculus 1 lecture 2.1, Introduction to the Derivative of a Function, Introduction to derivatives, 0:00 to 5:34: [watch](https://www.youtube.com/watch?v=962lLfW-8Jo&t=0s). What a derivative is, at the start of his first derivative lecture. Chapter-timed.
 - 3Blue1Brown, The paradox of the derivative (Essence of calculus, chapter 2), Defining the derivative, 4:32 to 6:19: [watch](https://www.youtube.com/watch?v=9vKqVkMQHKk&t=272s). The derivative defined through a car's changing distance. Chapter-timed.
 - tilestats, Understanding derivatives: the basics, 0:00 to 8:57: [watch](https://www.youtube.com/watch?v=rs2ZQeIjwhM&t=0s). A nine-minute introduction to derivatives. Whole video.
+- Zachary Huang, Give Me 48 min, I'll Make Calculus Click Forever, The Derivative, 10:32 to 16:05: [watch](https://www.youtube.com/watch?v=xVxG6s79TdQ&t=632s). The derivative as the slope of a curve, five minutes. Chapter-timed.
 
 **Our plans and chapters**
 

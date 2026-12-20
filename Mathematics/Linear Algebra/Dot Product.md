@@ -32,6 +32,7 @@ Mathematics, Linear Algebra. [[Cosine Similarity]] divides the dot product by bo
 - 3Blue1Brown, Dot products and duality (Essence of linear algebra, chapter 9), Geometric interpretation, 1:24 to 3:56: [watch](https://www.youtube.com/watch?v=LyGKycYT2v0&t=84s). The dot product as the length of one vector's projection times the other's length. Chapter-timed.
 - Professor Leonard, Calculus 3 lecture 11.3, Using the Dot Product, Calculating the dot product, 6:44 to 9:54: [watch](https://www.youtube.com/watch?v=TKlGMRghcDs&t=404s). Calculating dot products on the board, at the start of a full lecture on using them. Chapter-timed.
 - Stanford CS229, lecture 16, 15:07 to 18:09: [watch](https://www.youtube.com/watch?v=hHC-SF3utxg&t=907s). The dot product of two random ±1 vectors of dimension d_h has size about √d_h, which is why attention divides by it. Caption-read.
+- Zachary Huang, Give Me 1 Hour, I'll Make Linear Algebra Click Forever, The Dot Product, 6:35 to 13:09: [watch](https://www.youtube.com/watch?v=ELhK4LxsOE4&t=395s). The dot product, six minutes. Chapter-timed.
 
 **Our plans and chapters**
 

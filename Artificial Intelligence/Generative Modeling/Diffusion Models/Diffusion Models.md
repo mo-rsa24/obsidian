@@ -98,6 +98,10 @@ The samplers composition borrows are taught under Mathematics, in [[Markov Chain
 - CME296 lecture 1, 38:51 to 46:03: [watch](https://www.youtube.com/watch?v=tr-CUpw--ck&t=2331s). Derives on the board the closed form x_t = √ᾱ_t x_0 + √(1 − ᾱ_t) ε by merging independent Gaussian noise terms. Caption-read.
 - CME296 lecture 1, 1:26:55 to 1:29:34: [watch](https://www.youtube.com/watch?v=tr-CUpw--ck&t=5215s). The DDPM training loop (sample x_0, ε and t, regress the noise) and the sampling loop from x_T to x_0 with fresh noise at each step. Caption-read.
 - CS231n lecture 14, 30:50 to 35:55: [watch](https://www.youtube.com/watch?v=Edr4uZFh4EE&t=1850s). The intuition: noise of the data's shape mixed in by a level t from 0 (clean) to 1 (pure noise), a network that removes a little at a time, and sampling from pure noise. Caption-read.
+- Depth First, More Than Image Generators: A Science of Problem-Solving using Probability | Diffusion Models, Tying Langevin sampling into diffusion models, 32:05 to 33:53: [watch](https://www.youtube.com/watch?v=Fk2I6pa6UeA&t=1925s). Langevin sampling joined to the trained denoiser, two minutes. Chapter-timed.
+- Depth First, More Than Image Generators: A Science of Problem-Solving using Probability | Diffusion Models, Why add more noise in the denoising process, 33:53 to 36:30: [watch](https://www.youtube.com/watch?v=Fk2I6pa6UeA&t=2033s). Why each denoising step adds fresh noise, three minutes. Chapter-timed.
+- Zachary Huang, Give me 50 min, I will make Diffusion Model click forever, The Reverse Process, 15:55 to 20:14: [watch](https://www.youtube.com/watch?v=JOqU8_qJQg4&t=955s). The reverse process step by step in code. Chapter-timed.
+- Zachary Huang, Give me 50 min, I will make Diffusion Model click forever, Sampling Implementation, 39:30 to 45:36: [watch](https://www.youtube.com/watch?v=JOqU8_qJQg4&t=2370s). The sampling loop written out, six minutes. Chapter-timed.
 
 **Papers**
 

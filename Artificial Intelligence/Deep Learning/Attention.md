@@ -1,6 +1,6 @@
 ---
 aliases: [attention, attention mechanism, self-attention, scaled dot-product attention, dot-product attention, dot-product self-attention, multi-head attention, softmax(QK^T/sqrt(d))V, query key value]
-link-skip: [pay attention, needs attention, need attention, more attention, attention to detail, draw attention, your attention, centre of attention]
+link-skip: [pay attention, needs attention, need attention, more attention, attention to detail, draw attention, your attention, centre of attention, restricting attention]
 link-skip-in: [system-design/]
 standard: vault-note v2
 ---
@@ -33,6 +33,9 @@ Artificial Intelligence, Deep Learning.
 - CME295 lecture 1, 1:08:56 to 1:13:43: [watch](https://www.youtube.com/watch?v=Ub3GoFaUcds&t=4136s). Defines query, key and value: the query for "teddy bear" against every key, softmax weights, then the weighted sum of values from learned projections. Caption-read.
 - CME295 lecture 1, 1:31:35 to 1:35:12: [watch](https://www.youtube.com/watch?v=Ub3GoFaUcds&t=5495s). Computes softmax(QKᵀ/√d_k)V [matrix by matrix](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=91), Kᵀ being the [transpose](http://127.0.0.1:8765/linear-algebra/linear-algebra-textbook.pdf#page=49) of K, and shows why [dividing by √d_k](http://127.0.0.1:8765/algebra/algebra-handbook.pdf#page=86) stops dot products growing with dimension. Caption-read.
 - CS229 lecture 14 (transformers and in-context learning), 57:44 to 1:05:26: [watch](https://www.youtube.com/watch?v=pwQ0l4hFCVI&t=3464s). Writes attention in matrix form and adds the causal mask, −∞ above the diagonal so position t never sees later tokens. Caption-read.
+- Zachary Huang, Give Me 1 Hour, I'll Make Deep Learning Click Forever, Seq2Seq and Attention, 39:30 to 47:30: [watch](https://www.youtube.com/watch?v=wbc-oxFFV9c&t=2370s). Attention as the fix for the sequence-to-sequence bottleneck. Chapter-timed.
+- Codist, Machine Learning Explained in 27 Minutes., Attention & Transformers, 18:54 to 20:43: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=1134s). Attention and transformers in under two minutes. Chapter-timed.
+- Zachary Huang, Give Me 21 Min, I Will Make Attention Click Forever, Query, Key, Value, and the five pieces, 4:05 to 7:15: [watch](https://www.youtube.com/watch?v=eo1BZCcFYvI&t=245s). Query, key and value, and the five pieces of the attention formula. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -32,6 +32,7 @@ Artificial Intelligence, Machine Learning. It scores a [[Classifier]]; [[Precisi
 - CS229 lecture 6, 1:02:18 to 1:09:20: [watch](https://www.youtube.com/watch?v=llnEgyyuYkQ&t=3738s). Double descent, and the ImageNet v2 result where every model's accuracy dropped on new test images but their ranking held. Caption-read.
 - CS231n lecture 6, 1:07:03 to 1:10:41: [watch](https://www.youtube.com/watch?v=aVJy4O5TOk8&t=4023s). A training recipe that watches training and validation accuracy side by side to catch overfitting. Caption-read.
 - TileStats, U-Net clearly explained, Pixel accuracy, 17:22 to 18:29: [watch](https://www.youtube.com/watch?v=oxcgx75k6yU&t=1042s). Accuracy counted over pixels to score an image segmentation. Chapter-timed.
+- Codist, Machine Learning Explained in 27 Minutes., Accuracy, Precision, Recall & F1, 8:30 to 9:18: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=510s). Accuracy, precision, recall and F1 in under a minute. Chapter-timed.
 
 **Our plans and chapters**
 

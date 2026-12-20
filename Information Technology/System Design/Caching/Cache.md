@@ -34,6 +34,13 @@ Information Technology, System Design. [[KV Cache]] is the cache a language mode
 - Hayk Simonyan, The Ultimate Guide to Caching and CDNs, Cache HIT, MISS, and Ratio, 1:37 to 2:09: [watch](https://www.youtube.com/watch?v=RCdAGvtTYI0&t=97s). Names a hit, a miss and the hit ratio that measures a cache. Chapter-timed.
 - Gaurav Sen, Caching in distributed systems: A friendly introduction, Caching use cases, 0:20 to 3:42: [watch](https://www.youtube.com/watch?v=zw7VwIlkPPc&t=20s). Why a system caches at all, drawn on a whiteboard. Chapter-timed.
 - Hello Interview, Caching in System Design Interviews, Cache architectures, 9:59 to 14:58: [watch](https://www.youtube.com/watch?v=1NngTUYPdpI&t=599s). The read and write patterns a design chooses between, from a former Meta staff engineer. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Indexes and Caching, 8:21 to 13:30: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=501s). Caching as the second fix for a slow database, after an index. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 11. Caching, 13:54 to 15:00: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=834s). Caching in one minute. Chapter-timed.
+- Caleb Curry, System Design for Production Apps - Backend Engineering, 6. Caching, 15:55 to 22:04: [watch](https://www.youtube.com/watch?v=UsvSfP3Iqis&t=955s). Caching for a production app, six minutes. Chapter-timed.
+- KodeKloud, System Design for Beginners (2026), Caching, 1:02:22 to 1:11:21: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=3742s). Caching for beginners, nine minutes, with a Redis lab after it. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Caching and cache-aside, 1:39:10 to 1:42:39: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=5950s). Cache-aside as the read pattern. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Cache-Aside (Lazy Loading), 9:55 to 10:52: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=595s). Cache-aside in one minute. Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, Caching with Redis: hits and misses, 4:37 to 5:22: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=277s). A cache hit and a cache miss with Redis. Chapter-timed.
 
 **Our plans and chapters**
 

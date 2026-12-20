@@ -30,6 +30,7 @@ Software. Redis is the store most of our plans use as a [[Cache]], and it holds 
 - ByteByteGo, What Is Redis Really About? Why Is It So Popular?, Introduction to Redis, 0:00 to 2:36: [watch](https://www.youtube.com/watch?v=z_NbVtbgBJw&t=0s). What Redis is, before the chapters on persistence, scaling it and its common uses. Chapter-timed.
 - ByteByteGo, System Design: Why is single-threaded Redis so fast?, Single-threaded architecture, 1:05 to 2:47: [watch](https://www.youtube.com/watch?v=5TRFpFBccQM&t=65s). How one thread serves many clients, after the in-memory design. Chapter-timed.
 - Hello Interview, Redis Deep Dive w/ a Ex-Meta Senior Manager, Redis as a User, 1:51 to 5:36: [watch](https://www.youtube.com/watch?v=fmT5nlEkl3U&t=111s). Redis from the caller's side, before its uses as a cache, a rate limiter, a job queue, a leaderboard and pub/sub. Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, Caching with Redis: hits and misses, 4:37 to 5:22: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=277s). Redis as a cache, with a hit and a miss. Chapter-timed.
 
 **Our plans and chapters**
 

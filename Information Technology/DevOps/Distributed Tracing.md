@@ -30,6 +30,7 @@ Information Technology, DevOps. Traces are one of the three signals [[Observabil
 - KodeKloud, How Distributed Tracing Works Across Microservices in Kubernetes, 0:00 to 2:36: [watch](https://www.youtube.com/watch?v=nzg8KxL5ftI&t=0s). A trace ID carried across microservices and the spans joined into one trace. Whole video.
 - Gaurav Sen, Google Dapper, a Large-Scale Distributed Systems Tracing Infrastructure, Data Schema, 3:59 to 6:15: [watch](https://www.youtube.com/watch?v=AZhIjNHzURQ&t=239s). How Dapper records a trace, after the chapter on what request tracing has to do. Chapter-timed.
 - Gaurav Sen, Google Dapper, a Large-Scale Distributed Systems Tracing Infrastructure, Request Tracing Requirements, 0:53 to 3:59: [watch](https://www.youtube.com/watch?v=AZhIjNHzURQ&t=53s). What tracing one request across services has to do. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Observability, correlation IDs and tracing, 1:32:06 to 1:35:53: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=5526s). Correlation IDs and tracing a request across services. Chapter-timed.
 
 **Our plans and chapters**
 

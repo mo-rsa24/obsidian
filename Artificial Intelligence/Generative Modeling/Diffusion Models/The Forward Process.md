@@ -1,5 +1,7 @@
 ---
 aliases: [forward process, forward diffusion, forward diffusion process, diffusion kernel, noising process, noising a cloud, closed-form forward process, x_t = sqrt(abar) x_0 + sqrt(1 - abar) eps, alpha bar, abar, noise level, noise schedule level]
+link-skip-in: [mathematics/statistics/conditional-expectation]
+link-scope-words: [noise level]
 sources:
   - "Ho, Jain, Abbeel, Denoising Diffusion Probabilistic Models, NeurIPS 2020: https://arxiv.org/abs/2006.11239"
   - "Bradley, Nakkiran, Berthelot, Thornton, Susskind, Mechanisms of Projective Composition of Diffusion Models, ICML 2025: https://arxiv.org/abs/2502.04549"
@@ -329,6 +331,8 @@ Navigation: ⬅️ [[#Why the jump matters]] | 📋 [[#Table of contents|TOC]] |
 - CS229 lecture 11, 22:39 to 25:55: [watch](https://www.youtube.com/watch?v=dqUMCzWjZSI&t=1359s). Shows ᾱ_t → 0 as t grows, so x_T given x_0 tends to N(0, I). Caption-read.
 - Stanford CS236 lecture 16, 16:23 to 19:05: [watch](https://www.youtube.com/watch?v=VsllsC2JMGY&t=983s). Many small noising steps combined into one transition to any noise level. Chapter-timed, from the video lessons index.
 - Vizuara, Principles of Diffusion Models, lecture 3, 33:51 to 42:46: [watch](https://www.youtube.com/watch?v=Dx-1agEjlJs&t=2031s). Why each step scales the mean down as well as adding noise. Chapter-timed, from the video lessons index.
+- Zachary Huang, Give me 50 min, I will make Diffusion Model click forever, The Forward Process, 5:58 to 11:16: [watch](https://www.youtube.com/watch?v=JOqU8_qJQg4&t=358s). The forward process written as code, five minutes. Chapter-timed.
+- Zachary Huang, Give me 50 min, I will make Diffusion Model click forever, Noise Scheduling Code, 11:16 to 15:55: [watch](https://www.youtube.com/watch?v=JOqU8_qJQg4&t=676s). The noise schedule as code, then used to noise an image. Chapter-timed.
 
 **Papers**
 

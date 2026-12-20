@@ -30,6 +30,7 @@ Information Technology, Networking. A WebSocket replaces [[Polling]] when the se
 - Hussein Nasser, WebSockets Crash Course, WebSockets Handshake, 8:00 to 11:20: [watch](https://www.youtube.com/watch?v=2Nt-ZrNP22A&t=480s). The upgrade handshake that turns an HTTP request into a WebSocket. Chapter-timed.
 - ByteByteGo, FAANG System Design Interview: Design A Chat System, Communication protocols, 0:39 to 2:04: [watch](https://www.youtube.com/watch?v=okrR1KXNLtA&t=39s). The protocol choice at the start of a chat design. Chapter-timed.
 - Hello Interview, Networking Essentials for System Design Interviews, WebSockets (WS), 30:34 to 34:18: [watch](https://www.youtube.com/watch?v=SHkbPm1Wrno&t=1834s). WebSockets after server-sent events and before WebRTC, in a networking primer for system design interviews. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 5. WebSockets, Pub-Sub & Webhooks, 6:35 to 8:12: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=395s). WebSockets taught beside pub-sub and webhooks. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -28,6 +28,7 @@ Information Technology, System Design. It is how [[Microservices]] find each oth
 
 - Hello Interview, Networking Essentials for System Design Interviews w/ Ex Meta Senior Manager, Client-Side Load Balancing, 40:00 to 43:00: [watch](https://www.youtube.com/watch?v=SHkbPm1Wrno&t=2400s). Clients query a registry for the servers that exist and pick one themselves, with DNS as the case that tolerates slow updates and gRPC's built-in support for internal services. Caption-read.
 - Gaurav Sen, Service discovery and heartbeats in micro-services, 0:00 to 6:44: [watch](https://www.youtube.com/watch?v=lWE_UIbm8NA&t=0s). Service discovery taken together with the heartbeats between microservices, in one short talk. Whole video.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Service Discovery, 16:29 to 17:17: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=989s). Service discovery in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

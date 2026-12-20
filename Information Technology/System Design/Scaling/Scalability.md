@@ -32,6 +32,8 @@ Information Technology, System Design. Horizontal scaling needs a [[Load Balance
 - ByteByteGo, Vertical Vs Horizontal Scaling: Key Differences You Should Know, 0:00 to 4:34: [watch](https://www.youtube.com/watch?v=dvRFHG2-uYs&t=0s). The two ways to scale compared in one short explainer. Whole video.
 - Gaurav Sen, System Design BASICS: Horizontal vs. Vertical Scaling, Horizontal vs. Vertical Scaling, 4:10 to 6:25: [watch](https://www.youtube.com/watch?v=xpDnVSmNFX0&t=250s). The two compared on a whiteboard, after a business outgrows one computer. Chapter-timed.
 - freeCodeCamp, System Design Course: APIs, Databases, Caching, CDNs, Load Balancing and Production Infra, Vertical vs Horizontal Scaling, 13:32 to 16:22: [watch](https://www.youtube.com/watch?v=C842vFY5kRo&t=812s). The same choice inside a long course that grows a single server into a production system. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 8. Vertical vs Horizontal Scaling, 10:54 to 11:50: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=654s). Scaling up against scaling out in one minute. Chapter-timed.
+- KodeKloud, System Design for Beginners (2026), Vertical vs. Horizontal Scaling, 21:24 to 24:28: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=1284s). Scaling up against scaling out, three minutes, as one of the beginner failures. Chapter-timed.
 
 **Our plans and chapters**
 

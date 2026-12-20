@@ -33,6 +33,9 @@ Information Technology, Database Systems. [[Database Replication]] copies the sa
 - ByteByteGo, 7 Must-know Strategies to Scale Your Database, Database sharding, 6:57 to 8:27: [watch](https://www.youtube.com/watch?v=_1IKwnbscQU&t=417s). Sharding as the last of seven strategies, after indexing, views, denormalisation, vertical scaling, caching and replication. Chapter-timed.
 - Gaurav Sen, What is DATABASE SHARDING?, Horizontal Partitioning, 1:59 to 3:20: [watch](https://www.youtube.com/watch?v=5faMjKuB9bc&t=119s). Horizontal partitioning on a whiteboard, the idea sharding is built on. Chapter-timed.
 - Hayk Simonyan, Database Replication & Sharding Explained, Shard Keys, 4:55 to 5:45: [watch](https://www.youtube.com/watch?v=jLEp1XI_L6Q&t=295s). Choosing the key that decides each row's shard. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 14. Sharding, 17:13 to 18:30: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=1033s). Sharding in one minute. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Replicas and Sharding, 13:30 to 19:59: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=810s). Sharding as splitting the data itself, beside replicas. Chapter-timed.
+- KodeKloud, System Design for Beginners (2026), Sharding, 1:19:34 to 1:24:03: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=4774s). Sharding for beginners, four minutes. Chapter-timed.
 
 **Our plans and chapters**
 

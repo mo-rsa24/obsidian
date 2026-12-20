@@ -30,6 +30,7 @@ Software. Kafka is often used as a [[Message Queue]] and for [[Publish-Subscribe
 - ByteByteGo, System Design: Apache Kafka In 3 Minutes, Kafka core architecture, 0:32 to 1:01: [watch](https://www.youtube.com/watch?v=HZklgPkboro&t=32s). The architecture in half a minute, followed by use cases and limitations. Chapter-timed.
 - ByteByteGo, Apache Kafka Fundamentals You Should Know, Topics and partitions, 1:05 to 1:35: [watch](https://www.youtube.com/watch?v=-RDyEFvnTXI&t=65s). How a topic is split into partitions, before producers, consumer groups and brokers. Chapter-timed.
 - Gaurav Sen, Apache Kafka: a Distributed Messaging System for Log Processing, High-Level Design, 1:47 to 4:36: [watch](https://www.youtube.com/watch?v=hNDjd9I_VGA&t=107s). Kafka's design drawn from the original paper, before scaling and the three delivery guarantees. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Event Streaming & Kafka, 18:16 to 19:17: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=1096s). Event streaming and Kafka in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

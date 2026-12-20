@@ -14,7 +14,26 @@ Mathematics, Statistics, Distributions. [[Probability Density Function]] holds t
 **A marginal distribution is the distribution of one variable on its own, found from a joint distribution by summing (or, for densities, integrating) over every value of the other variables.**
 
 > [!warning]- Unfinished
-> - The explanation is not written yet. This note holds only its card, under Where to learn this, and the next walk that teaches marginals writes the rest around it.
+> - The general explanation, for random variables and densities, is not written yet. Only the edges of a table of counts are written here, and the card holds the rest, under Where to learn this.
+> - No quiz page for this note yet.
+
+Claims marked stated: 0.
+
+## Marginals of a table of counts
+
+Textbook: [Introduction to probability for data science, Definition 5.3, the marginal PMF, PDF p. 266](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=266)
+
+**The marginal chance of one answer is the total on the edge of a joint table: add the cells of its row or column, and the other question drops out.**
+
+On the table of two dice questions, A is "the first die is even" and B is "the sum is at least 10". The cells for A are 4 (with B) and 14 (without B), out of 36.
+
+$$P(A) = P(A, B) + P(A, \text{not } B) = \frac{4}{36} + \frac{14}{36} = \frac{18}{36} = 0.5, \qquad P(B) = \frac{4}{36} + \frac{2}{36} = \frac{6}{36} = 0.1667$$
+
+This is summing out: the answer to the other question is added away. *Cited:* [Chan, Definition 5.3](http://127.0.0.1:8765/statistics/introduction-to-probability-for-data-science.pdf#page=266) for the sum over the other variable. *Shown:* markers 3 and 4 in [[Joint Probability#Reading the counting output]], where the table, its picture and the run are.
+
+**Why this matters.** The edges alone cannot tell two tables apart: A against doubles has the same edges 18, 18, 6 and 30 and a different inside, as [[Joint Probability#The consequence: the edges cannot decide the inside]] shows.
+
+**Taught in.** [Plan 01, task 2, build the two joint tables](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/plans/01-probability-you-can-compute.md#2--build-the-two-joint-tables-that-decide-independence): the edges read off a 2 by 2 table of counts.
 
 ## Where to learn this
 

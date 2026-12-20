@@ -31,6 +31,8 @@ Artificial Intelligence, Large Language Models. It is one way of doing [[Fine-Tu
 - CME295 lecture 4, 1:37:48 to 1:44:56: [watch](https://www.youtube.com/watch?v=VlA_jt_3Qc4&t=5868s). Freeze W₀ and learn BA with rank about 4 to 10, one pair per task; it helps most in the feed-forward layers, wants about a 10 times higher learning rate, and does worse with large batches. Caption-read.
 - Luis Serrano, Low Rank Adaptation (LoRA), Small-scale example, 4:04 to 7:54: [watch](https://www.youtube.com/watch?v=Gy9jrVQTY4Q&t=244s). LoRA on a small example, before the video turns to parameter reduction and matrix rank. Chapter-timed.
 - CME296 lecture 6, 1:10:05 to 1:16:14: [watch](https://www.youtube.com/watch?v=IvXTl3yj-4Y&t=4205s). LoRA in an image model: DreamBooth personalisation with a rare token, then training only a low-rank update AB to the weights. Caption-read.
+- Codist, 100+ AI Concept For Developers Explained in 17 Minutes (Part 02), LoRA, 14:39 to 16:00: [watch](https://www.youtube.com/watch?v=z9h3HxCbi6E&t=879s). LoRA in under two minutes. Chapter-timed.
+- Codist, Machine Learning Explained in 27 Minutes., Quantization, Distillation & LoRA, 26:13 to 26:50: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=1573s). LoRA beside quantization and distillation, under a minute. Chapter-timed.
 
 **Our plans and chapters**
 

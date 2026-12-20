@@ -1,5 +1,6 @@
 ---
 aliases: [Sentry, Sentry SDK]
+link-skip: [on duty at the entrance]
 standard: vault-note v2
 ---
 

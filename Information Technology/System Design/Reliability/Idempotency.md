@@ -30,6 +30,11 @@ Information Technology, System Design. Idempotency is what makes [[Retry With Ba
 - Arpit Bhayani, Build a robust Payments service using Idempotency Keys, Flow, 11:13 to 16:36: [watch](https://www.youtube.com/watch?v=m6DtqSb1BDM&t=673s). The flow of a payment request carrying an idempotency key, after the chapters on why a transaction repeats and two ways to implement it. Chapter-timed.
 - Hussein Nasser, Why Idempotency is very critical in Backend Applications, What is Idempotency, 1:08 to 7:12: [watch](https://www.youtube.com/watch?v=4OuaONkZw1I&t=68s). What idempotency means for a backend request. Chapter-timed.
 - Arpit Bhayani, Designing Idempotent API Endpoints for Payments at Stripe, Retry, 2:34 to 4:46: [watch](https://www.youtube.com/watch?v=J2IcD9FZvZU&t=154s). The retry that makes Stripe's payment endpoints need idempotency, before the unintended behaviour it causes. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Idempotency, 26:32 to 32:45: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=1592s). Idempotency worked as one request that arrives twice. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 20. Idempotency, 24:00 to 25:05: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=1440s). Idempotency in one minute. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Idempotency and idempotency keys, 1:03:09 to 1:07:15: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=3789s). Idempotency keys as the way a consumer survives a repeated message. Chapter-timed.
+- freeCodeCamp, Design Software Systems Like a Senior Engineer: Complete Course, API Design and Idempotency, 1:11:02 to 1:22:34: [watch](https://www.youtube.com/watch?v=soTfFFIQQ8U&t=4262s). Idempotency applied to a booking API, inside a longer design walk. Chapter-timed.
+- Zachary Huang, Give Me 40 Minutes, I'll Make Distributed Systems Click Forever, Idempotency and Delivery Guarantees, 7:27 to 11:02: [watch](https://www.youtube.com/watch?v=twJbNWJLEMg&t=447s). Idempotency beside delivery guarantees, in a distributed systems course. Chapter-timed.
 
 **Our plans and chapters**
 

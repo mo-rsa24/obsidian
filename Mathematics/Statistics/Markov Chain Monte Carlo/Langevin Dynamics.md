@@ -29,10 +29,13 @@ Mathematics, Statistics, Markov Chain Monte Carlo. Needs: [[Score Function]]. Th
 
 **Videos**
 
+- Depth First, More Than Image Generators: A Science of Problem-Solving using Probability | Diffusion Models, Exercise: write a dice roll sampler from scratch using Langevin sampling, 18:09 to 22:26: [watch](https://www.youtube.com/watch?v=Fk2I6pa6UeA&t=1089s). A code walk: a sampler for a dice roll written from scratch with Langevin steps. Chapter-timed.
 - CME296 lecture 2, 14:26 to 18:33: [watch](https://www.youtube.com/watch?v=_WaR2fjZpEQ&t=866s). Following the score alone collapses onto the densest region, so Langevin sampling adds a noise term at each step. Caption-read.
 - CME296 lecture 2, 53:42 to 58:25: [watch](https://www.youtube.com/watch?v=_WaR2fjZpEQ&t=3222s). Annealed Langevin dynamics, run at each noise level from the largest σ to the smallest with the score as a compass. Caption-read.
 - Stanford CS236 lecture 16, 5:30 to 9:30: [watch](https://www.youtube.com/watch?v=VsllsC2JMGY&t=330s). Following the score uphill with noise added. Chapter-timed, from the video lessons index.
 - Stanford CS236 lecture 14, 5:44 to 9:13: [watch](https://www.youtube.com/watch?v=E69Lp_T9nVg&t=344s). Where plain Langevin sampling fails. Chapter-timed, from the video lessons index.
+- Depth First, More Than Image Generators: A Science of Problem-Solving using Probability | Diffusion Models, An algorithm that generates samples from any probability distribution (Langevin sampling), 12:05 to 14:55: [watch](https://www.youtube.com/watch?v=Fk2I6pa6UeA&t=725s). Langevin sampling as the update that turns a score into samples. Chapter-timed.
+- DeepBean, Score Matching Explained - The Key Idea Behind Diffusion Models, Langevin sampling, 14:39 to 20:16: [watch](https://www.youtube.com/watch?v=0OsqNvrsAIY&t=879s). Langevin sampling from a learned score, six minutes. Chapter-timed.
 
 **Papers**
 

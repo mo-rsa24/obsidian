@@ -31,6 +31,7 @@ Information Technology, System Design. [[Throughput]] is the other half of perfo
 - ByteByteGo, Latency Numbers Programmer Should Know: Crash Course System Design #1, Time Units, 1:03 to 2:50: [watch](https://www.youtube.com/watch?v=FqR5vESuKe0&t=63s). The units the latency numbers are written in, before the operations that take microseconds. Chapter-timed.
 - Gaurav Sen, How 100 milliseconds cost Amazon 3 BILLION DOLLARS, The Impact of Reduced Latency, 0:50 to 1:54: [watch](https://www.youtube.com/watch?v=I8FeITQvLAk&t=50s). Why a small cut in latency is worth money to a business. Chapter-timed.
 - freeCodeCamp, System Design Concepts Course and Interview Prep, Design Requirements (CAP Theorem, Throughput, Latency, SLOs and SLAs), 7:12 to 14:40: [watch](https://www.youtube.com/watch?v=F2FmTdLtb_4&t=432s). Latency beside throughput and the service-level targets written on both. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 7. Latency vs Throughput, 9:36 to 10:54: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=576s). Latency set beside throughput in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

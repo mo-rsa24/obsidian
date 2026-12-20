@@ -31,6 +31,7 @@ Information Technology, System Design. [[Latency]] is the other half of performa
 - ByteByteGo, Back-Of-The-Envelope Estimation / Capacity Planning, Twitter traffic example, 2:44 to 3:56: [watch](https://www.youtube.com/watch?v=UC5xf8FbdJc&t=164s). A traffic estimate for Twitter worked as an example, after the chapter on calculating capacity. Chapter-timed.
 - freeCodeCamp, System Design Concepts Course and Interview Prep, Design Requirements (CAP Theorem, Throughput, Latency, SLOs and SLAs), 7:12 to 14:40: [watch](https://www.youtube.com/watch?v=F2FmTdLtb_4&t=432s). Throughput named among the requirements a design is held to, beside latency and service-level targets. Chapter-timed.
 - Hussein Nasser, How HAProxy forwards 2 Million Requests Per Second?, Latency and Throughput in HAProxy 2.3 vs 2.4, 11:55 to 21:00: [watch](https://www.youtube.com/watch?v=JZ-ivZrsHEc&t=715s). The throughput and latency of two versions of a real proxy read from a published benchmark. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 7. Latency vs Throughput, 9:36 to 10:54: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=576s). Throughput set beside latency in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

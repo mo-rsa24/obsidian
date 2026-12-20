@@ -29,6 +29,7 @@ Artificial Intelligence, Generative Modeling. Needs: [[Energy-Based Model]]. Com
 **Videos**
 
 - Stanford CS236 lecture 11, 23:01 to 29:14: [watch](https://www.youtube.com/watch?v=m61KiAMCJ5Q&t=1381s). Composing normalised models into one. Chapter-timed, from the video lessons index.
+- DeepBean, Guidance in Diffusion Models: Classifier-Free & Beyond, Compositional Guidance, 19:12 to 22:06: [watch](https://www.youtube.com/watch?v=yjIEeiKeMbo&t=1152s). Several conditions combined by adding their guided scores, which is a product of experts. Chapter-timed.
 
 **Papers**
 

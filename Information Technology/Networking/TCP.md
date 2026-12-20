@@ -33,6 +33,7 @@ Information Technology, Networking. [[UDP]] is the connectionless transport besi
 - Hussein Nasser, What is the TCP 3-Way Handshake and Why Backend Engineers should understand it, Handshake Explained, 4:40 to 8:50: [watch](https://www.youtube.com/watch?v=bW_BILl7n0Y&t=280s). The handshake itself, followed by a chapter on what it costs in performance. Chapter-timed.
 - Hayk Simonyan, Transport Layer Explained: TCP vs UDP, 0:00 to 5:08: [watch](https://www.youtube.com/watch?v=QyrHol2Ylfo&t=0s). A short explainer of the transport layer and its two protocols. Whole video.
 - freeCodeCamp, System Design Course: APIs, Databases, Caching, CDNs, Load Balancing and Production Infra, Transport Layer: TCP, UDP, 59:10 to 1:04:22: [watch](https://www.youtube.com/watch?v=C842vFY5kRo&t=3550s). TCP and UDP inside a full system design course, between its API protocols and RESTful APIs chapters. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, TCP vs UDP (with QUIC), 0:22 to 1:22: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=22s). TCP against UDP, with QUIC, in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

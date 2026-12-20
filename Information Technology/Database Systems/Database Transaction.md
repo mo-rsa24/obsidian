@@ -38,6 +38,8 @@ Information Technology, Database Systems. [[Isolation Level]] says what one tran
 - Hussein Nasser, What is a Database transaction?, 0:00 to 2:52: [watch](https://www.youtube.com/watch?v=P80Js_qClUE&t=0s). The idea in under three minutes. Whole video.
 - ByteByteGo, ACID Properties in Databases With Examples, Atomicity explained, 0:19 to 1:00: [watch](https://www.youtube.com/watch?v=GAe5oB742dw&t=19s). Atomicity, the all-or-nothing property, as the first of the four letters. Chapter-timed.
 - Hayk Simonyan, SQL Transactions and ACID Properties, SQL Transactions and ACID Properties, 0:25 to 2:50: [watch](https://www.youtube.com/watch?v=LoxO-P7hhUQ&t=25s). Transactions in SQL and the four ACID properties, before the video turns to isolation. Chapter-timed.
+- Raymond Jones, Give Me 54 Minutes, I'll Give You 200+ Hours of System Design Knowledge, ACID & Transactions, 23:18 to 27:16: [watch](https://www.youtube.com/watch?v=ViFC4lhO55c&t=1398s). ACID and transactions, four minutes. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, ACID Transactions, 8:05 to 8:55: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=485s). ACID transactions in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -31,6 +31,7 @@ Artificial Intelligence. The statistics of checking a judge against people are i
 - CME295 lecture 8, 38:35 to 42:17: [watch](https://www.youtube.com/watch?v=8fNP4N46RRo&t=2315s). Position bias, fixed by asking A against B and B against A, and verbosity bias, fixed by instructions, examples or a length penalty. Caption-read.
 - CME295 lecture 8, 47:03 to 52:37: [watch](https://www.youtube.com/watch?v=8fNP4N46RRo&t=2823s). Best practices: crisp criteria, a binary pass or fail scale, rationale before score, calibration against human ratings, temperature around 0.1 to 0.2. Caption-read.
 - CME296 lecture 7, 1:23:58 to 1:29:13: [watch](https://www.youtube.com/watch?v=iNaRBp4T57Q&t=5038s). A multimodal LLM as a judge of generated images, given the prompt, the image and a rubric, then aligned with people in three stages. Caption-read.
+- Codist, 100+ AI Concept For Developers Explained in 17 Minutes (Part 02), Evals, 13:00 to 14:39: [watch](https://www.youtube.com/watch?v=z9h3HxCbi6E&t=780s). Evals in under two minutes, as the setting where a model grades a model. Chapter-timed.
 
 **Papers**
 

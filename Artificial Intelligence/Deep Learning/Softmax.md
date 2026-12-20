@@ -32,6 +32,7 @@ Artificial Intelligence, Deep Learning. It feeds [[Cross-Entropy]] when training
 - CS231n lecture 2, 57:30 to 1:00:36: [watch](https://www.youtube.com/watch?v=pdqofxJeBN8&t=3450s). Turns a cat image's scores 3.2, 5.1 and −1.7 into probabilities, giving the cat class 0.13, and names the raw scores logits. Caption-read.
 - CS229 lecture 4, 39:50 to 44:27: [watch](https://www.youtube.com/watch?v=8gVi4Rk21Eg&t=2390s). Defines p(y = j | x) = exp(θⱼᵀx) / Σₗ exp(θₗᵀx) and draws each class's hyperplane in a two-dimensional picture of four classes. Caption-read.
 - CME295 lecture 3, 50:44 to 1:00:15: [watch](https://www.youtube.com/watch?v=Q5baLehv5So&t=3044s). Writes softmax with temperature and factors out the largest logit to prove the distribution goes one-hot as T → 0 and uniform as T → ∞. Caption-read.
+- Zachary Huang, Give Me 21 Min, I Will Make Attention Click Forever, Piece 4, normalize, 11:16 to 13:51: [watch](https://www.youtube.com/watch?v=eo1BZCcFYvI&t=676s). Normalising the scores with softmax as the fourth piece of attention. Chapter-timed.
 
 **Our plans and chapters**
 

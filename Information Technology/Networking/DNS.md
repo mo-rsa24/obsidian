@@ -33,6 +33,7 @@ Information Technology, Networking. A DNS answer is cached for its [[Time To Liv
 - ByteByteGo, Everything You Need to Know About DNS: Crash Course System Design #4, Managing DNS records, 4:04 to 5:08: [watch](https://www.youtube.com/watch?v=27r4Bzuj5NQ&t=244s). The records a domain owner manages. Chapter-timed.
 - Hussein Nasser, DNS is beautiful, How DNS works (Details), 7:40 to 15:44: [watch](https://www.youtube.com/watch?v=tgWx81_NGcg&t=460s). The detailed resolution, followed by a chapter on why DNS uses UDP and others on poisoning and abuse. Chapter-timed.
 - Arpit Bhayani, How DNS really works and how it scales infinitely?, Resolution process, 8:02 to 16:35: [watch](https://www.youtube.com/watch?v=g_gKI2HCElk&t=482s). The resolution process, after chapters on zones, authoritative name servers and the resolver. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 2. IP Addresses & DNS, 1:55 to 2:54: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=115s). IP addresses and DNS in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

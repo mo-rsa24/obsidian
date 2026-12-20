@@ -24,6 +24,8 @@ Mathematics, Calculus, Differential Equations. [[Stochastic Differential Equatio
 - Calculus textbook, section 8.1: [pages 585 to 591](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=585). What a differential equation is, its order and solutions, initial-value problems, and models of population growth, cooling and springs.
 - Calculus handbook, chapter 10: [pages 120 to 121](http://127.0.0.1:8765/calculus/calculus-handbook.pdf#page=120). Defines an ODE against a PDE, the order, linear ODEs and separable first-order ODEs.
 - Calculus textbook, section 8.4, First-order differential equations and applications: [page 611](http://127.0.0.1:8765/calculus/calculus-textbook.pdf#page=611). Solves a first-order linear ODE with an integrating factor, the method a variance ODE needs.
+- Second-semester calculus lecture manual, chapter 12, separable differential equations: [page 118](http://127.0.0.1:8765/calculus/integration-and-series-notes.pdf#page=118). Worked example 12.1.2 solves y⁴e²ˣ + y′ = 0 by writing y′ as dy/dx and separating the variables.
+- Second-semester calculus lecture manual, chapter 12, linear differential equations: [page 120](http://127.0.0.1:8765/calculus/integration-and-series-notes.pdf#page=120). Worked example 12.2.2 solves the linear equation y′ − y tan x = sec x for the particular solution with y(π/4) = 0.
 
 **Videos**
 

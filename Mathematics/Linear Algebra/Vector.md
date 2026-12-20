@@ -32,6 +32,7 @@ Mathematics, Linear Algebra.
 - 3Blue1Brown, Vectors (Essence of linear algebra, chapter 1), Three perspectives on vectors, 0:00 to 2:52: [watch](https://www.youtube.com/watch?v=fNk_zzaMoSs&t=0s). The physics arrow, the computer-science list of numbers and the mathematician's view, set side by side. Chapter-timed.
 - 3Blue1Brown, Vectors (Essence of linear algebra, chapter 1), Coordinates and space, 2:52 to 4:45: [watch](https://www.youtube.com/watch?v=fNk_zzaMoSs&t=172s). Reading a vector's coordinates as instructions for walking from the origin. Chapter-timed.
 - Professor Leonard, Calculus 3 lecture 11.1, An Introduction to Vectors, 0:00 to 2:37:47: [watch](https://www.youtube.com/watch?v=tGVnBAHLApA&t=0s). A full lecture introducing vectors, worked on the board. Whole video.
+- Zachary Huang, Give Me 1 Hour, I'll Make Linear Algebra Click Forever, Vectors, 2:14 to 6:35: [watch](https://www.youtube.com/watch?v=ELhK4LxsOE4&t=134s). Vectors, four minutes. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -28,6 +28,7 @@ Information Technology, Security. It is a form of [[Authentication]] built on OA
 - John Savill's Technical Training, GitHub Azure AD OIDC Authentication, 0:47 to 5:21: [watch](https://www.youtube.com/watch?v=XkhkkLBkAT4&t=47s). The stored secret a pipeline used to hold, then what OIDC changes. Chapter-timed.
 - John Savill's Technical Training, GitHub Azure AD OIDC Authentication, 5:21 to 8:08: [watch](https://www.youtube.com/watch?v=XkhkkLBkAT4&t=321s). GitHub's identity token exchanged for an Azure access token. Chapter-timed.
 - ByteByteGo, What Is Single Sign-on (SSO)? How It Works, Comparing SAML and OpenID, 3:42 to 4:42: [watch](https://www.youtube.com/watch?v=O1cRJWYF-g4&t=222s). OpenID Connect set against SAML as the two protocols behind a person's single sign-on. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, OAuth 2.0, OpenID Connect & SSO, 12:55 to 13:53: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=775s). OpenID Connect beside OAuth 2.0 and single sign-on. Chapter-timed.
 
 **Our plans and chapters**
 

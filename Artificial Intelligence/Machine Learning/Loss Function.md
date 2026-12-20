@@ -34,6 +34,7 @@ Artificial Intelligence, Machine Learning. Three losses have their own notes: [[
 - CS229 lecture 2, 14:39 to 17:41: [watch](https://www.youtube.com/watch?v=cmNIMjPYdgM&t=879s). Chooses the line that minimises prediction errors on the training data, empirical risk minimisation, and contrasts it with a nearest-neighbour average. Caption-read.
 - CS229 lecture 7, 7:38 to 15:43: [watch](https://www.youtube.com/watch?v=fRM41w9jzQo&t=458s). The loss for a nonlinear model: squared error for regression, and the negative log-likelihood of the softmax for k classes. Caption-read.
 - 3Blue1Brown, Gradient descent, how neural networks learn, Cost functions, 3:01 to 6:55: [watch](https://www.youtube.com/watch?v=IHZwWFHWa-w&t=181s). The cost function of a digit-recognising network, the segment that sets up what gradient descent will minimise. Chapter-timed.
+- Codist, Machine Learning Explained in 27 Minutes., Loss Functions, 3:33 to 4:17: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=213s). Loss functions in under a minute. Chapter-timed.
 
 **Our plans and chapters**
 

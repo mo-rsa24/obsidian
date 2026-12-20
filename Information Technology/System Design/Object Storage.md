@@ -31,6 +31,9 @@ Information Technology, System Design. A [[Content Delivery Network]] usually se
 - Hello Interview, Object Storage in System Design Interviews, Why Object Storage, 0:00 to 3:29: [watch](https://www.youtube.com/watch?v=RvaMHMxHjp4&t=0s). Why a design reaches for object storage, before chapters on how it works and what to know for an interview. Chapter-timed.
 - Hello Interview, Object Storage in System Design Interviews, How it works, 3:29 to 7:00: [watch](https://www.youtube.com/watch?v=RvaMHMxHjp4&t=209s). How an object store works underneath. Chapter-timed.
 - Hayk Simonyan, Object Storage (BLOBs) Explained for System Design, 0:00 to 3:55: [watch](https://www.youtube.com/watch?v=dEcQK4-pqiw&t=0s). Object storage for binary large objects in under four minutes. Whole video.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Object Storage and CDNs, 19:59 to 23:42: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=1199s). Object storage for files a database should not hold. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Object Storage & Presigned URLs, 10:52 to 11:41: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=652s). Object storage and presigned URLs in one minute. Chapter-timed.
+- Caleb Curry, System Design for Production Apps - Backend Engineering, 9. Object storage, 43:56 to 44:25: [watch](https://www.youtube.com/watch?v=UsvSfP3Iqis&t=2636s). Object storage as one of ten intermediate concepts. Chapter-timed.
 
 **Our plans and chapters**
 

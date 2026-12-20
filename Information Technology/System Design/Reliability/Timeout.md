@@ -29,6 +29,9 @@ Information Technology, System Design. What follows a timeout is usually [[Retry
 - Hello Interview, Networking Essentials for System Design Interviews, Timeouts, Backoff, and Retries, 55:49 to 1:00:15: [watch](https://www.youtube.com/watch?v=SHkbPm1Wrno&t=3349s). Timeouts set on calls between services, paired with backoff and retries. Chapter-timed.
 - Arpit Bhayani, How to safely and gracefully handle timeouts in a microservices, What is a timeout, 6:50 to 16:35: [watch](https://www.youtube.com/watch?v=Hxja4crycBg&t=410s). Timeouts between services, after a scenario and what can go wrong in it, and before when to retry. Chapter-timed.
 - Hussein Nasser, How timeouts can make or break your Backend load balancers, Client/Load Balancer Timeouts, 2:00 to 11:30: [watch](https://www.youtube.com/watch?v=uNjACLXoH5A&t=120s). The timeouts between a client and a load balancer, then between the balancer and its backends. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Timeouts, 1:14:10 to 1:17:44: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=4450s). Why every call to another service needs a timeout. Chapter-timed.
+- Caleb Curry, System Design Full Course - Learn Queues, Workers, Databases, Serverless Functions, Webhooks, Timeouts, 14:22 to 19:26: [watch](https://www.youtube.com/watch?v=d2dFJvf2HCU&t=862s). Timeouts on serverless functions and what happens when work runs past them. Chapter-timed.
+- Zachary Huang, Give Me 40 Minutes, I'll Make Distributed Systems Click Forever, Timeouts and Heartbeats, 4:21 to 7:27: [watch](https://www.youtube.com/watch?v=twJbNWJLEMg&t=261s). Timeouts and heartbeats as the way a caller learns a peer has failed. Chapter-timed.
 
 **Our plans and chapters**
 

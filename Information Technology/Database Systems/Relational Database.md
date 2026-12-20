@@ -32,6 +32,9 @@ Information Technology, Database Systems. Tables in a relational database are ti
 - Hayk Simonyan, 7 Database Types Every Software Engineer Should Know, Relational databases, 0:38 to 7:45: [watch](https://www.youtube.com/watch?v=5coDJ2b4Xuo&t=38s). Relational databases as the first of seven types, before key-value, document, wide-column, graph, search and vector stores. Chapter-timed.
 - Hello Interview, Data Modeling in System Design Interviews, Database Options, 3:30 to 14:39: [watch](https://www.youtube.com/watch?v=TUcPS6dsWx4&t=210s). The database choices a design starts from, before modelling the data. Chapter-timed.
 - Hussein Nasser, PostgreSQL Internal Architecture Explained, Overview, 1:30 to 3:30: [watch](https://www.youtube.com/watch?v=Q56kljmIN14&t=90s). The overview of a long walk through PostgreSQL's processes, shared buffers and write-ahead log. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 6. Databases: SQL vs NoSQL, 8:12 to 9:36: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=492s). SQL against NoSQL in one minute. Chapter-timed.
+- Raymond Jones, Give Me 54 Minutes, I'll Give You 200+ Hours of System Design Knowledge, SQL vs NoSQL, 18:09 to 23:18: [watch](https://www.youtube.com/watch?v=ViFC4lhO55c&t=1089s). SQL against NoSQL, five minutes. Chapter-timed.
+- freeCodeCamp, System Design Course: APIs, Databases, Caching, CDNs, Load Balancing & Production Infra, Databases: SQL, NoSQL, Graph, 7:12 to 13:32: [watch](https://www.youtube.com/watch?v=C842vFY5kRo&t=432s). SQL, NoSQL and graph databases, six minutes. Chapter-timed.
 
 **Our plans and chapters**
 

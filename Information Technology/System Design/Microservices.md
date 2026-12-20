@@ -30,6 +30,9 @@ Information Technology, System Design. Services talk to each other synchronously
 - ByteByteGo, What Are Microservices Really All About? (And When Not To Use It), How microservices work, 0:42 to 1:27: [watch](https://www.youtube.com/watch?v=lTAcCNbJ7KE&t=42s). The working parts, followed by independent deployment and information hiding. Chapter-timed.
 - Gaurav Sen, What is a MICROSERVICE ARCHITECTURE and what are its advantages?, How do they differ?, 0:00 to 2:02: [watch](https://www.youtube.com/watch?v=qYhRvH9tJKw&t=0s). How a microservice architecture differs from a monolith, before each one's advantages and disadvantages. Chapter-timed.
 - Arpit Bhayani, What are Microservices?, Monolith to Microservices, 16:19 to 18:33: [watch](https://www.youtube.com/watch?v=qoAox0FGzRQ&t=979s). The move from a monolith to microservices, after the monolith's disadvantages. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 16. Microservices, 19:58 to 21:03: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=1198s). Microservices in one minute. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Microservices and when they are worth it, 16:34 to 19:48: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=994s). When splitting into services pays for its extra failure modes. Chapter-timed.
+- KodeKloud, System Design for Beginners (2026), Monolith vs. Microservices (When to Split), 17:30 to 21:24: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=1050s). The monolith against microservices, and when to split. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -35,6 +35,7 @@ Mathematics, Linear Algebra. [[Singular Value Decomposition]] extends the idea t
 - tilestats, Eigenvectors and eigenvalues: the math step-by-step, Calculating eigenvectors, 6:56 to 9:35: [watch](https://www.youtube.com/watch?v=JtcNe--fsyA&t=416s). Calculating the eigenvectors once the eigenvalues are known. Chapter-timed.
 - 3Blue1Brown, Eigenvectors and eigenvalues (Essence of linear algebra, chapter 14), Geometric interpretation, 1:20 to 2:59: [watch](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=80s). The vectors a transformation leaves on their own line. Chapter-timed.
 - Stanford CS229, lecture 10, 1:03:26 to 1:05:29: [watch](https://www.youtube.com/watch?v=sUS-eTa0l6s&t=3806s). Recalls the eigendecomposition of a symmetric matrix A = UΛUᵀ with orthonormal U and eigenvalues sorted largest first, used for PCA. Caption-read.
+- Zachary Huang, Give Me 1 Hour, I'll Make Linear Algebra Click Forever, Eigenvectors and Eigenvalues, 46:54 to 58:12: [watch](https://www.youtube.com/watch?v=ELhK4LxsOE4&t=2814s). Eigenvectors and eigenvalues, eleven minutes. Chapter-timed.
 
 **Our plans and chapters**
 

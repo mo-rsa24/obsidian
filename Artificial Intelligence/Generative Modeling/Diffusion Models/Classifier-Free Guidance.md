@@ -30,6 +30,9 @@ Artificial Intelligence, Generative Modeling, Diffusion Models. Needs: [[Score F
 - CS231n lecture 14, 45:30 to 50:05: [watch](https://www.youtube.com/watch?v=Edr4uZFh4EE&t=2730s). Drops the label to a null value half the time in training and combines v_cfg = (1 + w) v_y − w v_null at sampling, where w = 0 recovers the conditional model, at twice the cost per step. Caption-read.
 - CME296 lecture 4, 1:34:25 to 1:40:38: [watch](https://www.youtube.com/watch?v=WUUq6TVAu8U&t=5665s). Derives the implicit classifier from the conditional and unconditional predictions with a weight w of about 3, the condition dropped 10 to 20% of the time, at two forward passes per step. Caption-read.
 - Umar Jamil, Coding Stable Diffusion from scratch, 22:20 to 31:00: [watch](https://www.youtube.com/watch?v=ZBKpAp_6TGI&t=1340s). Classifier-free guidance, and how it steers sampling toward the prompt. Chapter-timed, from the video lessons index.
+- DeepBean, Guidance in Diffusion Models: Classifier-Free & Beyond, Classifier-Free Guidance, 13:46 to 19:12: [watch](https://www.youtube.com/watch?v=yjIEeiKeMbo&t=826s). Classifier-free guidance as one network trained with and without the condition, then the two outputs mixed. Chapter-timed.
+- MIT 6.S184 (Peter Holderrieth), MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026), Classifier-free guidance, 19:49 to 30:36: [watch](https://www.youtube.com/watch?v=8oWZ1bHwyRI&t=1189s). Classifier-free guidance derived from the guided score, then training and sampling in the next two chapters. Chapter-timed.
+- MIT 6.S183, MIT 6.S183 A Practical Introduction to Diffusion Models, Lecture 3, Classifier-free guidance, 17:27 to 43:33: [watch](https://www.youtube.com/watch?v=EUNr6Z_xbCA&t=1047s). Classifier-free guidance in a long lecture: the derivation, the guidance scale and what it does to samples, 26 minutes. Chapter-timed.
 
 **Papers**
 

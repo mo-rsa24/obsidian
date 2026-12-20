@@ -28,6 +28,7 @@ Information Technology, System Design. It is most often weighed against a [[REST
 - ByteByteGo, What Is GraphQL? REST vs. GraphQL, GraphQL vs REST, 0:52 to 2:27: [watch](https://www.youtube.com/watch?v=yWzKJPw_VzM&t=52s). GraphQL set against REST, before chapters on its benefits and its drawbacks. Chapter-timed.
 - Hayk Simonyan, GraphQL API Basics & Best Practices (Explained Simply), GraphQL Schema Design, 1:53 to 3:22: [watch](https://www.youtube.com/watch?v=QHS1AUlBMzY&t=113s). Designing the schema, followed by queries and mutations. Chapter-timed.
 - freeCodeCamp, System Design Course: APIs, Databases, Caching, CDNs, Load Balancing and Production Infra, GraphQL, 1:19:04 to 1:24:52: [watch](https://www.youtube.com/watch?v=C842vFY5kRo&t=4744s). GraphQL inside a full system design course, right after its RESTful APIs chapter. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, GraphQL, 5:31 to 6:17: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=331s). GraphQL in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

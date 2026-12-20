@@ -28,6 +28,8 @@ Information Technology, System Design. A [[REST API]] and [[GraphQL]] are the st
 - ByteByteGo, What is RPC? gRPC Introduction., Protocol buffers explained, 0:56 to 1:42: [watch](https://www.youtube.com/watch?v=gnchfOojMk4&t=56s). Protocol buffers, after a chapter on what a remote procedure call is and before the chapters on HTTP/2 and the request flow. Chapter-timed.
 - ByteByteGo, What is RPC? gRPC Introduction., The gRPC request flow, 3:32 to 4:41: [watch](https://www.youtube.com/watch?v=gnchfOojMk4&t=212s). One request through gRPC. Chapter-timed.
 - Hussein Nasser, Protocol Buffers Crash Course, Writing .proto file, 8:20 to 14:00: [watch](https://www.youtube.com/watch?v=46O73On0gyI&t=500s). An app first written with JSON and then rewritten with protocol buffers, starting from its `.proto` file and going on to `protoc`. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, gRPC & Protocol Buffers, 6:17 to 7:16: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=377s). gRPC and Protocol Buffers in one minute. Chapter-timed.
+- Raymond Jones, Give Me 54 Minutes, I'll Give You 200+ Hours of System Design Knowledge, REST, gRPC & Message Queues, 49:06 to 50:56: [watch](https://www.youtube.com/watch?v=ViFC4lhO55c&t=2946s). REST, gRPC and message queues as ways to send data between services. Chapter-timed.
 
 **Our plans and chapters**
 

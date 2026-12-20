@@ -31,6 +31,8 @@ Information Technology, System Design. A retry usually follows a [[Timeout]], an
 - Arpit Bhayani, Thundering Herd Problem and How not to do API retries, 0:00 to 10:43: [watch](https://www.youtube.com/watch?v=8sTuCPh3s0s&t=0s). Why many clients retrying together can overwhelm a recovering server, and how not to write retries. Whole video.
 - Arpit Bhayani, How to safely and gracefully handle timeouts in a microservices, Retry only if needed, 16:35 to 20:05: [watch](https://www.youtube.com/watch?v=Hxja4crycBg&t=995s). When a call that timed out should be retried and when it should not. Chapter-timed.
 - Arpit Bhayani, Designing Idempotent API Endpoints for Payments at Stripe, Retry, 2:34 to 4:46: [watch](https://www.youtube.com/watch?v=J2IcD9FZvZU&t=154s). The client retry that a payment endpoint must survive. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Retries, backoff and jitter, 1:17:44 to 1:21:45: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=4664s). Retries with exponential backoff and jitter. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Timeouts, Retries, Circuit Breakers and Monitoring, 34:47 to 41:36: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=2087s). Retries set beside timeouts and circuit breakers. Chapter-timed.
 
 **Our plans and chapters**
 

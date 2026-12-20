@@ -30,6 +30,7 @@ Information Technology, Security. It is one way to carry the result of [[Authent
 - Hussein Nasser, JWT: JSON Web Token Crash Course (NodeJS & Postgres), Example coding, 28:16 to 42:00: [watch](https://www.youtube.com/watch?v=T0k-3Ze4NLo&t=1696s). JWT authentication coded in NodeJS against Postgres, after the chapters on session-based auth, JWT-based auth, refresh tokens and asymmetric JWTs. Chapter-timed.
 - ByteByteGo, Why is JWT popular?, Token structure and claims, 1:08 to 2:10: [watch](https://www.youtube.com/watch?v=P2CPd9ynFLg&t=68s). The token's parts and its claims, before the chapters on signing and on JWT's vulnerabilities. Chapter-timed.
 - ByteByteGo, Session Vs JWT: The Differences You May Not Know!, JSON Web Tokens flow, 1:23 to 2:40: [watch](https://www.youtube.com/watch?v=fyTxwIa-1U0&t=83s). The JWT request flow, set against the session authentication chapter before it. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Sessions, Cookies & JWTs, 12:07 to 12:55: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=727s). JWTs set beside sessions and cookies. Chapter-timed.
 
 **Our plans and chapters**
 

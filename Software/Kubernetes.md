@@ -32,6 +32,8 @@ Software. It schedules containers built with [[Docker]] across a cluster of mach
 - KodeKloud, Kubernetes Crash Course: Learn the Basics and Build a Microservice Application, Demo: Pods, 28:40 to 35:00: [watch](https://www.youtube.com/watch?v=XuSQU5Grv1g&t=1720s). Pods created and inspected live, after the chapter explaining them and before ReplicaSets, deployments and services. Chapter-timed.
 - KodeKloud, Kubernetes Architecture Simplified: K8s Explained in 10 Minutes, Kubernetes Architecture, 1:07 to 4:54: [watch](https://www.youtube.com/watch?v=8C_SCDbUJTg&t=67s). The cluster's parts, before the chapter on the API server. Chapter-timed.
 - ByteByteGo, Kubernetes Explained in 6 Minutes: k8s Architecture, Kubernetes Architecture, 1:01 to 6:28: [watch](https://www.youtube.com/watch?v=TlHvYWVUZyc&t=61s). The control plane and the worker nodes, after a short "what is Kubernetes". Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, Scaling with Kubernetes, 7:48 to 8:49: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=468s). Kubernetes as the way to run many copies. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Containers & Kubernetes, 14:40 to 15:38: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=880s). Containers and Kubernetes in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

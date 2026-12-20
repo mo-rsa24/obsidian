@@ -32,6 +32,7 @@ Artificial Intelligence, Machine Learning. It sets the step in [[Gradient Descen
 - CS229 lecture 2, 38:50 to 41:50: [watch](https://www.youtube.com/watch?v=cmNIMjPYdgM&t=2330s). Shows what the step size does: too small converges slowly, too large overshoots and bounces across the bowl. Caption-read.
 - CS231n lecture 3, 59:06 to 1:03:37: [watch](https://www.youtube.com/watch?v=dyNGd06MWn4&t=3546s). Choosing the learning rate (too high diverges, too low crawls), schedules such as dividing by 10 at fixed points, cosine, linear and inverse square root, linear warmup, and scaling the rate with batch size. Caption-read.
 - CS231n lecture 6, 1:07:03 to 1:10:41: [watch](https://www.youtube.com/watch?v=aVJy4O5TOk8&t=4023s). A training recipe that runs a coarse learning rate search over one epoch, after first overfitting one example. Caption-read.
+- Codist, Machine Learning Explained in 27 Minutes., Gradient Descent & Learning Rate, 5:31 to 6:39: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=331s). The learning rate beside gradient descent, one minute. Chapter-timed.
 
 **Our plans and chapters**
 

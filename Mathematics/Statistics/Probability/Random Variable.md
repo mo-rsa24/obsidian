@@ -5,7 +5,7 @@ standard: vault-note v2
 
 # Random Variable
 
-Up: [[Probability]]
+Up: [[Probability]] · ⬅️ [[Bayes Theorem]] · [[Expected Value]] ➡️
 
 Mathematics, Statistics, Probability. [[Distributions]] says how likely each of its values is, [[Expected Value]] and [[Variance]] summarise it, and [[Scaling And Shifting A Random Variable]] moves it.
 

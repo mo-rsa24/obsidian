@@ -5,14 +5,33 @@ standard: vault-note v2
 
 # Conditional Independence
 
-Up: [[Probability]]
+Up: [[Probability]] · ⬅️ [[Where Independence Breaks]]
 
 Mathematics, Statistics, Probability. It is [[Statistical Independence]] inside each slice of a third variable, and [[What An Expert Learns From Its Training Set]] leans on it for labels.
 
 **Two variables are conditionally independent given a third when, once the third is known, learning one tells you nothing more about the other: p(x, y | z) = p(x | z) p(y | z) for every z.**
 
 > [!warning]- Unfinished
-> - The explanation is not written yet. This note holds only its card, under Where to learn this, and the next walk that teaches conditional independence writes the rest around it.
+> - The general explanation is not written yet. Only the bag of coins is worked here, and the card holds the rest, under Where to learn this.
+> - No quiz page for this note yet.
+
+Claims marked stated: 0.
+
+## Given the coin, the two flips are independent again
+
+**Fix the hidden thing behind two results, and results that were dependent become independent.** A bag holds a fair coin and a two-headed coin, and one is picked blindly and flipped twice. Let $z$ be which coin was picked, and let $x$ and $y$ be the first and second flip.
+
+**Conditionally independent.** Once $z$ is known, $x$ and $y$ pass the product check inside each slice: $p(x, y \mid z) = p(x \mid z)\,p(y \mid z)$. The slices are the two coins.
+
+| Which coin | $P(HH \mid z)$ | $P(H \mid z) \times P(H \mid z)$ | Passes? |
+|---|---|---|---|
+| the fair coin | 0.25 | 0.5 × 0.5 = 0.25 | yes |
+| the two-headed coin | 1.00 | 1 × 1 = 1.00 | yes |
+| not knowing which | 0.625 | 0.75 × 0.75 = 0.5625 | no |
+
+**Why it comes back.** The coin is already fixed, so the first flip has nothing more to say about it, and the second flip is only that coin again. Without $z$ the first flip was evidence about the coin, which is why the last row fails. *Shown:* markers 3, 5 and 6 in [[Where Independence Breaks#Reading the bag of coins output]], and drawn in [[Where Independence Breaks#A shared hidden cause]].
+
+**Taught in.** [Plan 01, task 5, independence, checked and then broken](/home/molef/goal-setting/learning/deep-learning/diffusion-models/01-poe-derivation-foundations/plans/01-probability-you-can-compute.md#5--independence-checked-and-then-broken): the bag of coins, ending on independence returning once the coin is known.
 
 ## Where to learn this
 
@@ -37,3 +56,5 @@ Mathematics, Statistics, Probability. It is [[Statistical Independence]] inside 
 
 > [!note]- How this was checked
 > Every line under Where to learn this was opened before it was written, on 2026-10-24. Each textbook page range was read in the PDF with pdftotext; the computer vision, Mathematics for machine learning and Pattern recognition pages were first found through their back-of-book indexes. The CS229 row was read in its caption-read lecture map under `~/.claude/cache/captions/` and paraphrases the map. Each plan and chapter was read at its title and opening lines. No StatQuest, Professor Leonard or ritvikmath video in the cached upload lists covers conditional independence, so the videos hold one line. The composition note's alias "conditional independence of labels" is longer and stays with that note.
+>
+> The bag of coins section was filed on 2026-12-15 by `vault-writer` from the numbers in [[Where Independence Breaks]], whose run is described there.

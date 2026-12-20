@@ -44,6 +44,7 @@ Left, one of CLIP's 12 text blocks: a layer norm box sits before the attention a
 - CME295 lecture 2, 43:43 to 50:19: [watch](https://www.youtube.com/watch?v=yT84Y5zCnaA&t=2623s). Layer normalization in the add-and-norm blocks with its learned γ and β, the move from post-norm to pre-norm, and RMSNorm, which keeps only γ. Caption-read.
 - CS224N 2023 lecture 8, 1:00:58 to 1:03:49: [watch](https://www.youtube.com/watch?v=LWMzyfvuehA&t=3658s). The mean and standard deviation taken across one word vector's own dimensions, then the learned gain and bias, in symbols only. From the video lessons index.
 - Vizuara, LLMs from scratch lecture 20, 26:01 to 36:55: [watch](https://www.youtube.com/watch?v=G3W-LT79LSI&t=1561s). A LayerNorm class written in code with its mean, variance, epsilon, scale and shift, then tested. From the video lessons index.
+- Zachary Huang, Give Me 2 Hours, I'll Make LLM Architectures Click Forever, Better Parts: RoPE, QK-Norm, RMSNorm and SwiGLU, 21:36 to 32:02: [watch](https://www.youtube.com/watch?v=CRHeytFA65g&t=1296s). RMSNorm, a lighter normalisation than layer norm, with the other parts modern models swap in. Chapter-timed.
 
 **Papers**
 

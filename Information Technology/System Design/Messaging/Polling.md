@@ -30,6 +30,7 @@ Information Technology, System Design. A [[Webhook]] and a [[WebSocket]] are the
 - ByteByteGo, Top 3 Things You Should Know About Webhooks!, Polling vs long polling, 0:42 to 1:30: [watch](https://www.youtube.com/watch?v=x_jjhcDrISk&t=42s). The two kinds of polling a webhook is set against. Chapter-timed.
 - Hussein Nasser, The genius of long polling, Long Polling, 3:50 to 8:18: [watch](https://www.youtube.com/watch?v=5aRamFLgtis&t=230s). Long polling explained right after the chapters on plain polling and its problem, followed by its timeouts. Chapter-timed.
 - Hussein Nasser, Long Polling and how it differs from Push, Poll and SSE, Polling, 2:45 to 6:30: [watch](https://www.youtube.com/watch?v=J0okraIFPJ0&t=165s). Plain polling as the first of four ways a backend delivers news, before push, long polling and SSE. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Long Polling & Server-Sent Events, 4:36 to 5:31: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=276s). Long polling and server-sent events in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

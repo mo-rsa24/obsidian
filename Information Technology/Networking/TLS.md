@@ -34,6 +34,7 @@ Information Technology, Networking. TLS starts after the [[TCP]] handshake and t
 - ByteByteGo, SSL, TLS, HTTPS Explained, TLS, 1:06 to 5:54: [watch](https://www.youtube.com/watch?v=j9QmMEWmcfo&t=66s). TLS, after a short chapter on HTTPS. Chapter-timed.
 - Hussein Nasser, What are SSL/TLS Certificates? Why do we Need them? and How do they Work?, How do they work, 8:41 to 14:35: [watch](https://www.youtube.com/watch?v=r1nJT63BFQ0&t=521s). How a certificate works, after a long chapter on why certificates are needed. Chapter-timed.
 - Hussein Nasser, Certificates and Certificate Authority Explained, Certificate Authority, 6:30 to 8:30: [watch](https://www.youtube.com/watch?v=x_I6Qc35PuQ&t=390s). The authority that signs a server's certificate, after a chapter on how a client verifies a server and before one on checking the certificate itself. Chapter-timed.
+- Caleb Curry, System Design for Production Apps - Backend Engineering, 10. HTTPS, 25:31 to 27:20: [watch](https://www.youtube.com/watch?v=UsvSfP3Iqis&t=1531s). HTTPS as the last of ten beginner concepts. Chapter-timed.
 
 **Our plans and chapters**
 

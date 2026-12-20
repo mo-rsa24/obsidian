@@ -32,6 +32,8 @@ Artificial Intelligence, Deep Learning.
 - CS231n lecture 4, 50:29 to 54:08: [watch](https://www.youtube.com/watch?v=25zD5qJHYsk&t=3029s). One node's rule: downstream gradient equals upstream gradient times local gradient, so nobody writes the whole network's derivative. Caption-read.
 - CS229 lecture 8, 23:08 to 26:53: [watch](https://www.youtube.com/watch?v=ne2ngVAoMG8&t=1388s). Writes the chain rule as ∂J/∂z = (Jacobian of g)ᵀ ∂J/∂u and names it a module's backward function, as in PyTorch. Caption-read.
 - CS229 lecture 8, 6:47 to 10:19: [watch](https://www.youtube.com/watch?v=ne2ngVAoMG8&t=407s). The theorem that a circuit of size N has its gradient computable in O(N) time, so the backward pass costs about as much as the forward one. Caption-read.
+- Codist, Machine Learning Explained in 27 Minutes., Backpropagation, 14:17 to 14:48: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=857s). Backpropagation in half a minute. Chapter-timed.
+- Zachary Huang, Give me 24 minutes, I will make Neural Networks click forever, Backpropagation: reuse each neuron's gradient, 16:44 to 20:01: [watch](https://www.youtube.com/watch?v=wq3gFCU8bfE&t=1004s). Backpropagation as reusing each neuron's gradient, after the chain rule by hand. Chapter-timed.
 
 **Our plans and chapters**
 

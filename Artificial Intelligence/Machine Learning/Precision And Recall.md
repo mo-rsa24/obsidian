@@ -31,6 +31,7 @@ Artificial Intelligence, Machine Learning. They score a [[Classifier]] where [[A
 - CME295 lecture 1, 10:32 to 22:52: [watch](https://www.youtube.com/watch?v=Ub3GoFaUcds&t=632s). Sorts language tasks into classification, multi-classification and generation, with precision, recall and F1 as the metrics for unbalanced classes. Caption-read.
 - ritvikmath, Why is the Formula for F1-Score Unnecessarily Complicated?, Harmonic Approach, 6:10 to 13:37: [watch](https://www.youtube.com/watch?v=GCPDWXWN55U&t=370s). Arrives at F1 as the harmonic mean of precision and recall, after an additive and a multiplicative attempt. Chapter-timed.
 - CME295 lecture 7, 47:31 to 57:44: [watch](https://www.youtube.com/watch?v=h-7S6HNq0Vg&t=2851s). Retrieval metrics: recall@k and precision@k beside NDCG and MRR, and the MTEB benchmark. Caption-read.
+- Codist, Machine Learning Explained in 27 Minutes., Accuracy, Precision, Recall & F1, 8:30 to 9:18: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=510s). Precision and recall beside accuracy and F1, under a minute. Chapter-timed.
 
 **Our plans and chapters**
 

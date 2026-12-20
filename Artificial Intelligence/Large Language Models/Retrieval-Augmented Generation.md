@@ -32,6 +32,8 @@ Artificial Intelligence, Large Language Models.
 - CME295 lecture 7, 19:21 to 27:29: [watch](https://www.youtube.com/watch?v=h-7S6HNq0Vg&t=1161s). Builds the knowledge base (chunks of about 500 tokens with overlap, then embeddings) and sets out two-stage retrieval: high-recall candidates, then a costlier ranking stage. Caption-read.
 - CME295 lecture 7, 27:29 to 37:45: [watch](https://www.youtube.com/watch?v=h-7S6HNq0Vg&t=1649s). Retrieves candidates by cosine similarity from a bi-encoder with approximate nearest neighbours, then adds BM25 keyword scoring and hybrid search. Caption-read.
 - CS229 lecture 13 (contrastive learning and semantic search), 53:39 to 58:15: [watch](https://www.youtube.com/watch?v=lNTajqxxOn4&t=3219s). Retrieves about 5 to 10 private documents into the context and names modularity, access control and easy deletion as RAG's advantages over fine-tuning. Caption-read.
+- Codist, 100+ AI Concept For Developers Explained in 17 Minutes (Part 02), RAG, 3:12 to 5:14: [watch](https://www.youtube.com/watch?v=z9h3HxCbi6E&t=192s). RAG in two minutes. Chapter-timed.
+- Codist, Machine Learning Explained in 27 Minutes., RAG & AI Agents, 26:50 to 27:23: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=1610s). RAG beside AI agents, under a minute. Chapter-timed.
 
 **Our plans and chapters**
 

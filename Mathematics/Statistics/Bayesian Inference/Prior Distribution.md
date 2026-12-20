@@ -1,7 +1,7 @@
 ---
 aliases: [prior distribution, prior, prior probability, prior density, prior belief, conjugate prior]
 link-skip-in: [finance/]
-link-skip: [prior to, prior work, prior art, prior empirical, prior resolution, prior coverage]
+link-skip: [prior to, prior work, prior art, prior empirical, prior resolution, prior coverage, prior definitions]
 standard: vault-note v2
 ---
 

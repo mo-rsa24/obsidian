@@ -31,6 +31,7 @@ Information Technology, DevOps. A [[Smoke Test]] or a [[Canary Release]] decides
 - Arpit Bhayani, An in-depth introduction to Blue Green Deployments, Implementation, 9:12 to 15:04: [watch](https://www.youtube.com/watch?v=W6HANd8c9t4&t=552s). Rollback as flipping traffic back to the blue setup, one configuration change that takes effect at once, from about 12:41. Caption-read.
 - ByteByteGo, Top 5 Most-Used Deployment Strategies, Blue-green deployment, 3:17 to 5:38: [watch](https://www.youtube.com/watch?v=AWVTKBUnoIg&t=197s). The idle blue environment kept as a safety net, so switching the load balancer back to it is the rollback. Caption-read.
 - Arpit Bhayani, An in-depth introduction to Rolling Deployments, Pros of Rolling Deployment, 15:59 to 18:37: [watch](https://www.youtube.com/watch?v=9kjUG_yvVqM&t=959s). Watching the error rate while a few servers at a time take the new version, so a bad release is rolled back before it reaches the rest. Caption-read.
+- Zachary Huang, Give Me 27 Minutes, I'll Make CI/CD Click Forever, Rollbacks with Git Revert, 23:12 to 25:17: [watch](https://www.youtube.com/watch?v=ySw7u7Zn_P4&t=1392s). Rolling back a bad deploy with git revert. Chapter-timed.
 
 **Our plans and chapters**
 

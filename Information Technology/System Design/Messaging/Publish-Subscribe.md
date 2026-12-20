@@ -31,6 +31,8 @@ Information Technology, System Design. A [[Message Queue]] hands each message to
 - ByteByteGo, Top 7 Most-Used Distributed System Patterns, Pubsub, 3:35 to 4:18: [watch](https://www.youtube.com/watch?v=nH4qjmP2KEE&t=215s). Pub/sub as one of seven distributed system patterns, in under a minute. Chapter-timed.
 - Gaurav Sen, What is the Publisher Subscriber Model?, Publisher Subscriber Model, 1:58 to 3:04: [watch](https://www.youtube.com/watch?v=FMhbR_kQeHw&t=118s). The model introduced as the answer to asynchronous events, before its advantages and drawbacks. Chapter-timed.
 - Hussein Nasser, What is a Message Queue and When should you use Messaging Queue Systems Like RabbitMQ and Kafka, Queue vs pub-sub, 10:51 to 13:05: [watch](https://www.youtube.com/watch?v=W4_aGb_MOls&t=651s). Where a queue and a pub-sub topic part ways. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Publish and subscribe (Pub/Sub), 37:53 to 41:38: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=2273s). Publish and subscribe, four minutes. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 5. WebSockets, Pub-Sub & Webhooks, 6:35 to 8:12: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=395s). WebSockets, pub-sub and webhooks side by side. Chapter-timed.
 
 **Our plans and chapters**
 

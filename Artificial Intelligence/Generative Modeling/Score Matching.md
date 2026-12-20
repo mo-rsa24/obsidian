@@ -31,6 +31,9 @@ Artificial Intelligence, Generative Modeling. What it learns is the [[Score Func
 - CME296 lecture 2, 29:31 to 38:28: [watch](https://www.youtube.com/watch?v=_WaR2fjZpEQ&t=1771s). States denoising score matching (score matching on the noised distribution equals regression on the tractable conditional score, up to a constant) and sketches the proof by expanding the squared norm. Caption-read.
 - Stanford CS236 lecture 12, 38:02 to 46:28: [watch](https://www.youtube.com/watch?v=Nci1Bepcy0g&t=2282s). Integration by parts removes the unknown data score from the Fisher divergence. Chapter-timed, from the video lessons index.
 - Stanford CS236 lecture 13, 29:16 to 44:39: [watch](https://www.youtube.com/watch?v=8G-OsDs1RLI&t=1756s). Denoising score matching, derived. Chapter-timed, from the video lessons index.
+- DeepBean, Score Matching Explained - The Key Idea Behind Diffusion Models, Score matching, 3:27 to 7:38: [watch](https://www.youtube.com/watch?v=0OsqNvrsAIY&t=207s). Score matching as fitting the score without knowing the normaliser. Chapter-timed.
+- DeepBean, Score Matching Explained - The Key Idea Behind Diffusion Models, Denoising = score matching, 11:16 to 14:39: [watch](https://www.youtube.com/watch?v=0OsqNvrsAIY&t=676s). Why training a denoiser is the same as learning the score. Chapter-timed.
+- MIT 6.S184 (Peter Holderrieth), MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026), Score matching methods, 11:34 to 19:16: [watch](https://www.youtube.com/watch?v=ngC3QnYSVNM&t=694s). The score matching losses compared, eight minutes. Chapter-timed.
 
 **Papers**
 

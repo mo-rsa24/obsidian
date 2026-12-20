@@ -33,6 +33,9 @@ Information Technology, Security. [[Authorization]] is the check that comes afte
 - ByteByteGo, Session Vs JWT: The Differences You May Not Know!, Session authentication, 0:18 to 1:23: [watch](https://www.youtube.com/watch?v=fyTxwIa-1U0&t=18s). Session authentication, before the chapter on the JSON Web Token flow. Chapter-timed.
 - Hayk Simonyan, Authentication Explained: When to Use Basic, Bearer, OAuth2, JWT & SSO, What is Authentication?, 0:28 to 1:10: [watch](https://www.youtube.com/watch?v=9JPnN1Z_iSY&t=28s). What authentication is, before chapters on basic authentication, bearer tokens, OAuth2 and JWT, refresh tokens and SSO. Chapter-timed.
 - freeCodeCamp, System Design Course: APIs, Databases, Caching, CDNs, Load Balancing and Production Infra, Authentication, 1:24:52 to 1:45:51: [watch](https://www.youtube.com/watch?v=C842vFY5kRo&t=5092s). The course's authentication chapter, a 21-minute pass placed after its API chapters. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Authentication vs Authorization, 11:41 to 12:07: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=701s). Authentication against authorization in half a minute. Chapter-timed.
+- Caleb Curry, System Design for Production Apps - Backend Engineering, 3. Authentication, 35:48 to 36:55: [watch](https://www.youtube.com/watch?v=UsvSfP3Iqis&t=2148s). Authentication, one of ten intermediate concepts. Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, Authentication: who is making this request?, 2:40 to 3:23: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=160s). Authentication framed as who is making this request. Chapter-timed.
 
 **Our plans and chapters**
 

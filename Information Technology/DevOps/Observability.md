@@ -32,6 +32,8 @@ Information Technology, DevOps. [[Latency]] percentiles are among the metrics it
 - Rayan Slim, Prometheus FULL Course: Docker/K8s, PromQL, Grafana & MORE!, Prometheus & Grafana: Docker Compose Monitoring (Module 1), 3:40 to 13:28: [watch](https://www.youtube.com/watch?v=zZcxdWJ_tRc&t=220s). Prometheus and Grafana started together under Docker Compose, the way our plans run them, before modules on PromQL and on building a Grafana dashboard. From the open search: KodeKloud's uploads have no Grafana video. Chapter-timed.
 - Gaurav Sen, Google Dapper, a Large-Scale Distributed Systems Tracing Infrastructure, Request Tracing Requirements, 0:53 to 3:59: [watch](https://www.youtube.com/watch?v=AZhIjNHzURQ&t=53s). What tracing one request across services has to do, before Dapper's data schema, design and sampling. Chapter-timed.
 - Arpit Bhayani, Stripe's Smarter Approach to Structured Logging: Canonical Log Lines, Structured logging, 1:08 to 2:40: [watch](https://www.youtube.com/watch?v=9XJtEzmzG3g&t=68s). Structured logging, after the problem with ordinary logs and before Stripe's one canonical line per request. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Observability, correlation IDs and tracing, 1:32:06 to 1:35:53: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=5526s). Observability, correlation IDs and tracing across services. Chapter-timed.
+- Cloud X Berry, I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before, Monitoring with Prometheus and Grafana, 10:17 to 11:00: [watch](https://www.youtube.com/watch?v=mZ27vUoOEB0&t=617s). Monitoring with Prometheus and Grafana. Chapter-timed.
 
 **Our plans and chapters**
 

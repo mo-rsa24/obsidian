@@ -29,6 +29,7 @@ Information Technology, Concurrency. A race condition is the failure [[Concurren
 - Hello Interview, Concurrency in Low-level Design Interviews, Correctness: Check-Then-Act & Read-Modify-Write, 3:23 to 9:52: [watch](https://www.youtube.com/watch?v=d8rmosXttTE&t=203s). The two shapes most race conditions take, named in the chapter title. Chapter-timed.
 - Hello Interview, Why Shopify Moved Inventory Reservations from Redis to MySQL, Making it atomic with a Lua script, 4:14 to 5:44: [watch](https://www.youtube.com/watch?v=CheTuMvFXwc&t=254s). A real reservation system closing its race with a Lua script in Redis, the same fix System design interview names for the rate limiter, before the move to MySQL and row contention. Chapter-timed.
 - Hussein Nasser, Concurrent Requests and Unique Keys on Web Applications, Spice things up, 3:33 to 8:29: [watch](https://www.youtube.com/watch?v=w6GzQa9R7-4&t=213s). The last part of a hands-on demonstration of concurrent requests against a table with a unique key, after creating the table, inserting a row and starting a transaction. Chapter-timed.
+- freeCodeCamp, Design Software Systems Like a Senior Engineer: Complete Course, Concurrency and Race Conditions, 1:33:05 to 1:34:44: [watch](https://www.youtube.com/watch?v=soTfFFIQQ8U&t=5585s). A race condition on booking inventory. Chapter-timed.
 
 **Our plans and chapters**
 

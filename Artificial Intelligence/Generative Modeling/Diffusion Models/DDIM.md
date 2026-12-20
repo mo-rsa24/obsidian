@@ -29,6 +29,8 @@ Artificial Intelligence, Generative Modeling, Diffusion Models. It samples a net
 - CME296 lecture 1, 1:34:43 to 1:41:26: [watch](https://www.youtube.com/watch?v=tr-CUpw--ck&t=5683s). Builds DDIM as a family q_σ with the same marginals q(x_t ∣ x_0) as DDPM, where σ = 0 gives a deterministic sampler that predicts x_0 at each step. Caption-read.
 - CME296 lecture 1, 1:41:26 to 1:46:02: [watch](https://www.youtube.com/watch?v=tr-CUpw--ck&t=6086s). Skips steps along a subsequence τ for a speed-up T/S of about 10 to 50 times, with FID plotted against the number of steps. Caption-read.
 - CME296 lecture 1, 1:29:34 to 1:34:43: [watch](https://www.youtube.com/watch?v=tr-CUpw--ck&t=5374s). The problem DDIM solves: about 1,000 sampling steps, and why skipping steps with the stochastic DDPM update degrades quality. Caption-read.
+- MIT 6.S183, MIT 6.S183 A Practical Introduction to Diffusion Models, Lecture 1, Deterministic sampling, 36:43 to 40:38: [watch](https://www.youtube.com/watch?v=bBA0Ueb80hg&t=2203s). Deterministic sampling, the DDIM idea, in four minutes. Chapter-timed.
+- DeepBean, Continuous-Time Diffusion Models (Song et al., 2021), Probability-Flow ODE, 20:10 to 22:02: [watch](https://www.youtube.com/watch?v=O4iWuYxCVCo&t=1210s). The deterministic ODE that shares its marginals with the diffusion SDE, two minutes. Chapter-timed.
 
 **Papers**
 

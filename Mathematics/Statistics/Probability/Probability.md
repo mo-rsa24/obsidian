@@ -1,5 +1,5 @@
 ---
-aliases: [probability, probability theory, probability space, sample space, event space, axioms of probability, probability axioms, classical probability]
+aliases: [probability, probability theory, probability space, event space, axioms of probability, probability axioms, classical probability]
 link-skip: [probability textbook, Introduction to Probability for Data Science]
 standard: vault-note v2
 ---
@@ -8,18 +8,22 @@ standard: vault-note v2
 
 Up: [[Statistics]]
 
-Mathematics, Statistics. [[Conditional Probability]], [[Bayes Theorem]], [[Statistical Independence]], [[Conditional Independence]], [[Random Variable]] and [[Expected Value]] sit in this folder, and [[Distributions]] holds the named distributions.
+Mathematics, Statistics. [[Joint Probability]], [[Conditional Probability]], [[Statistical Independence]], [[Where Independence Breaks]], [[Conditional Independence]], [[Bayes Theorem]], [[Random Variable]] and [[Expected Value]] sit in this folder, and [[Distributions]] holds the named distributions.
 
 **Probability assigns each event, a set of possible outcomes, a number from 0 to 1 that measures how likely it is, following three axioms: no negative values, 1 for the whole sample space, and addition over disjoint events.**
 
 > [!warning]- Unfinished
-> - The explanation is not written yet. This note holds only its card, under Where to learn this, and the next walk that teaches probability writes the rest around it.
+> - The axioms and the addition rule are not explained yet. Events and the sample space are, in [[Events And The Sample Space]].
 
-- [[Random Variable]]: A random variable is a function that gives each outcome of a random experiment a number, so that questions about outcomes become questions about numbers, such as the chance that X is at most 2.
+- [[Events And The Sample Space]]: An event is a subset of the sample space, the set of all outcomes, and the probability belongs to that set.
+- [[More Events On Two Dice]]: two different events on the same dice that carry the same probability, with the question to answer first.
+- [[Joint Probability]]: A joint table counts two yes-or-no questions about one outcome at once, and the totals on its edges count each question alone.
 - [[Conditional Probability]]: A conditional probability is the probability of A once B is known to have happened: P(A | B) = P(A and B) / P(B), the share of B's probability that also lies in A.
-- [[Bayes Theorem]]: Bayes' theorem turns a conditional probability around: the probability of A given B equals the probability of B given A, times the probability of A, divided by the probability of B.
 - [[Statistical Independence]]: Two events or random variables are independent when knowing one tells you nothing about the other, so the probability of both is the product of their separate probabilities.
+- [[Where Independence Breaks]]: Two things that look separate stop being independent when they share a hidden cause, or when the first result changes what is left for the second.
 - [[Conditional Independence]]: Two variables are conditionally independent given a third when, once the third is known, learning one tells you nothing more about the other: p(x, y | z) = p(x | z) p(y | z) for every z.
+- [[Bayes Theorem]]: Bayes' theorem turns a conditional probability around: the probability of A given B equals the probability of B given A, times the probability of A, divided by the probability of B.
+- [[Random Variable]]: A random variable is a function that gives each outcome of a random experiment a number, so that questions about outcomes become questions about numbers, such as the chance that X is at most 2.
 - [[Expected Value]]: The expected value of a random variable is its probability-weighted average, each value times its probability summed (or integrated for a continuous variable), which is the long-run average over many draws.
 
 ## Where to learn this

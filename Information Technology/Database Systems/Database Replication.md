@@ -35,6 +35,9 @@ Information Technology, Database Systems. [[Sharding]] splits rows across server
 - Hussein Nasser, All Types of Database Replication Discussed, Streaming replication, 8:21 to 11:39: [watch](https://www.youtube.com/watch?v=aE2UPg3Ckck&t=501s). Streaming replication among the kinds a database offers, from statement-based to synchronous. Chapter-timed.
 - KodeKloud, System Design for Beginners (2026), 1:13:01 to 1:19:34: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=4381s). A primary copying to its replicas, and which reads and writes each one serves. Chapter-timed.
 - Hello Interview, CAP Theorem in System Design Interviews, 2:18 to 4:00: [watch](https://www.youtube.com/watch?v=VdrEq0cODu4&t=138s). Choosing between a fresh answer and any answer when a copy has fallen behind, which is the stale read's trade-off. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Replicas and Sharding, 13:30 to 19:59: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=810s). Replicas as copies that share reads, taught beside sharding. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 13. Database Replication, 15:56 to 17:13: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=956s). Database replication in one minute. Chapter-timed.
+- Zachary Huang, Give Me 40 Minutes, I'll Make Distributed Systems Click Forever, Replication and Consistency, 11:02 to 16:52: [watch](https://www.youtube.com/watch?v=twJbNWJLEMg&t=662s). Replication and consistency in a distributed systems course. Chapter-timed.
 
 **Our plans and chapters**
 

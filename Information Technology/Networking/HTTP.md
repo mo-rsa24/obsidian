@@ -34,6 +34,7 @@ Information Technology, Networking. HTTP rides on [[TCP]] (and HTTP/3 on [[UDP]]
 - Arpit Bhayani, What exactly is the HTTP protocol and how to write a new one from scratch?, Raw TCP HTTP request demo, 3:10 to 6:12: [watch](https://www.youtube.com/watch?v=SzwjnoPI--M&t=190s). An HTTP request typed by hand over a raw TCP connection. Chapter-timed.
 - ByteByteGo, HTTP 1 Vs HTTP 2 Vs HTTP 3!, HTTP II and HTTP III, 3:32 to 7:21: [watch](https://www.youtube.com/watch?v=UMwQjFzTQXw&t=212s). HTTP/2 over one connection, then HTTP/3, after the chapter on HTTP/1.1. Chapter-timed, matching the video lessons index row for this video.
 - ByteByteGo, HTTP Status Codes Explained In 5 Minutes, Troubleshooting 400s errors, 1:02 to 2:22: [watch](https://www.youtube.com/watch?v=qmpUfWN7hh4&t=62s). The 4xx client errors, after the 2xx chapter and before the 5xx and 3xx ones. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 3. HTTP & HTTPS, 4:20 to 5:40: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=260s). HTTP and HTTPS in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

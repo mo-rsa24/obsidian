@@ -30,6 +30,9 @@ Information Technology, System Design. A stateless service is what lets a [[Load
 - Hayk Simonyan, Stateful vs Stateless Architectures Explained, Online shopping example, 1:41 to 2:35: [watch](https://www.youtube.com/watch?v=20tpk8A_xa0&t=101s). The two architectures applied to one shopping cart, followed by why the stateless one scales better. Chapter-timed.
 - Hussein Nasser, Stateful vs Stateless Applications (Explained by Example), Stateless Application, 8:40 to 14:44: [watch](https://www.youtube.com/watch?v=nFPzI_Qg3FU&t=520s). The stateless version of the application the video first builds stateful, explained by example. Chapter-timed.
 - Hussein Nasser, Stateful vs Stateless Applications (Explained by Example), Stateful Application, 1:14 to 8:40: [watch](https://www.youtube.com/watch?v=nFPzI_Qg3FU&t=74s). The stateful version first, so the contrast is seen on one example. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Scaling Out: Load Balancers and Stateless Servers, 3:49 to 8:21: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=229s). Why stateless servers can be added behind a balancer without losing a user's session. Chapter-timed.
+- Codist, 100+ System Design Concepts For Beginners - Part 02, Stateless vs Stateful Services, 13:53 to 14:40: [watch](https://www.youtube.com/watch?v=FD8eLBOBOvw&t=833s). Stateless against stateful in one minute. Chapter-timed.
+- KodeKloud, System Design for Beginners (2026), Stateless vs. Stateful, 35:40 to 41:58: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=2140s). Stateless against stateful, six minutes, with the cost of each. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -34,6 +34,8 @@ Information Technology, System Design. Stale reads under eventual consistency co
 - Hello Interview, CAP Theorem in System Design Interviews, Consistency vs availability, 2:18 to 4:00: [watch](https://www.youtube.com/watch?v=VdrEq0cODu4&t=138s). Choosing between a fresh answer and any answer. Chapter-timed.
 - Gaurav Sen, Data Consistency and Tradeoffs in Distributed Systems, Data Copies, 7:10 to 12:01: [watch](https://www.youtube.com/watch?v=m4q7VkgDWrM&t=430s). Copies of the data on several nodes and the disagreements they bring, before two-phase commit. Chapter-timed.
 - Gaurav Sen, Data Consistency and Tradeoffs in Distributed Systems, Eventual Consistency, 25:00 to 25:42: [watch](https://www.youtube.com/watch?v=m4q7VkgDWrM&t=1500s). Eventual consistency as the closing alternative to two-phase commit. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 15. CAP Theorem & Consistency, 18:30 to 19:58: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=1110s). The CAP theorem and consistency in one minute. Chapter-timed.
+- Zachary Huang, Give Me 40 Minutes, I'll Make Distributed Systems Click Forever, Replication and Consistency, 11:02 to 16:52: [watch](https://www.youtube.com/watch?v=twJbNWJLEMg&t=662s). Replication and the consistency levels it forces a choice between. Chapter-timed.
 
 **Our plans and chapters**
 

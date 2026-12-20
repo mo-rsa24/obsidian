@@ -43,6 +43,8 @@ No toy with one-number heads; both use symbols and pictures. Times are caption-r
 - CME295 lecture 1, 1:13:43 to 1:22:46: [watch](https://www.youtube.com/watch?v=Ub3GoFaUcds&t=4423s). Walks the encoder (multi-head self-attention, then a feed-forward layer) and the decoder (masked self-attention, then cross-attention), and why positional encoding is needed. Caption-read.
 - CS231n lecture 8, 1:02:27 to 1:04:29: [watch](https://www.youtube.com/watch?v=RQowiOF_FvQ&t=3747s). Builds the transformer block from self-attention with a residual and layer norm, then a per-token MLP with its own residual and layer norm, stacked 12 deep at about 200 million parameters in 2017. Caption-read.
 - Under The Hood, Transformer Architecture Explained, Encoder: MHA, Add & Norm, FFNN, 10:05 to 13:20: [watch](https://www.youtube.com/watch?v=6vThlsJ_ASE&t=605s). A short visual pass over the parts of an encoder block after attention: multi-head attention, add and norm, and the feed-forward network. Chapter-timed.
+- Zachary Huang, Give Me 1 Hour, I'll Make Deep Learning Click Forever, Transformer, BERT and GPT, 47:30 to 1:07:05: [watch](https://www.youtube.com/watch?v=wbc-oxFFV9c&t=2850s). The transformer, then BERT and GPT built from it, twenty minutes. Chapter-timed.
+- Codist, Machine Learning Explained in 27 Minutes., Attention & Transformers, 18:54 to 20:43: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=1134s). Attention and transformers in under two minutes. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -31,6 +31,9 @@ Information Technology, System Design. [[Publish-Subscribe]] is the one-to-many 
 - Hayk Simonyan, Message Queues in System Design, 0:00 to 4:30: [watch](https://www.youtube.com/watch?v=DYFocSiPOl8&t=0s). A short explainer of what a message queue is and where a design uses one. Whole video.
 - Hello Interview, Message Queues in System Design Interviews, What is a message queue?, 4:17 to 12:47: [watch](https://www.youtube.com/watch?v=1ISRd0bS714&t=257s). A former Meta staff engineer defines the queue after a motivating example, before the chapters on when to use one and Kafka, SQS and RabbitMQ. Chapter-timed.
 - ByteByteGo, Kafka vs. RabbitMQ vs. Messaging Middleware vs. Pulsar, Scalability and decoupling, 0:24 to 0:57: [watch](https://www.youtube.com/watch?v=x4k1XEjNzYQ&t=24s). The opening chapter of a short history of message brokers, from IBM MQ through RabbitMQ and Kafka to Pulsar. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 19. Message Queues, 23:05 to 24:00: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=1385s). A message queue in one minute. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Message Queues, 23:42 to 26:32: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=1422s). A message queue as the buffer between a fast producer and a slow worker. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Queue-based load leveling, 55:47 to 59:12: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=3347s). A queue that levels a burst of load. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -32,6 +32,9 @@ Information Technology, System Design. A load balancer is the box that makes [[S
 - ByteByteGo, What is a LOAD BALANCER really about?, Introduction to load balancers, 0:00 to 1:23: [watch](https://www.youtube.com/watch?v=LQuuoHTyYz8&t=0s). What a load balancer is for, before the video's chapters on layer 4 against layer 7 and the balancing algorithms. Chapter-timed.
 - Hayk Simonyan, Load Balancers Explained in 7 Minutes, Round Robin, 0:22 to 1:08: [watch](https://www.youtube.com/watch?v=sXUh9vuOTXk&t=22s). Round robin, the first of the seven algorithms the video walks. Chapter-timed.
 - Gaurav Sen, What is LOAD BALANCING?, Hashing Requests, 3:58 to 6:37: [watch](https://www.youtube.com/watch?v=K0Ta65OqQkY&t=238s). Choosing a server by hashing the request, worked on a whiteboard as the step towards consistent hashing. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Scaling Out: Load Balancers and Stateless Servers, 3:49 to 8:21: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=229s). Why a second server needs a load balancer in front, and why the servers must hold no state. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 9. Load Balancers, 11:50 to 12:52: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=710s). A load balancer in about a minute, one of 20 short concepts. Chapter-timed.
+- KodeKloud, System Design for Beginners (2026), Load Balancer: Health Checks and Distribution, 29:44 to 35:40: [watch](https://www.youtube.com/watch?v=SE2KF-vxvS0&t=1784s). How the balancer picks a server and drops one that fails its health check. Chapter-timed.
 
 **Our plans and chapters**
 

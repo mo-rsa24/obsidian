@@ -34,6 +34,8 @@ Information Technology, System Design. A gateway often runs the [[Rate Limiter]]
 - Gaurav Sen, What is an API Gateway?, What is an API Gateway?, 0:00 to 1:02: [watch](https://www.youtube.com/watch?v=RbMxB_Cyx6A&t=0s). The definition, opening a video whose next chapters take authentication, transformation, validation, rate limiting and routing one at a time. Chapter-timed.
 - Hello Interview, API Gateways in System Design Interviews w/ Ex-Meta Staff Engineer, What an API Gateway does, 2:52 to 5:10: [watch](https://www.youtube.com/watch?v=7-6F3b14baA&t=172s). What a gateway does, after a chapter on how gateways came about. Chapter-timed.
 - ByteByteGo, Reverse Proxy vs API Gateway vs Load Balancer, API Gateway, 0:48 to 1:42: [watch](https://www.youtube.com/watch?v=RqfaTIWc3LQ&t=48s). The gateway set between the reverse proxy and the load balancer. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 17. API Gateway, 21:03 to 22:00: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=1263s). An API gateway in one minute. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], API gateway, 22:33 to 26:32: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=1353s). The API gateway as the single entry point, four minutes. Chapter-timed.
 
 **Our plans and chapters**
 

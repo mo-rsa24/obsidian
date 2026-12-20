@@ -32,6 +32,9 @@ Information Technology, System Design. A CDN is a [[Cache]] spread across many c
 - Hayk Simonyan, The Ultimate Guide to Caching and CDNs, Pull-based and Push-based CDNs, 5:06 to 5:51: [watch](https://www.youtube.com/watch?v=RCdAGvtTYI0&t=306s). The two ways files reach the edge: fetched on the first miss, or uploaded ahead of time. Chapter-timed.
 - Gaurav Sen, What is a CDN (Content Delivery Network)?, Content Delivery Networks, 4:01 to 4:56: [watch](https://www.youtube.com/watch?v=b4_6thkYZXs&t=241s). The CDN reached after the problem with one central cache and the idea of caches placed by geography. Chapter-timed.
 - Arpit Bhayani, How Giphy uses CDN to serve 10 billion GIFs every day, Giphy CDN architecture, 2:33 to 5:40: [watch](https://www.youtube.com/watch?v=-bo7oVejgRM&t=153s). How a real company puts a CDN in front of its GIFs. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 12. CDN, 15:00 to 15:56: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=900s). A CDN in one minute. Chapter-timed.
+- Zachary Huang, Give Me 44 Minutes, I'll Make System Design Click Forever, Object Storage and CDNs, 19:59 to 23:42: [watch](https://www.youtube.com/watch?v=AhPWujejHCs&t=1199s). Object storage and the CDN in front of it. Chapter-timed.
+- Caleb Curry, System Design for Production Apps - Backend Engineering, 10. CDN, 44:25 to 45:54: [watch](https://www.youtube.com/watch?v=UsvSfP3Iqis&t=2665s). A CDN as the last of ten intermediate concepts. Chapter-timed.
 
 **Our plans and chapters**
 

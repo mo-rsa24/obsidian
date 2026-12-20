@@ -32,6 +32,10 @@ Artificial Intelligence, Deep Learning. Needs: [[Embedding]] for the vector it r
 - [ImageReward paper, page 4](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=4): the BLIP backbone with cross attention and an MLP.
 - [ImageReward paper, page 7](http://127.0.0.1:8766/papers/deep-learning/diffusion-models/compositional-diffusion-models/scorers/imagereward-human-preferences-for-text-to-image-generation.pdf#page=7): the model details the chapter cites.
 
+**Videos**
+
+- Zachary Huang, Give Me 1 Hour, I'll Make Deep Learning Click Forever, Perceptron and MLP, 1:08 to 13:18: [watch](https://www.youtube.com/watch?v=wbc-oxFFV9c&t=68s). The perceptron and the MLP, twelve minutes. Chapter-timed.
+
 **Our plans and chapters**
 
 - [Journey chapter 2, how the number is made](/home/molef/goal-setting/learning/deep-learning/diffusion-models/12-scoring-and-rival-methods/textbook/02-imagereward.md#how-the-number-is-made): the MLP at the end of the picture.

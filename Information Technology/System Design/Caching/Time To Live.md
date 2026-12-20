@@ -31,6 +31,7 @@ Information Technology, System Design. A TTL is how a [[Cache]] decides an entry
 - ByteByteGo, Caching Pitfalls Every Developer Should Know, Understanding cache stampede, 0:42 to 2:52: [watch](https://www.youtube.com/watch?v=wh98s0XhMmQ&t=42s). The cache stampede, where a popular entry expires and every waiting request hits the database at once. Chapter-timed.
 - Hussein Nasser, Browser Caching Best Practices, Pattern 1: Immutable content + long max-age, 2:00 to 5:40: [watch](https://www.youtube.com/watch?v=z4XdfFscxSk&t=120s). The browser's TTL, `max-age`, set long on content that never changes. Chapter-timed.
 - Arpit Bhayani, Implementing GET, SET, and TTL Commands in Redis, Implementing the TTL command, 16:16 to 19:21: [watch](https://www.youtube.com/watch?v=1rnEpo56LFk&t=976s). Redis's TTL command built from scratch in a Redis clone. Chapter-timed.
+- Cloud X Berry, System Design Architecture Patterns Full Course in 2 Hours [FREE], Cache invalidation, TTL and stampedes, 1:42:39 to 1:46:42: [watch](https://www.youtube.com/watch?v=TnoW2ZrzUWI&t=6159s). TTL as the simplest invalidation, and the stampede when many entries expire at once. Chapter-timed.
 
 **Our plans and chapters**
 

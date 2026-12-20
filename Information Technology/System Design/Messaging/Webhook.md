@@ -24,6 +24,8 @@ Information Technology, System Design. A webhook is the alternative to [[Polling
 - ByteByteGo, Top 3 Things You Should Know About Webhooks!, How webhooks work, 1:30 to 2:00: [watch](https://www.youtube.com/watch?v=x_jjhcDrISk&t=90s). The mechanism, straight after the chapter on polling and long polling that it replaces. Chapter-timed.
 - ByteByteGo, Top 3 Things You Should Know About Webhooks!, Webhook best practices, 2:00 to 3:11: [watch](https://www.youtube.com/watch?v=x_jjhcDrISk&t=120s). The video's best practices for webhooks, before its chapter on alternative technologies. Chapter-timed.
 - Hussein Nasser, Webhooks Tutorial with Discord and Vanilla Javascript (fetch api), Webhooks Explained, 1:10 to 5:20: [watch](https://www.youtube.com/watch?v=-4Lid7tBr6Y&t=70s). What a webhook is before the example. Chapter-timed.
+- Caleb Curry, System Design Full Course - Learn Queues, Workers, Databases, Serverless Functions, Webhooks, Webhooks, 46:48 to 55:56: [watch](https://www.youtube.com/watch?v=d2dFJvf2HCU&t=2808s). Webhooks, nine minutes. Chapter-timed.
+- Caleb Curry, System Design Full Course - Learn Queues, Workers, Databases, Serverless Functions, Webhooks, What most people get wrong with webhooks, 55:56 to 58:43: [watch](https://www.youtube.com/watch?v=d2dFJvf2HCU&t=3356s). The common mistakes in receiving a webhook. Chapter-timed.
 
 **Our plans and chapters**
 

@@ -32,6 +32,8 @@ Artificial Intelligence, Deep Learning. Embeddings are what [[Attention]] mixes 
 - CS229 lecture 13, 0:06 to 3:07: [watch](https://www.youtube.com/watch?v=lNTajqxxOn4&t=6s). Defines an embedding φ_θ(x) for images, text or audio: similar inputs map close, different inputs far, with similarity search as the main use. Caption-read.
 - StatQuest, Word Embedding and Word2Vec, Building a Neural Network to do Word Embedding, 4:25 to 8:18: [watch](https://www.youtube.com/watch?v=viZrOnJclY0&t=265s). Builds the small neural network whose weights become the word embeddings. Chapter-timed.
 - Under The Hood, What Are Word Embeddings?, Embedding Layer in Transformer Architecture, 14:46 to 17:16: [watch](https://www.youtube.com/watch?v=hVM8qGRTaOA&t=886s). Where the embedding layer sits in a transformer, after one-hot encoding and word2vec earlier in the video. Chapter-timed.
+- Codist, Machine Learning Explained in 27 Minutes., Tokens & Embeddings, 17:32 to 18:25: [watch](https://www.youtube.com/watch?v=w073xC1JBos&t=1052s). Tokens and embeddings in one minute. Chapter-timed.
+- Zachary Huang, Give Me 1 Hour, I'll Make Deep Learning Click Forever, Word Embeddings, RNN, LSTM and GRU, 25:52 to 39:30: [watch](https://www.youtube.com/watch?v=wbc-oxFFV9c&t=1552s). Word embeddings, the first third of a chapter that goes on to RNNs. Chapter-timed.
 
 **Our plans and chapters**
 

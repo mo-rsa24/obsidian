@@ -31,6 +31,7 @@ Information Technology, System Design. [[GraphQL]] and [[gRPC]] are the two styl
 - ByteByteGo, What Is REST API? Examples And How To Use It: Crash Course System Design #3, REST API Basics, 0:47 to 2:05: [watch](https://www.youtube.com/watch?v=-mN3VyJuCjM&t=47s). The basics, followed by a chapter on CRUD. Chapter-timed.
 - Hayk Simonyan, REST API Basics & Best Practices Explained, Resource Modeling, 0:46 to 2:33: [watch](https://www.youtube.com/watch?v=DkSeXHS0kAQ&t=46s). Modelling resources, before chapters on filtering and pagination, HTTP methods and status codes. Chapter-timed.
 - freeCodeCamp, System Design Course: APIs, Databases, Caching, CDNs, Load Balancing and Production Infra, RESTful APIs, 1:04:22 to 1:19:04: [watch](https://www.youtube.com/watch?v=C842vFY5kRo&t=3862s). RESTful APIs inside a full system design course, followed by its GraphQL chapter. Chapter-timed.
+- Codist, 100+ System Design Concepts Explained: Part 1, 4. APIs & REST, 5:40 to 6:35: [watch](https://www.youtube.com/watch?v=4RJ_GtoHhrs&t=340s). APIs and REST in one minute. Chapter-timed.
 
 **Our plans and chapters**
 

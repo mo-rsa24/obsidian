@@ -29,6 +29,10 @@ Artificial Intelligence, Large Language Models. Needs: [[Attention]] for what a 
 - CME295 lecture 3, 1:32:40 to 1:41:07: [watch](https://www.youtube.com/watch?v=Q5baLehv5So&t=5560s). Cuts KV-cache memory with PagedAttention's fixed blocks of 16 tokens and with DeepSeek's multi-head latent attention, which compresses keys and values into one low-rank vector per token. Caption-read.
 - CME295 lecture 2, 55:58 to 1:02:43: [watch](https://www.youtube.com/watch?v=yT84Y5zCnaA&t=3358s). Shares key and value projections across heads (multi-query and grouped-query attention) to keep the cache small during decoding. Caption-read.
 - CS229 lecture 16 (attention variants and mixture of experts), 4:41 to 7:44: [watch](https://www.youtube.com/watch?v=hHC-SF3utxg&t=281s). The cache keeps every past key and value, so memory grows linearly with the sequence length and limits the batch size. Caption-read.
+- Zachary Huang, Give Me 2 Hours, I'll Make LLM Architectures Click Forever, The GPT Block and Its Three Budgets: Weight Memory, Compute per Token, KV Cache, 1:31 to 21:36: [watch](https://www.youtube.com/watch?v=CRHeytFA65g&t=91s). The KV cache as one of the three budgets of a GPT block, twenty minutes. Chapter-timed.
+- Zachary Huang, Give Me 2 Hours, I'll Make LLM Architectures Click Forever, Attention's Two Costs (KV Cache, Attention FLOPs) and FlashAttention, 32:02 to 40:57: [watch](https://www.youtube.com/watch?v=CRHeytFA65g&t=1922s). The KV cache and attention FLOPs as attention's two costs. Chapter-timed.
+- Zachary Huang, Give Me 20 Minutes, and the KV Cache Will Click Forever, Part 4: the KV cache, 13:11 to 15:56: [watch](https://www.youtube.com/watch?v=C_RnEVRvq7Y&t=791s). The KV cache itself, after what attention costs on a whole prompt and on each decoding step. Chapter-timed.
+- Zachary Huang, Give Me 20 Minutes, and the KV Cache Will Click Forever, Part 3: what decoding costs, one step and all M steps, 7:53 to 13:11: [watch](https://www.youtube.com/watch?v=C_RnEVRvq7Y&t=473s). What decoding costs without a cache, the problem the cache solves. Chapter-timed.
 
 **Our plans and chapters**
 
