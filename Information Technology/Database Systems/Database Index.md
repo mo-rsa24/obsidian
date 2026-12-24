@@ -1,6 +1,7 @@
 ---
 aliases: [database index, database indexing, B-tree index, composite index, secondary index, covering index, clustered index]
 standard: vault-note v2
+link-skip: [database index 0, "database index `0`"]
 ---
 
 # Database Index

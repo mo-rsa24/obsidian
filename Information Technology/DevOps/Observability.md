@@ -1,6 +1,6 @@
 ---
 aliases: [observability, monitoring, telemetry, OpenTelemetry, Prometheus, Grafana, Application Insights]
-link-skip: [Lakehouse Monitoring]
+link-skip: [Lakehouse Monitoring, stops monitoring]
 standard: vault-note v2
 ---
 
